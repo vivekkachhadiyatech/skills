@@ -1,0 +1,22 @@
+[
+  {"query": "we're building a new endpoint set for the invites service in prospectly-admin, should it be REST or gRPC? and how do i handle pagination for the referral list", "should_trigger": true},
+  {"query": "design the public API for our new webhooks feature — need versioning and auth figured out before we write code", "should_trigger": true},
+  {"query": "i need to expose the admin reports as an API, whats the best way to structure the routes and secure them", "should_trigger": true},
+  {"query": "building a create-charge endpoint, how do I make it idempotent and which status codes should it return", "should_trigger": true},
+  {"query": "greenfield mobile backend with high read fan-out — should we use GraphQL or REST?", "should_trigger": true},
+  {"query": "planning the API contract for the notifications service, help me design the endpoints and error format", "should_trigger": true},
+  {"query": "do we need an API gateway in front of these microservices or is a load balancer enough? designing the edge layer", "should_trigger": true},
+  {"query": "how should I version the orders API for v2 without breaking existing v1 clients", "should_trigger": true},
+  {"query": "designing rate limiting and API keys for our partner-facing API", "should_trigger": true},
+  {"query": "new feed endpoint returns 10k+ rows, cursor pagination or offset? designing it now", "should_trigger": true},
+  {"query": "explain how gRPC actually works under the hood", "should_trigger": false},
+  {"query": "whats the difference between REST and GraphQL conceptually", "should_trigger": false},
+  {"query": "our existing /users endpoint throws a 500 sometimes, help me debug it", "should_trigger": false},
+  {"query": "fix the failing jest test for the invites controller in server/controllers", "should_trigger": false},
+  {"query": "what does HTTP status code 429 mean", "should_trigger": false},
+  {"query": "rename the getUser function to fetchUser across the server folder", "should_trigger": false},
+  {"query": "write the SQL migration to add a referral_code column to the users table", "should_trigger": false},
+  {"query": "how does OAuth 2.0 work, just explain the flows to me", "should_trigger": false},
+  {"query": "review this PR that refactors the referral API handlers", "should_trigger": false},
+  {"query": "deploy the admin API to staging with a canary rollout", "should_trigger": false}
+]
