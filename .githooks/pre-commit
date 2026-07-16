@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Enforces Rule 14 (branch-per-feature). Override for the rare deliberate
+# case: ALLOW_MAIN_COMMIT=1 git commit ...
+set -euo pipefail
+
+# symbolic-ref resolves the branch name even on an unborn branch (pre-first-commit),
+# which rev-parse --abbrev-ref reports as "HEAD" — so the guard also covers the root commit.
+branch="$(git symbolic-ref --short HEAD 2>/dev/null || echo '')"
+
+case "$branch" in
+  main|master)
+    if [ "${ALLOW_MAIN_COMMIT:-}" != "1" ]; then
+      echo "✗ Commit blocked: '$branch' is protected (Rule 14: branch-per-feature)." >&2
+      echo "  Work on a feature branch:  git switch -c <feature-branch>" >&2
+      echo "  Deliberate override:       ALLOW_MAIN_COMMIT=1 git commit ..." >&2
+      exit 1
+    fi
+    ;;
+esac
+exit 0
