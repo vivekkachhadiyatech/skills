@@ -1,0 +1,8 @@
+{
+  "skill_name": "design-an-api",
+  "evals": [
+    {"id": 0, "name": "invites-referral-api", "prompt": "I'm building the API for our invites + referral feature in a full-stack admin app (Node/Express backend). Endpoints needed: create an invite, list a user's referrals (could be thousands), accept an invite via a token, and get referral stats. Design the API — protocol, resource/URL structure, pagination for the referral list, versioning, status codes, and how to secure it. Give me a concrete design I can hand to the team.", "files": []},
+    {"id": 1, "name": "greenfield-protocol-choice", "prompt": "We're starting a new notifications microservice from scratch. It has to serve a mobile app (read-heavy, needs to stream new notifications to clients in near-real-time) and also be called server-to-server by 3 internal services. Help me choose the API protocol(s) and justify it, then sketch the main endpoints and how versioning + auth should work.", "files": []},
+    {"id": 2, "name": "idempotent-payments-endpoint", "prompt": "Design a POST endpoint that charges a customer (money movement). It will be retried by clients on network failures, so it must not double-charge. Cover: how to make it idempotent, request/response shape, which HTTP status codes to return for success/duplicate/validation-error/downstream-failure, and how to secure it. Concrete design please.", "files": []}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "system-design-skills",
+  "version": "1.0.0",
+  "description": "24 architecture skills for system design: 9 task skills that make design decisions (design-an-api, choose-a-datastore, scale-a-system, make-it-resilient, secure-the-system, design-a-payment-flow, choose-deployment-strategy, apply-a-reference-architecture, system-design-blueprint) plus 15 domain reference skills, all grounded in a bundled knowledge base distilled from ByteByteGo system-design-101. Task skills fire on design/creation intent and force implementation-level concreteness (real DB constraints, state machines, exact configs); reference skills answer concept lookups from the audited docs.",
+  "author": {
+    "name": "Pranav Dalal",
+    "email": "Pdalal@officebeacon.com"
+  },
+  "keywords": [
+    "system-design",
+    "architecture",
+    "api-design",
+    "database",
+    "scalability",
+    "resilience",
+    "security",
+    "payments",
+    "kubernetes",
+    "distributed-systems"
+  ],
+  "license": "CC-BY-NC-ND-4.0"
+}
