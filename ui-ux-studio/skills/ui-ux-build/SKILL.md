@@ -36,12 +36,14 @@ Requirements for every emit:
 
 ## Output contract
 
-Close every build response with:
+Close every build response with the craft attestation block defined in `../knowledge/taste-rules.md` `## Output contract`:
 
 ```
-Vibe: <Brand>
-Craft applied: <comma-separated list of rules from taste-rules>
-Anti-boring guardrail: zero hits
+<!-- craft attestation
+  vibe: <chosen reference vibe, e.g. "editorial dark / Fraunces + Geist Mono">
+  craft rules applied: typography scale, layered shadows, oklch accent + neutral ramp, 4/8px spacing, ease-out entrance motion, skeleton loading state
+  guardrail check: none of the 12 anti-boring items present
+-->
 ```
 
-This mirrors the Output contract in `../knowledge/taste-rules.md`. Do not omit it.
+If a guardrail item was consciously chosen, add a `guardrail exception:` line as specified there. Do not omit the block — an absent attestation means the build output is incomplete.

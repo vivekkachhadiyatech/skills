@@ -26,11 +26,11 @@ Read `../knowledge/ux-rubric.md` in full. Evaluate the input against **every dim
 
 ## Output
 
-Produce a findings table sorted descending by severity (Critical → High → Medium → Low → Info):
+Produce a findings table sorted descending by severity (Blocker → Major → Minor → Nit), using the scale defined in `../knowledge/ux-rubric.md` `## Severity scale`:
 
 | # | Severity | Dimension | Location | Problem | Fix |
 |---|----------|-----------|----------|---------|-----|
-| 1 | Critical | … | … | … | … (specific value/prop, not "improve it") |
+| 1 | Blocker | … | … | … | … (specific value/prop, not "improve it") |
 
 Rules for the Fix column: give concrete values, CSS properties, or token names — never vague advice like "improve spacing" or "better contrast". Example: "Change `color: #9ca3af` → `#6b7280` (contrast 4.8:1 on white)" or "Set `gap: 8px` → `gap: 16px`".
 
