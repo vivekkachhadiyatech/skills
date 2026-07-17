@@ -1,0 +1,9 @@
+This plugin distills reference material from two MIT-licensed projects.
+
+awesome-design-md — Copyright (c) 2026 VoltAgent — MIT License
+  https://github.com/VoltAgent/awesome-design-md
+skills (design engineering) — Copyright (c) 2026 Emil Kowalski — MIT License
+  https://github.com/emilkowalski/skills
+
+Distilled/derived content in knowledge/*.md is used under the MIT License;
+the above copyright notices are retained per its terms.

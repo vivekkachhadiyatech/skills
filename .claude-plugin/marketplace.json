@@ -9,6 +9,11 @@
       "name": "system-design-skills",
       "source": ".",
       "description": "24 architecture skills (9 decision-making task skills + 15 domain reference skills) grounded in a bundled system-design knowledge base. Task skills fire on design intent and force implementation-level concreteness; reference skills answer concept lookups from audited docs."
+    },
+    {
+      "name": "ui-ux-studio",
+      "source": "./ui-ux-studio",
+      "description": "UI/UX build + review skills. ui-ux-build produces reference-grounded, non-templated UI; ui-ux-review audits a given UI (URL, screenshot, code, Figma) into a prioritized fix list."
     }
   ]
 }
