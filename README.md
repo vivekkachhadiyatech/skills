@@ -159,6 +159,19 @@ description: "Use when a user is <creating X> and needs a decision — not just 
 
 ---
 
+## Second plugin: UI/UX Studio
+
+**`ui-ux-studio/`** is a second plugin in this repo — two skills for UI/UX work, grounded in a curated taste + rubric knowledge base:
+
+| Skill | What it does |
+|-------|-------------|
+| **ui-ux-build** | Reference-grounded UI builder. Turns a vibe or spec into a polished UI: maps intent → picks a visual reference → applies craft rules → emits markup. Anti-boring guardrail prevents generic output. |
+| **ui-ux-review** | Multi-input UI/UX auditor. Accepts a URL, screenshot, code, or description → runs it against a rubric → returns a prioritized fix table with severity, location, and fix for each finding. Supports `--fix` to apply fixes. |
+
+See [`ui-ux-studio/README.md`](ui-ux-studio/README.md) for install, knowledge base, and eval evidence.
+
+---
+
 ## License
 
 Skill code: your choice. Bundled knowledge-base content is derived from ByteByteGo/system-design-101 under **CC BY-NC-ND 4.0** — non-commercial, no derivatives of that source content.
