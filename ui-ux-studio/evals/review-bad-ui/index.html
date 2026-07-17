@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <style>
+    body { font-size: 16px; color: #c8c8c8; background: #ffffff; }
+    h1 { font-size: 16px; font-weight: normal; margin: 32px; }
+    p  { font-size: 16px; font-weight: normal; margin: 7px; }
+    .desc { margin: 22px; }
+    .form-section { margin: 11px; }
+    input[type="text"] {
+      border: 1px solid #ccc;
+      padding: 6px;
+      font-size: 14px;
+      width: 220px;
+      display: block;
+      /* ponytail: no :focus style — deliberate missing outline */
+    }
+    .btn {
+      background: #5c9bfa;
+      color: #fff;
+      border: none;
+      padding: 4px 16px;
+      height: 30px;       /* deliberate: below 44px tap target minimum */
+      width: 120px;
+      font-size: 14px;
+      cursor: pointer;
+      margin: 19px;
+      /* ponytail: no :focus style — deliberate missing outline */
+    }
+    .footer { margin: 43px; font-size: 16px; font-weight: normal; }
+  </style>
+</head>
+<body>
+  <h1>Welcome</h1>
+  <p class="desc">Create your account to get started with our platform today.</p>
+  <div class="form-section">
+    <!-- ponytail: no <label> for this input — deliberate unlabeled control -->
+    <input type="text" placeholder="Enter your email" />
+  </div>
+  <button class="btn">Sign Up</button>
+  <p class="footer">Already have an account? Log in.</p>
+</body>
+</html>
