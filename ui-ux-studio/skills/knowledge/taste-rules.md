@@ -90,9 +90,12 @@ Every response from `ui-ux-build` MUST include a brief craft attestation block. 
 <!-- craft attestation
   vibe: <chosen reference vibe, e.g. "editorial dark / Fraunces + Geist Mono">
   craft rules applied: typography scale, layered shadows, oklch accent + neutral ramp, 4/8px spacing, ease-out entrance motion, skeleton loading state
+  contrast check: every text-bearing token >=4.5:1 body / >=3:1 large on its surface, in every theme
   guardrail check: none of the 12 anti-boring items present
 -->
 ```
+
+The `contrast check` is a computation, not a claim. Verify **every token that renders as text** against the surface it sits on, in **each theme you ship** — and that explicitly includes accent colors used for numbers, eyebrows, active nav, status chips, and labels. A token that passes as secondary body text routinely fails as a big accent number on a light surface; checking only the neutral text ramp is the common miss. If any token fails, correct it and emit the fixed value — never ship the claim without the check.
 
 If a guardrail item was consciously chosen (e.g., purple gradient because the brand spec requires it), note the exception explicitly:
 

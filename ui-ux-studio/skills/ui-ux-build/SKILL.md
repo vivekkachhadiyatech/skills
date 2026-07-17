@@ -33,6 +33,7 @@ Requirements for every emit:
 - Real **empty**, **loading**, and **error** states — not `// TODO` placeholders.
 - Tokens/values consistent with the chosen vibe and craft rules.
 - Dark mode if the stack supports it trivially (Tailwind `dark:` classes, CSS custom properties).
+- **Contrast:** every text-bearing token — including accent colors used as numbers, eyebrows, active nav, and status labels — must pass WCAG AA (≥4.5:1 body / ≥3:1 large) on its surface in **every theme you emit**. Compute the ratios; do not assert them. Checking only the neutral text ramp and missing accents-as-text is the common failure.
 
 ## Output contract
 
@@ -42,6 +43,7 @@ Close every build response with the craft attestation block defined in `../knowl
 <!-- craft attestation
   vibe: <chosen reference vibe, e.g. "editorial dark / Fraunces + Geist Mono">
   craft rules applied: typography scale, layered shadows, oklch accent + neutral ramp, 4/8px spacing, ease-out entrance motion, skeleton loading state
+  contrast check: every text-bearing token >=4.5:1 body / >=3:1 large on its surface, in every theme
   guardrail check: none of the 12 anti-boring items present
 -->
 ```
