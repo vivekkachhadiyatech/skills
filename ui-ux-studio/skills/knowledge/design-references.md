@@ -196,7 +196,7 @@ Distilled vibe catalog for the `ui-ux-build` skill. Each brand entry supplies th
 
 ## Airbnb
 
-**Palette.** `#FFFFFF` bg · `#FF5A5F` Rausch coral/red accent · `#484848` primary text · `#767676` muted · `#F7F7F7` section bg · `#EIEEEE` border.
+**Palette.** `#FFFFFF` bg · `#FF5A5F` Rausch coral/red accent · `#484848` primary text · `#767676` muted · `#F7F7F7` section bg · `#EBEBEB` border.
 
 **Type.** Cereal (custom, fallback: system-ui) · display 32–56px / 600 · body 16px / 400 / 1.5 · listing price: 22px / 600.
 
