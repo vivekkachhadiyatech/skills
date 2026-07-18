@@ -5,8 +5,7 @@
 
 ```
 palette: #ff385c #e00b41 #ffd1da #c13515 #b32505 #460479 #92174d #222222 
-fonts: "NEW" "#ff385c" "#e00b41" "#ffd1da" "#c13515" "#b32505" 
-vibe: version: alpha
+vibe: Airbnb is the canonical example of a generous, photography-led consumer marketplace. The base canvas is **pure white** (`{colors.canvas}` — #ffffff) with deep near-black ink (`{colors.ink}` — #222222)
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/airbnb/DESIGN.md
@@ -15,8 +14,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #181d26 #0d1218 #333840 #41454d #dddddd #9297a0 #ffffff #f8fafc 
-fonts: "#181d26" "#0d1218" "#181d26" "#333840" "#41454d" "#dddddd" 
-vibe: version: alpha
+vibe: Airtable's marketing surfaces are quietly editorial. The base atmosphere is white canvas, dark ink type, generous whitespace, and a near-black pill CTA — nothing is fighting for attention until a sect
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/airtable/DESIGN.md
@@ -25,8 +23,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0066cc #0071e3 #2997ff #1d1d1f #ffffff #cccccc #333333 #7a7a7a 
-fonts: "#0066cc" "#0071e3" "#2997ff" "#1d1d1f" "#1d1d1f" "#ffffff" 
-vibe: version: alpha
+vibe: Apple's web presence is a masterclass in **reverent product photography framed by near-invisible UI**. Every page is a stack of edge-to-edge product "tiles" — alternating light and dark canvases, each
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/apple/DESIGN.md
@@ -35,8 +32,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #FCD535 #fcd535 #f0b90b #3a3a1f #181a20 #eaecef #707a8a #929aa5 
-fonts: "#fcd535" "#f0b90b" "#3a3a1f" "#181a20" "#eaecef" "#181a20" 
-vibe: version: alpha
+vibe: Binance reads like a financial trading platform that wants to feel both authoritative and energetic. The base atmosphere is **deep near-black canvas** (`{colors.canvas-dark}` — #0b0e11) holding white 
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/binance/DESIGN.md
@@ -45,8 +41,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #ffffff #bbbbbb #e6e6e6 #7e7e7e #3c3c3c #262626 #000000 #1a1a1a 
-fonts: "#ffffff" "#ffffff" "#bbbbbb" "#e6e6e6" "#7e7e7e" "#3c3c3c" 
-vibe: version: alpha
+vibe: BMW M's marketing surface is a near-pure black canvas (`{colors.canvas}` — #000) holding white BMW Type Next Latin headlines in **confident UPPERCASE**. The system has no decorative voltage of its own
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/bmw-m/DESIGN.md
@@ -55,8 +50,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #1c69d4 #0653b6 #d6d6d6 #262626 #3c3c3c #1a1a1a #6b6b6b #9a9a9a 
-fonts: "Learn More" "#1c69d4" "#0653b6" "#d6d6d6" "#262626" "#3c3c3c" 
-vibe: version: alpha
+vibe: BMW's corporate site carries a far more **measured, corporate-automotive** interface than its motorsport-bombastic cousin BMW M. The atmosphere is light: `{colors.canvas}` (#ffffff) is the base surfac
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/bmw/DESIGN.md
@@ -65,8 +59,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #ffffff #cccccc #e6e6e6 #999999 #666666 #262626 #3a3a3a #000000 
-fonts: "#ffffff" "#ffffff" "#cccccc" "#e6e6e6" "#999999" "#666666" 
-vibe: version: alpha
+vibe: Bugatti's marketing surface is the most austere interface in luxury automotive: a near-pure black canvas (`{colors.canvas}` — #000000) holding white uppercase **letterspaced** display type and full-bl
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/bugatti/DESIGN.md
@@ -75,8 +68,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #111111 #242424 #e5e7eb #374151 #6b7280 #898989 #f3f4f6 #ffffff 
-fonts: "#111111" "#242424" "#e5e7eb" "#111111" "#374151" "#6b7280" 
-vibe: version: alpha
+vibe: Cal.com's marketing surface is a clean, friendly modern-SaaS interface — white canvas (`{colors.canvas}` — #ffffff) with black primary CTAs (`{colors.primary}` — #111111), custom **Cal Sans** display 
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/cal/DESIGN.md
@@ -85,8 +77,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #cc785c #a9583e #e6dfd8 #141413 #3d3d3a #252523 #6c6a64 #8e8b82 
-fonts: "Copernicus" "#cc785c" "#a9583e" "#e6dfd8" "#141413" "#3d3d3a" 
-vibe: version: alpha
+vibe: Claude.com is the warmest, most editorial interface in the AI-product category. The base atmosphere is a **tinted cream canvas** (`{colors.canvas}` — #faf9f5) — distinctly warm, deliberately not the c
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/claude/DESIGN.md
@@ -95,8 +86,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0a0a0a #1f1f1f #e5e5e5 #3a3a3a #1a1a1a #6a6a6a #9a9a9a #f0f0f0 
-fonts: "#0a0a0a" "#1f1f1f" "#e5e5e5" "#0a0a0a" "#3a3a3a" "#1a1a1a" 
-vibe: version: alpha
+vibe: Clay.com is the most playful B2B SaaS interface in the GTM-data category. The base atmosphere is **cream-tinted white canvas** (`{colors.canvas}` — #fffaf0) holding dark-navy ink type and **3D-rendere
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/clay/DESIGN.md
@@ -105,8 +95,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #faff69 #e6eb52 #3a3a1f #ffffff #cccccc #e6e6e6 #888888 #5a5a5a 
-fonts: "#faff69" "#e6eb52" "#3a3a1f" "#ffffff" "#cccccc" "#e6e6e6" 
-vibe: version: alpha
+vibe: ClickHouse's marketing surface is the highest-contrast interface in the database / data-platform category. The base atmosphere is **near-pure black canvas** (`{colors.canvas}` — #0a0a0a) with **electr
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/clickhouse/DESIGN.md
@@ -115,8 +104,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #17171c #000000 #212121 #003c33 #071829 #ffffff #eeece7 #edfce9 
-fonts: "#17171c" "#000000" "#212121" "#003c33" "#071829" "#ffffff" 
-vibe: version: alpha
+vibe: Cohere's current web presence feels like a sober enterprise AI command center with editorial restraint. The home page opens on a huge typographic declaration over a white canvas, then uses photography
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/cohere/DESIGN.md
@@ -125,8 +113,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0052ff #0a0b0d #003ecc #a8b8cc #5b616e #7c828a #a8acb3 #dee1e6 
-fonts: "#0052ff" "#003ecc" "#a8b8cc" "#0a0b0d" "#5b616e" "#0a0b0d" 
-vibe: version: alpha
+vibe: Coinbase reads like an institutional financial brand that happens to trade crypto — the marketing surfaces are quiet, white-canvas, editorially-spaced, and almost monochromatic. The single brand volta
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/coinbase/DESIGN.md
@@ -135,8 +122,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0007cd #0f0f0f #0005a3 #1a26ff #ffffff #a8a8a8 #888888 #666666 
-fonts: "#0007cd" "#0005a3" "#1a26ff" "#ffffff" "#a8a8a8" "#ffffff" 
-vibe: version: alpha
+vibe: Composio's marketing site reads like a serious developer-infrastructure brand — closer to Vercel or Stripe Docs in atmosphere than to a typical AI-tools startup. The base canvas is a near-black `{colo
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/composio/DESIGN.md
@@ -145,8 +131,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #f7f7f4 #26251e #f54e00 #d04200 #5a5852 #807d72 #a09c92 #e6e5e0 
-fonts: "#f54e00" "#d04200" "#26251e" "#5a5852" "#26251e" "#807d72" 
-vibe: version: alpha
+vibe: Cursor's marketing site reads as a quietly-confident developer brand that believes in editorial calm over IDE-darkness. The base canvas is **warm cream** (`{colors.canvas}` — #f7f7f4) holding warm nea
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/cursor/DESIGN.md
@@ -155,8 +140,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #e91d2a #ffffff #000000 #fcc20f #6a26a4 #0000ee #8e8a25 #b3bd95 
-fonts: "ribbon cards" "#e91d2a" "#ffffff" "#ffffff" "#ffffff" "#000000" 
-vibe: version: alpha
+vibe: Dell's December 1996 home page is a perfectly preserved fossil of catalog-era enterprise web design — the moment when a Fortune-100 brand decided the web was *important enough* to invest in, but two y
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/dell-1996/DESIGN.md
@@ -165,8 +149,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #f5f5f5 #292524 #0c0a09 #4e4e4e #777169 #a8a29e #e7e5e4 #f0efed 
-fonts: "color" "#292524" "#0c0a09" "#0c0a09" "#4e4e4e" "#292524" 
-vibe: version: alpha
+vibe: ElevenLabs reads like a quietly editorial print magazine that happens to be a voice-AI product. The base canvas is off-white `{colors.canvas}` (#f5f5f5) holding warm near-black ink `{colors.ink}` (#0c
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/elevenlabs/DESIGN.md
@@ -175,8 +158,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #171717 #000000 #0d74ce #1a1a1a #476cff #60646c #999999 #cccccc 
-fonts: "#000000" "#1a1a1a" "#0d74ce" "#476cff" "#171717" "#60646c" 
-vibe: version: alpha
+vibe: Expo's marketing site reads like a quietly-confident React-Native developer platform. The base canvas is **pure white** (`{colors.canvas}` — #ffffff) with a soft **sky-blue gradient atmospheric wash**
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/expo/DESIGN.md
@@ -185,8 +167,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #181818 #da291c #b01e0a #9d2211 #ffffff #969696 #666666 #8f8f8f 
-fonts: "#da291c" "#b01e0a" "#9d2211" "#ffffff" "#969696" "#ffffff" 
-vibe: version: alpha
+vibe: Ferrari's marketing site reads as cinematic editorial — closer to a luxury-magazine spread than a typical car-OEM site. The base canvas is **near-black** (`{colors.canvas}` — #181818) holding pure whi
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/ferrari/DESIGN.md
@@ -195,8 +176,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #ffffff #e6e6e6 #f1f1f1 #f7f7f5 #dceeb1 #c5b0f4 #f4ecd6 
-fonts: "A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans variable type, pure white surfaces, pure black ink, pill-shaped CTAs — while each story section drops the page into a saturated lime, lavender, cream, mint, or pink panel that reads like a sticky note placed on a clean desk. The result is a design system that feels both technical and joyful — a tool for serious work, made by people who like color." "#000000" "#ffffff" "#000000" "#ffffff" "#000000" 
-vibe: version: alpha
+vibe: Figma's marketing canvas is, at the system level, an editor-clean black-and-white frame. The chrome — top nav, body type, footer, primary CTA — is monochrome. Headlines are oversized `{typography.disp
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/figma/DESIGN.md
@@ -205,8 +185,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0099ff #ffffff #000000 #999999 #090909 #141414 #1c1c1c #262626 
-fonts: "A confident dark-canvas builder marketing site that treats the page like a working artboard — pure black surfaces, white display type set in GT Walsheim Medium with aggressive negative tracking, and a single confident blue (#0099ff) reserved for hyperlinks and selection states. The page rhythm is broken by oversized vibrant gradient atmosphere panels — magenta, violet, orange spotlights — that act as living showcase tiles, not decoration. Every CTA is a white pill on dark; every card is a translucent or charcoal surface; every section title pulls letter-spacing tight enough to feel like a poster." "#ffffff" "#000000" "#0099ff" "#ffffff" "#999999" 
-vibe: version: alpha
+vibe: Framer's marketing canvas is a near-pure black artboard. The dominant surface is `{colors.canvas}` — almost pure black with a faint warmth — and on top of it sits oversized white display type set in *
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/framer/DESIGN.md
@@ -215,8 +194,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #ffffff #2b89ff #b2b6bd #656a76 #15181e #1f232b #3b3d45 
-fonts: "An enterprise-infrastructure marketing canvas built around a near-black ground (#000000) and a system of per-product accent colors — Terraform purple, Vault yellow, Consul pink, Waypoint cyan, Vagrant blue — that act as identity tokens rather than decorative palette. Display type is hashicorpSans set in 600/700 with tight 1.17–1.21 line-heights; body type runs the same family at 500 weight with relaxed 1.50–1.71 line-heights. Cards live as charcoal surfaces with 1px translucent gray borders; product showcase cards lift into per-product chromatic gradients. The system reads as confident, technical, and intentionally multi-product — every section quietly signals which HashiCorp tool it represents." "#000000" "#ffffff" "#2b89ff" "#ffffff" "#b2b6bd" 
-vibe: version: alpha
+vibe: HashiCorp's marketing canvas is a near-black ground that serves a multi-product portfolio without ever feeling generic. The dominant surface is `{colors.canvas}` (pure black) layered with `{colors.sur
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/hashicorp/DESIGN.md
@@ -225,8 +203,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #024ad8 #1a1a1a #296ef9 #0e3191 #c9e0fc #ffffff #000000 #292929 
-fonts: "how can we help" "#024ad8" "#296ef9" "#0e3191" "#c9e0fc" "#ffffff" 
-vibe: version: alpha
+vibe: HP reads like a long-running consumer-electronics catalog crossed with an enterprise-software product page. The whole system sits on **pure white** (`{colors.canvas}` — `#ffffff`) with thin gray panel
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/hp/DESIGN.md
@@ -235,8 +212,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0f62fe #ffffff #161616 #525252 #8c8c8c #f4f4f4 #e0e0e0 #262626 
-fonts: "An enterprise-marketing canvas faithful to Carbon Design System: white surfaces, charcoal type, IBM Blue (#0f62fe) as the single confident accent, and a deliberately flat-square aesthetic where corners stay at 0–4px. Type runs IBM Plex Sans at light weight 300 for display sizes (a brand signature) and 400/600 for body and emphasis. Cards live as thin-bordered tiles with no shadow; sections separate via subtle gray rows. The chrome is square, the typography is light, and the only color in the system is one assertive blue — the result reads as old-world enterprise gravitas reframed for the cloud era." "#0f62fe" "#ffffff" "#161616" "#525252" "#8c8c8c" 
-vibe: version: alpha
+vibe: IBM's marketing system is a faithful application of **Carbon Design System** — IBM's open-source enterprise design system. The dominant surface is `{colors.canvas}` pure white with `{colors.surface-1}
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/ibm/DESIGN.md
@@ -245,8 +221,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #ff5600 #111111 #ffffff #626260 #7b7b78 #9c9fa5 #f5f1ec #ebe7e1 
-fonts: "An editorial customer-service marketing canvas built around a soft cream-white ground, charcoal type set in Saans (Intercom's proprietary geometric sans), and a single confident Fin Orange (#ff5600) reserved for the Fin AI brand. Cards live as floating white tiles with thin hairline borders and minimal radii (8–16px). Display headlines run Saans at weight 500 with measured negative tracking. The system reads as a careful, product-led publication: product screenshots dominate, ornament is rare, and the only place chromatic energy enters is the Fin Orange CTA." "#111111" "#ffffff" "#111111" "#626260" "#7b7b78" 
-vibe: version: alpha
+vibe: Intercom's marketing canvas is a soft cream-white ground (`{colors.canvas}` ≈ #f5f1ec) — not pure white. The warmth is the brand's signal: this is editorial, calm, and product-focused, not bright SaaS
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/intercom/DESIGN.md
@@ -255,7 +230,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #7132f5 #5741d8 #5b1ecf #101114 #149e61 #686b82 #9497a9 #ffffff 
-fonts: "Create hero: white background. Kraken-Brand 48px weight 700, letter-spacing -1px. Purple CTA (#7132f5, 12px radius, 13px 16px padding)." 
 vibe: Kraken's website is a clean, trustworthy crypto exchange that uses purple as its commanding brand color. The design operates on white backgrounds with Kraken Purple (`#7132f5`, `#5741d8`, `#5b1ecf`) c
 ```
 
@@ -265,7 +239,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #FFC000 #FFFFFF #917300 #FFCE3E #29ABE2 #3860BE #202020 
-fonts: "MENU" "Discover More" "Tickets" "Start Configuration" "dark gray" "Discover More" 
 vibe: Lamborghini's website is a cathedral of darkness — a digital stage where jet-black surfaces stretch infinitely and every element emerges from the void like a machine under a spotlight. The page is alm
 ```
 
@@ -275,8 +248,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #010102 #f7f8f8 #5e6ad2 #0f1011 #ffffff #828fff #5e69d1 #d0d6e0 
-fonts: "A near-black product-focused marketing canvas built around #010102 (the deepest dark surface of any tool in this collection), light gray text (#f7f8f8), and the signature Linear lavender-blue (#5e6ad2) used as the single chromatic accent. The system reads as software-craft documentation: dense, technical, and quietly luxurious. Display type is set in the Linear custom sans (SF Pro Display fallback) at 500–700 with measured negative tracking. Cards live as charcoal panels (#0f1011) with hairline borders. The accent lavender appears on the brand mark, focus rings, and a few intentional CTAs — never decoratively. Page rhythm leans on product UI screenshots framed in dark panels rather than atmospheric color." "#5e6ad2" "#ffffff" "#828fff" "#5e69d1" "#f7f8f8" 
-vibe: version: alpha
+vibe: Linear's marketing canvas is the deepest dark surface in this collection — `{colors.canvas}` is #010102, essentially pure black with a faint blue tint. On top sits a four-step surface ladder (`{colors
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/linear.app/DESIGN.md
@@ -285,7 +257,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #f7f4ed #1c1c1c #eceae4 #fcfbf8 #5f5f5d #3b82f6 #ffffff 
-fonts: "tech company," "Start Building" "Get Started" "Log In" "Documentation" "0M+" 
 vibe: Lovable's website radiates warmth through restraint. The entire page sits on a creamy, parchment-toned background (`#f7f4ed`) that immediately separates it from the cold-white conventions of most deve
 ```
 
@@ -295,7 +266,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #F3F0EE #141413 #EB001B #F79E1B #CF4500 #F37338 #9A3A0A #FCFBFA 
-fonts: "satellite" "watermark" "raised" "Privacy Choices" "whisper" "gradient" 
 vibe: Mastercard's experience reads like a warm, editorial magazine built from soft stone and signal orange. The canvas is a muted putty-cream (`#F3F0EE`) — not white, not gray, but a color that feels like 
 ```
 
@@ -305,8 +275,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0064E0 #0064e0 #0457cb #0091ff #ffffff #000000 #1876f2 #385898 
-fonts: "#0064e0" "#0457cb" "#0091ff" "#ffffff" "#000000" "#ffffff" 
-vibe: version: alpha
+vibe: Meta's commerce surfaces (homepage, Quest configurator, Ray-Ban product detail, prescription page) read as a confident hardware merchandiser. The brand voice is photography-first: large, full-bleed pr
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/meta/DESIGN.md
@@ -315,8 +284,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0a0a0a #ffffff #181e25 #ff5530 #ea5ec1 #1456f0 #3b82f6 #1d4ed8 
-fonts: "#0a0a0a" "#ffffff" "#181e25" "#ff5530" "#ea5ec1" "#1456f0" 
-vibe: version: alpha
+vibe: MiniMax stages itself as a Chinese AI infrastructure brand with a sophisticated dual identity. Marketing surfaces and platform pages anchor in stark white canvas with deep-black typographic emphasis —
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/minimax/DESIGN.md
@@ -325,8 +293,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0a0a0a #ffffff #00d4a4 #00b48a #7cebcb #3772cf #c37d0d #1ba673 
-fonts: "#0a0a0a" "#ffffff" "#00d4a4" "#00b48a" "#7cebcb" "#3772cf" 
-vibe: version: alpha
+vibe: Mintlify positions itself at the intersection of polished marketing presentation and developer-grade documentation density. The home and startups pages open with cinematic atmospheric heroes — soft sk
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/mintlify/DESIGN.md
@@ -335,8 +302,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #1c1c1e #ffffff #ffd02f #fcb900 #fff4c4 #746019 #4262ff #5b76fe 
-fonts: "#1c1c1e" "#ffffff" "#ffd02f" "#fcb900" "#fff4c4" "#746019" 
-vibe: version: alpha
+vibe: Miro positions itself as the AI-powered visual workspace through a confident, slightly playful brand voice. The homepage opens with a stark white canvas anchored by a small canary-yellow Miro wordmark
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/miro/DESIGN.md
@@ -345,8 +311,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #fa520f #cc3a05 #ffffff #ffd06a #ffb83e #ffa110 #ff8105 #ff8a00 
-fonts: "sunset stripe" "#fa520f" "#cc3a05" "#ffffff" "#ffd06a" "#ffb83e" 
-vibe: version: alpha
+vibe: Mistral AI carries itself with a singular, almost cinematographic visual signature — the homepage opens with "Frontier AI. In your hands." rendered in elegant near-serif display type over a photograph
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/mistral.ai/DESIGN.md
@@ -355,8 +320,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #00ed64 #00b545 #008c34 #001e2b #00684a #00a35c #c3f0d2 #003d4f 
-fonts: "#00ed64" "#00b545" "#008c34" "#001e2b" "#00ed64" "#00684a" 
-vibe: version: alpha
+vibe: MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with the unmistakable bright MongoDB green ({colors.brand-green}) CTA pill paired with stark white documentation and pric
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/mongodb/DESIGN.md
@@ -365,8 +329,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #111111 #ffffff #f5f5f5 #39393b #4b4b4d #707072 #9e9ea0 #cacacb 
-fonts: "#111111" "#ffffff" "#ffffff" "#f5f5f5" "#111111" "#39393b" 
-vibe: version: alpha
+vibe: Nike's commerce system is built on a single, almost violently simple idea: photography speaks, the chrome doesn't. Every page reads as an athletic editorial — towering uppercase Futura display lockups
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/nike/DESIGN.md
@@ -375,8 +338,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #e60012 #f68d1f #ecab37 #e48600 #7a8aba #9fbee7 #acace7 #c0d5e6 
-fonts: "console chrome" "#e60012" "#f68d1f" "Play It On" "#ecab37" "#e48600" 
-vibe: version: alpha
+vibe: Nintendo.com circa 2001 is the web rendered as **console hardware**. Where most sites of the era reached for either grunge texture or corporate gradients, this interface builds itself out of **brushed
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/nintendo-2001/DESIGN.md
@@ -385,8 +347,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #5645d4 #4534b3 #3a2a99 #ffffff #0a1530 #070f24 #1a2a52 #0075de 
-fonts: "#5645d4" "#4534b3" "#3a2a99" "#ffffff" "#0a1530" "#070f24" 
-vibe: version: alpha
+vibe: Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice. The homepage opens with **"Meet the night shift."** rendered centered over a deep navy hero band 
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/notion/DESIGN.md
@@ -395,8 +356,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #76b900 #000000 #5a8d00 #ffffff #f7f7f7 #1a1a1a #cccccc #5e5e5e 
-fonts: "#76b900" "#000000" "#5a8d00" "#000000" "#ffffff" "#000000" 
-vibe: version: alpha
+vibe: NVIDIA's marketing system is built like a piece of engineering documentation that learned graphic design — every page is a structured cascade of dense, factual information arranged on a paper-white gr
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/nvidia/DESIGN.md
@@ -405,8 +365,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #ffffff #090909 #525252 #737373 #a3a3a3 #fafafa #e5e5e5 
-fonts: "your data stays yours" "#000000" "#ffffff" "#000000" "#090909" "#525252" 
-vibe: version: alpha
+vibe: Ollama's site is the most aggressively under-designed marketing surface in the AI tooling space, and that is the entire point. The home page reads like a Markdown README rendered with care: a 36px cen
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/ollama/DESIGN.md
@@ -415,8 +374,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #fdfcfc #201d1d #0f0000 #302c2c #424245 #646262 #6e6e73 #9a9898 
-fonts: "visual moment" "#201d1d" "#fdfcfc" "#201d1d" "#0f0000" "#302c2c" 
-vibe: version: alpha
+vibe: OpenCode's marketing site is rendered entirely in Berkeley Mono — every word on the page, from the 38px hero headline down to the 14px footer fine print, sits in the same monospaced face. The visual i
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/opencode.ai/DESIGN.md
@@ -425,8 +383,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #e60023 #ffffff #cc001f #000000 #211922 #33332e #262622 #62625b 
-fonts: "Sign up" "#e60023" "#ffffff" "#cc001f" "#000000" "#211922" 
-vibe: version: alpha
+vibe: Pinterest's marketing system is built around a single instructional principle: get out of the photograph's way. The chrome is a quiet warm-cream neutral palette (`{colors.surface-soft}`, `{colors.surf
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/pinterest/DESIGN.md
@@ -435,8 +392,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0070d1 #0064b7 #004d8d #ffffff #53b1ff #d53b00 #aa2f00 #d63d00 
-fonts: "#0070d1" "#0064b7" "#004d8d" "#ffffff" "#0064b7" "#53b1ff" 
-vibe: version: alpha
+vibe: PlayStation's marketing system reads like a console launch trailer scrolling past the viewer in chapters. Each section is a full-bleed band — pure black `{colors.canvas-dark}`, true white `{colors.can
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/playstation/DESIGN.md
@@ -445,8 +401,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #4d4f46 #23251d #f7a501 #dd9001 #b17816 #33342d #6c6e63 #9b9c92 
-fonts: "#f7a501" "#dd9001" "#b17816" "#23251d" "#23251d" "#4d4f46" 
-vibe: version: alpha
+vibe: PostHog's marketing system is built on the visual contradiction at the heart of the brand: a serious open-source product analytics platform rendered as if it were a friendly engineering sketchbook. Th
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/posthog/DESIGN.md
@@ -455,8 +410,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #07080a #0d0d0d #101111 #242728 #ffffff #e8e8e8 #000000 #f4f4f6 
-fonts: "#ffffff" "#e8e8e8" "#000000" "#f4f4f6" "#cdcdcd" "#d3d3d4" 
-vibe: version: alpha
+vibe: Raycast's marketing site reads like an extended product screenshot. The chrome IS the in-product command palette at marketing scale: pure near-black canvas (`{colors.canvas}` — `#07080a`), hairline 1p
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/raycast/DESIGN.md
@@ -465,8 +419,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #ffed00 #e6d200 #000000 #222222 #333333 #666666 #8a8a8a #c4c4c4 
-fonts: "configurator" "#ffed00" "#e6d200" "#000000" "#000000" "#222222" 
-vibe: version: alpha
+vibe: Renault's Turkish marketing surfaces are unapologetically high-contrast: a
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/renault/DESIGN.md
@@ -475,8 +428,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #ea2804 #c01f00 #ffffff #202020 #3a3a3a #575757 #646464 #8d8d8d 
-fonts: "AI lab notebook crossed with print magazine" "#ea2804" "#c01f00" "#ffffff" "#202020" "#3a3a3a" 
-vibe: version: alpha
+vibe: Replicate is a developer-tools platform with the soul of an art zine. The
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/replicate/DESIGN.md
@@ -485,8 +437,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #fcfdff #000000 #a1a4a5 #888e90 #464a4d #0a0a0c #101012 #06060a 
-fonts: "#fcfdff" "#000000" "#fcfdff" "rgba(252,253,255,0.86)" "rgba(252,253,255,0.7)" "#a1a4a5" 
-vibe: version: alpha
+vibe: Resend looks like a developer tool with the typography of an editorial.
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/resend/DESIGN.md
@@ -495,8 +446,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #494fdf #4f55f1 #3a40c4 #ffffff #191c1f #1f2226 #3a3d40 #505a63 
-fonts: "#494fdf" "#4f55f1" "#3a40c4" "#ffffff" "#191c1f" "#1f2226" 
-vibe: version: alpha
+vibe: Revolut's marketing canvas operates in a high-contrast two-mode system: a
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/revolut/DESIGN.md
@@ -505,7 +455,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #767d88 #7d848e #000000 #030303 #1a1a1a #ffffff #fefefe #e9ecf2 
-fonts: font-family switching. "We are building AI to simulate the world through imagination, art and aesthetics" "Runway Black (#000000)" "Pure White (#ffffff)" "Charcoal (#404040)" "Cool Slate (#767d88)" 
 vibe: Runway's interface is a cinematic reel brought to life as a website — a dark, editorial, film-production-grade design where full-bleed photography and video ARE the primary UI elements. This is not a 
 ```
 
@@ -515,7 +464,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #0b0b0b #212121 #353535 #797979 #b9b9b9 #ededed #ffffff #0052ef 
-fonts: "dark mode toggle" "mode" "activation" "Get Started" "cv01" "cv11" 
 vibe: Sanity's website is a developer-content platform rendered as a nocturnal command center -- dark, precise, and deeply structured. The entire experience sits on a near-black canvas (`#0b0b0b`) that read
 ```
 
@@ -525,8 +473,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #150f23 #1f1633 #ffffff #c2ef4e #fa7faa #6a5fc1 #422082 #79628c 
-fonts: "#150f23" "#1f1633" "#ffffff" "#c2ef4e" "#fa7faa" "#6a5fc1" 
-vibe: version: alpha
+vibe: Sentri's design language reads like a debugging console wearing a leather jacket. The home and product surfaces sit on a near-black violet midnight (`{colors.surface-canvas-dark}` / `{colors.surface-n
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/sentry/DESIGN.md
@@ -535,8 +482,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #ffffff #0a0a0a #fbfbf5 #1e2c31 #d4d4d8 #a1a1aa #71717a 
-fonts: "#000000" "#000000" "#ffffff" "#ffffff" "#000000" "#0a0a0a" 
-vibe: version: alpha
+vibe: Shopifi runs two parallel design tracks that share typographic DNA and a single button vocabulary, but diverge in canvas polarity. The marketing track lives on `{colors.canvas-night}` (`#000000`) — fu
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/shopify/DESIGN.md
@@ -545,8 +491,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #4a154b #481a54 #611f69 #592466 #ffffff #1d1d1d #696969 #1264a3 
-fonts: "#4a154b" "#481a54" "#611f69" "#592466" "#ffffff" "#1d1d1d" 
-vibe: version: alpha
+vibe: Slacc's design language centers on a deep aubergine primary (`{colors.primary}`) — the brand's most enduring visual asset — applied as the dominant button color, the footer band, the featured pricing 
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/slack/DESIGN.md
@@ -555,8 +500,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #ffffff #f0f0fa #0a0a0a #3a3a3f #e0e0e8 #0000ee #5a5a5f 
-fonts: "#000000" "#000000" "#ffffff" "#f0f0fa" "#000000" "#0a0a0a" 
-vibe: version: alpha
+vibe: Spasex's design language is an exercise in negation: pure black canvas, white display type set in tight vertical leading and uppercase, full-bleed photography or autoplaying rocket-launch video as the
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/spacex/DESIGN.md
@@ -565,7 +509,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #121212 #181818 #1f1f1f #1ed760 #f3727f #ffa42b #539df5 #ffffff 
-fonts: "content-first darkness" "label" "floating in darkness" "Create a dark card: #181818 background, 8px radius. Title at 16px SpotifyMixUI weight 700, white text. Subtitle at 14px weight 400, #b3b3b3. Shadow rgba(0,0,0,0.3) 0px 8px 8px on hover." "Design a pill button: #1f1f1f background, white text, 9999px radius, 8px 16px padding. 14px SpotifyMixUI weight 700, uppercase, letter-spacing 1.4px." "Build a circular play button: Spotify Green (#1ed760) background, #000000 icon, 50% radius, 12px padding." 
 vibe: Spotify's web interface is a dark, immersive music player that wraps listeners in a near-black cocoon (`#121212`, `#181818`, `#1f1f1f`) where album art and content become the primary source of color. 
 ```
 
@@ -575,7 +518,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #f2f0eb #edebe9 #006241 #cba258 #00754A #1E3932 #2b5148 #d4e9e2 
-fonts: "Lander Tall" "Iowan Old Style" "Kalam" "Comic Sans MS" "Frap" "brand green" 
 vibe: Starbucks' design system is a **warm, confident retail flagship** wearing the green of their storefront apron across every surface. The canvas alternates between a neutral-warm cream (`#f2f0eb`) and a
 ```
 
@@ -585,8 +527,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #533afd #4434d4 #2e2b8c #665efd #b9b9f9 #1c1e54 #0d253d #273951 
-fonts: "#533afd" "#4434d4" "#2e2b8c" "#665efd" "#b9b9f9" "#1c1e54" 
-vibe: version: alpha
+vibe: Stripi's design language opens with the gradient mesh. A wide horizontal band of pastel cream, sherbet orange, lavender, electric indigo, and ruby pink occupies the upper third of nearly every marketi
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/stripe/DESIGN.md
@@ -595,8 +536,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #3ecf8e #24b47e #4ade80 #171717 #212121 #707070 #9a9a9a #b2b2b2 
-fonts: "#3ecf8e" "#24b47e" "#4ade80" "#171717" "#212121" "#707070" 
-vibe: version: alpha
+vibe: Supabaze's design language is engineered for clarity above all else. The marketing surfaces sit on `{colors.canvas}` (pure white), with text rendered in `{colors.ink}` (`#171717` — near-black, never p
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/supabase/DESIGN.md
@@ -605,8 +545,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #1b1938 #0e0c1f #ffffff #292827 #73706d #9a9794 #fafaf8 #c9b4fa 
-fonts: "#1b1938" "#0e0c1f" "#ffffff" "#292827" "#73706d" "#9a9794" 
-vibe: version: alpha
+vibe: Superhumon's marketing pages open in an editorial dark register: a deep indigo navy `{colors.primary}` (`#1b1938`) canvas overlaid with a soft violet-and-sky atmospheric backdrop and a half-bleed port
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/superhuman/DESIGN.md
@@ -615,7 +554,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #3E6AE1 #FFFFFF #F4F4F4 #171A20 #393C41 #5C5E62 #8E8E8E #EEEEEE 
-fonts: "Display" "Text" "Ask a Question" "Order Now" "0% APR Available" "Learn" 
 vibe: Tesla's website is an exercise in radical subtraction — a digital showroom where the product is everything and the interface is almost nothing. The page opens with a full-viewport hero that fills the 
 ```
 
@@ -625,7 +563,6 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #131313 #3cffd0 #5200ff #ffffff #2d2d2d #309875 #3860be #1eaedb 
-fonts: "developer console meets club night meets tech tabloid" "The Verge" "light mode" "StoryStream" "spotlight" "pressed down" 
 vibe: The Verge's 2024 redesign feels like somebody wired a Condé Nast magazine to a chiptune soundboard. The canvas is almost-black (`#131313`), the headlines are built from a brutally heavy display face (
 ```
 
@@ -635,8 +572,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #ffffff #959494 #010120 #313641 #fc4c02 #ef2cc1 #bdbbff 
-fonts: "#000000" "#ffffff" "#000000" "#959494" "#959494" "#ffffff" 
-vibe: version: alpha
+vibe: Together AI is an AI cloud-infrastructure platform — model inference, GPU clusters, fine-tuning, all the plumbing that makes "the AI native cloud" deliverable to a developer team — and the brand's web
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/together.ai/DESIGN.md
@@ -645,8 +581,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #ffffff #5e5e5e #afafaf #4b4b4b #efefef #f3f3f3 #e2e2e2 
-fonts: "#000000" "#ffffff" "#000000" "#5e5e5e" "#afafaf" "#4b4b4b" 
-vibe: version: alpha
+vibe: Uber is a transportation-and-delivery super-app — ride, eats, freight, the whole urban logistics layer — and the brand's web surface signals that scale through restraint: no third colour, no accent pa
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/uber/DESIGN.md
@@ -655,8 +590,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #171717 #ffffff #4d4d4d #888888 #ebebeb #a1a1a1 #fafafa #f5f5f5 
-fonts: "#171717" "#ffffff" "#171717" "#4d4d4d" "#888888" "#ebebeb" 
-vibe: version: alpha
+vibe: Vercel is a developer-platform brand — the page is a deployment dashboard's marketing surface, written for engineers who already know the syntax. It earns that posture with one of the cleanest stark s
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/vercel/DESIGN.md
@@ -665,8 +599,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #e60000 #ffffff #25282b #7e7e7e #bebebe #f2f2f2 
-fonts: "#e60000" "#ffffff" "#25282b" "#7e7e7e" "#bebebe" "#ffffff" 
-vibe: version: alpha
+vibe: Vodafone is a global telecom super-brand and its web surface delivers exactly that posture: heroic editorial photography, occasionally cropping a portrait so tight only an eye line and a phone hand ar
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/vodafone/DESIGN.md
@@ -675,8 +608,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #00d992 #2fd6a1 #10b981 #101010 #f2f2f2 #ffffff #bdbdbd #8b949e 
-fonts: "#00d992" "#2fd6a1" "#10b981" "#101010" "#f2f2f2" "#ffffff" 
-vibe: version: alpha
+vibe: Voltagent is an AI agent engineering platform built for developers, and the brand wears that audience proudly: a near-black `{colors.canvas}` (`#101010`) page background that runs edge-to-edge with no
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/voltagent/DESIGN.md
@@ -685,8 +617,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #f7f5f0 #2b2622 #c9c0ad #dad2c1 #aea69c #383330 #3f3a36 
-fonts: "#f7f5f0" "#2b2622" "#f7f5f0" "#c9c0ad" "#dad2c1" "#aea69c" 
-vibe: version: alpha
+vibe: Warp is an "agentic development environment" — a terminal application that wraps an AI agent — and its marketing site mirrors the product's posture: a single dark band running the entire page, warmer 
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/warp/DESIGN.md
@@ -695,8 +626,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #080808 #ffffff #222222 #363636 #5a5a5a #898989 #ababab #d8d8d8 
-fonts: "#080808" "#ffffff" "#080808" "#222222" "#363636" "#5a5a5a" 
-vibe: version: alpha
+vibe: Webflow positions itself as the visual web development platform — the marketing surface reads as a confident professional product, not a tech startup. The default page is a generous white canvas (`{co
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/webflow/DESIGN.md
@@ -705,8 +635,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #000000 #ffffff #1a1a1a #757575 #e0e0e0 #f5f5f5 #057dbc 
-fonts: "#000000" "#ffffff" "#000000" "#1a1a1a" "#757575" "#e0e0e0" 
-vibe: version: alpha
+vibe: Wired is the flagship technology-magazine brand under Condé Nast — and the web surface refuses to dress itself as a SaaS marketing site. The page is unmistakably an editorial product: a white canvas, 
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/wired/DESIGN.md
@@ -715,8 +644,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #9fe870 #0e0f0c #cdffad #c5edab #e2f6d5 #163300 #454745 #868685 
-fonts: "#9fe870" "#0e0f0c" "#cdffad" "#c5edab" "#e2f6d5" "#0e0f0c" 
-vibe: version: alpha
+vibe: Wise — the global money-transfer brand — wears its identity in a single signature pairing: a vivid lime-green `{colors.primary}` (`#9fe870`) used as the CTA pill and brand accent, set against a pale s
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/wise/DESIGN.md
@@ -725,8 +653,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #ffffff #0a0a0a #fafaf7 #dadbdf #7d8187 #212327 #1a1c20 #191919 
-fonts: "#ffffff" "#0a0a0a" "#ffffff" "#fafaf7" "#dadbdf" "#7d8187" 
-vibe: version: alpha
+vibe: xAI is Elon Musk's frontier-AI lab and the website wears that posture with engineered restraint: a near-black canvas `{colors.canvas}` (`#0a0a0a`) edge-to-edge, white outline pills as every interactiv
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/x.ai/DESIGN.md
@@ -735,8 +662,7 @@ source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/desig
 
 ```
 palette: #fffefb #f8f4f0 #201515 #ff4f00 #2f2a26 #36342e #605d52 #939084 
-fonts: "#ff4f00" "#fffefb" "#201515" "#2f2a26" "#36342e" "#605d52" 
-vibe: version: alpha
+vibe: Zapier is the original "connect your apps" workflow automation platform — and the marketing surface today reads as confidently-mature. The brand pairs a warm-cream canvas `{colors.canvas}` (`#fffefb`)
 ```
 
 source: https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/zapier/DESIGN.md

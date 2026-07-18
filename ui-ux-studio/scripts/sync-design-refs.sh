@@ -91,11 +91,19 @@ while IFS= read -r path; do
   # Extract unique hex colours (first 8)
   palettes=$(echo "$content" | grep -oE '#[0-9a-fA-F]{6}' | awk '!seen[$0]++' | head -8 | tr '\n' ' ' || true)
 
-  # Extract font-family names (best-effort)
-  fonts=$(echo "$content" | grep -ioE '"[^"]+"|font-family[^;]*' | head -6 | tr '\n' ' ' || true)
+  # Extract font-family names (scope to actual font declarations only)
+  fonts=$(echo "$content" | grep -iE 'font-family[^;]*:|^\s*font:' | grep -oE '"[^"]+"' | head -6 | tr '\n' ' ' || true)
 
-  # First non-heading, non-empty sentence (vibe line)
-  vibe=$(echo "$content" | grep -v '^#' | grep -v '^$' | head -20 | grep -m1 '[A-Za-z]' | cut -c1-200 || true)
+  # First real prose sentence — skip YAML front-matter block (between --- delimiters) and metadata lines
+  vibe=$(echo "$content" | awk '
+    /^---$/ { if (fm==0) { fm=1; next } else { fm=0; next } }
+    fm==1 { next }
+    /^#/ { next }
+    /^[[:space:]]*$/ { next }
+    /^[a-z_][a-z_-]*:/ { next }
+    /^[[:space:]]+[a-z_][a-z_-]*:/ { next }
+    { print; exit }
+  ' | cut -c1-200 || true)
 
   {
     echo "## ${brand_title}"
