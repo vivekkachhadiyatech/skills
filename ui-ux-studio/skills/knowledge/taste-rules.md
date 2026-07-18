@@ -39,7 +39,13 @@ Craft and anti-boring rules for the `ui-ux-build` skill. Apply these every time 
 - **Density is intentional:** editorial/marketing → generous (24–48px section gaps). Dashboard → compact (8–12px internal, 24px sections). Don't use the same density for every product type.
 - **Asymmetric rhythm over symmetric:** more space above a heading than below its preceding section. More left padding on text inside a bordered card than top/bottom.
 
+### Responsive layout
+
+- **Responsive is a redesign, not a shrink** — recompose nav, grid, type scale, spacing, and CTA placement per breakpoint (desktop/tablet/mobile), not just fluid scaling.
+
 ### Motion & easing
+
+> Full motion vocabulary, easing tiers, and the standards checklist live in `motion-and-animation.md` — apply them; do not restate here.
 
 - **Entrance:** `ease-out` (decelerate into place). CSS: `cubic-bezier(0, 0, 0.2, 1)`. Duration: 200–300ms.
 - **Exit:** `ease-in` (accelerate away). CSS: `cubic-bezier(0.4, 0, 1, 1)`. Duration: 150–200ms.
