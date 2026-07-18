@@ -21,9 +21,12 @@ repos** into the knowledge base.
 
 1. **Adaptive pipeline** — full planning pipeline for pages/products/redesigns;
    auto-skips planning for small/in-project component builds.
-2. **Interactive intake with recommendations** — the product-understanding stage asks
-   the user a small batched set of questions, each carrying an inferred *recommended*
-   default (the `AskUserQuestion` pattern), so the user accepts fast or overrides.
+2. **Interactive intake with a zero-assumption gate** — the skill MUST clarify, not
+   assume. When it is not 100% confident it understands the request, or needs more
+   detail, it asks the user (the `AskUserQuestion` pattern — batched questions, each
+   carrying an inferred *recommended* default so the user accepts fast or overrides) and
+   **waits**. It proceeds only when fully confident. It never fills gaps with assumptions
+   and never proceeds past an ambiguity. See **Zero-assumption gate** below.
 3. **Adversarial scoring** — after emit, `ui-ux-build` invokes `ui-ux-review` in a new
    **scored mode** (12-category 0–100 scorecard + findings) as an independent grader,
    then fixes findings (≤2 refine rounds).
@@ -68,6 +71,26 @@ disposition. Rules:
 The sync script FAILS LOUD if it finds a source file type not in this table (a new file
 class must be classified, not ignored).
 
+## Zero-assumption gate (hard, global — applies to BOTH paths)
+
+The skill must never guess its way past missing or ambiguous requirements. It aligns with
+Rule 1 but stricter: where Rule 1 says "state assumptions," here the skill **resolves** them
+by asking.
+
+- **Confidence test before acting:** at Stage 0 and before each irreversible generation
+  step, the skill judges whether it is 100% confident it understands what to build. If not
+  — or if a detail it needs is absent — it STOPS and asks.
+- **Ask, then wait:** clarify via `AskUserQuestion` (batched, recommended defaults). Do not
+  emit code, tokens, or a plan while a clarifying question is open.
+- **Applies to small builds too:** e.g. "add a button" in a project with two button
+  variants, or with no discoverable token set, is ambiguous → ask which variant / confirm
+  the token source before emitting. A small task is not an excuse to assume.
+- **No silent-assumption fallback.** If `AskUserQuestion` is unavailable in the harness,
+  the skill still surfaces the questions in plain text and **blocks** until answered — it
+  does NOT proceed on an assumptions block.
+- **Only genuine 100% confidence proceeds** without a question. Recommended defaults reduce
+  the *cost* of asking; they never replace asking when confidence is short.
+
 ## Architecture
 
 Rework within the existing v1 plugin `ui-ux-studio` (do not fork a new plugin). Match the
@@ -107,7 +130,8 @@ ui-ux-studio/
   - Never mix ad-hoc tokens into a project that already has a system.
 
 ### Small path
-Scan → craft+emit conforming to the found system (or vibe if greenfield) → lightweight
+Scan → (zero-assumption gate: if the request or the token source is ambiguous, ask first)
+→ craft+emit conforming to the found system (or vibe if greenfield) → lightweight
 self-check (contrast + states) → attestation. No planning stages, no full adversarial loop.
 
 ### Page path — full pipeline (stages map to the 22-point wishlist)
@@ -206,6 +230,10 @@ manifest doubles as an attribution ledger.
 - **Adversarial round-trip test:** build emits → `ui-ux-review` scored mode returns a
   scorecard → findings drive a refine round → re-score.
 - **Adaptive-routing test:** "build me a button" classifies `small` and skips planning.
+- **Zero-assumption-gate test:** an ambiguous request (e.g. "add a button" in a fixture
+  with two button variants, or a page prompt missing the conversion goal) → assert the
+  skill ASKS a clarifying question and emits NO code/tokens/plan until answered. It must
+  not proceed on an assumption.
 - Follow the repo's `evals/` convention.
 
 ## Open items (resolve during implementation — Rule 17)
@@ -216,7 +244,9 @@ manifest doubles as an attribution ledger.
 2. Decide the scorecard category weights (start equal-weight; tune if a category proves
    noisy).
 3. Confirm `AskUserQuestion`-style intake is invokable from within a skill's runtime in
-   the target harness; if not, degrade to a written assumptions block the user can correct.
+   the target harness. Per the zero-assumption gate, the no-`AskUserQuestion` fallback is
+   plain-text questions that **block** until answered — never a proceed-on-assumptions
+   path. (Resolved: clarify-and-wait, no silent assumptions.)
 
 ## Out of scope
 
