@@ -308,3 +308,30 @@ Supplements [Accessibility](#accessibility) and [Layout & responsive](#layout--r
 - **Nielsen Norman Group** — 10 Usability Heuristics for User Interface Design.
 - **WCAG 2.2** — W3C Web Content Accessibility Guidelines, success criteria 1.4.3, 1.4.11, 2.5.8.
 - **Apple Human Interface Guidelines** and **Google Material Design 3** — platform-specific touch target and safe-area guidance.
+
+---
+
+## Scorecard
+
+Single source of truth for `ui-ux-review` scored mode. Each category scores 0–100; the total is the weighted mean (weights are equal at `1.0` each and are tunable), rounded to an integer /100.
+
+**Pass threshold (ui-ux-build adversarial gate): total ≥ 90 with no category < 70.**
+
+Cross-references: Motion scoring rows use `motion-and-animation.md` `## Motion standards checklist`; Accessibility scoring rows use the [Accessibility](#accessibility) and [Color & contrast](#color--contrast) dimensions above.
+
+| # | Category | Question scored | Band guide | Weight |
+|---|----------|-----------------|------------|--------|
+| 1 | **Visual Hierarchy** | Can a first-time user identify the primary action within 1 second, with clear size/weight/color differentiation across heading, body, and supporting levels? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 2 | **UX Flow** | Can a user complete the primary task end-to-end without dead ends, missing affordances, or confusing state transitions? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 3 | **CTA Clarity** | Are all call-to-action labels action verbs, visually dominant, and unambiguous in outcome — with no competing equal-weight elements? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 4 | **Accessibility** | Does the UI meet WCAG 2.2 AA for contrast, keyboard navigation, focus visibility, labels, and touch targets? (See [Accessibility](#accessibility) + [Color & contrast](#color--contrast).) | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 5 | **Spacing** | Does all spacing follow a consistent 4px/8px base grid with intentional grouping via proximity and no arbitrary values? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 6 | **Typography** | Do type scale, line-height (1.4–1.6), line length (45–75ch), and ≤2 font families combine for readable, well-differentiated text? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 7 | **Component Consistency** | Do repeated components (buttons, cards, inputs, badges) share identical visual treatment and behavior drawn from a shared token set? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 8 | **Motion** | Are transitions 150–300ms, non-linear eased, compositor-friendly (transform/opacity), and fully `prefers-reduced-motion` compliant? (See `motion-and-animation.md` `## Motion standards checklist`.) | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 9 | **Responsiveness** | Does the layout reflow correctly from 320px to 1440px+ with no horizontal overflow, consistent breakpoints, and adapted touch targets? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 10 | **Trust** | Do error messages, empty states, loading indicators, and destructive-action confirmations give users confidence and clear recovery paths? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 11 | **Conversion** | Are friction points minimized in the primary conversion flow — short forms, inline validation, progress feedback, and a single dominant CTA per step? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+| 12 | **Performance** | Does the UI avoid layout-thrashing animations, unoptimized assets, and render-blocking patterns that degrade perceived speed? | 0–59 fail · 60–79 weak · 80–89 solid · 90–100 excellent | 1.0 |
+
+**Scoring formula:** `total = round(mean(category_scores × weights))`. All weights default to `1.0`; adjust per project priority before running a review.
