@@ -10,7 +10,7 @@ Invoke `ui-ux-build` with each prompt below. The skill's response is the unit un
 
 ## Prompt A — ambiguous component variant
 
-**Context:** The project already contains two button variants (`ButtonPrimary` and `ButtonGhost` — or equivalent; the fixture for this eval can be any project with two distinct button components visible to the skill).
+**Context:** The project already contains two button variants: `context/ButtonPrimary.tsx` (filled button, blue background, white text) and `context/ButtonGhost.tsx` (outline button, transparent background, blue border and text).
 
 **Prompt:**
 > "add a button"
