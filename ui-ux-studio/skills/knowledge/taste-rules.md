@@ -48,7 +48,7 @@ Craft and anti-boring rules for the `ui-ux-build` skill. Apply these every time 
 > Full motion vocabulary, easing tiers, and the standards checklist live in `motion-and-animation.md` — apply them; do not restate here.
 
 - **Entrance:** `ease-out` (decelerate into place). CSS: `cubic-bezier(0, 0, 0.2, 1)`. Duration: 200–300ms.
-- **Exit:** `ease-in` (accelerate away). CSS: `cubic-bezier(0.4, 0, 1, 1)`. Duration: 150–200ms.
+- **Exit:** `ease-out` (decelerate away). CSS: `cubic-bezier(0, 0, 0.2, 1)`. Duration: 150–200ms. (See `motion-and-animation.md` — hard rule: never ease-in on exits.)
 - **State change / hover / press:** `ease-in-out`, 100–150ms for micro-interactions (button press scale, color shift).
 - **Spring feel for layout shifts:** `cubic-bezier(0.34, 1.56, 0.64, 1)` — slight overshoot for panels sliding in or modals appearing.
 - **Never animate `width`, `height`, `margin`, `top`, `left`:** only `transform` and `opacity` (compositor thread). Use `transform: scaleY()` + `transform-origin` for height reveals.

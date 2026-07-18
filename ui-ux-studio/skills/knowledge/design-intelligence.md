@@ -23,7 +23,7 @@ Pick the hue family first, then tune saturation and lightness to the product's t
 |----------|-------------------|--------------------|-------|--------------|
 | **Enterprise / SaaS** | Cool blues (210–230°) | Neutral grey, slate | Playful warm palettes; excessive saturation | Stability; users trust calm, consistent interfaces |
 | **Healthcare** | Clinical blues (200–215°) + white | Sage / muted teal | Aggressive reds (implies emergency); deep purples | Cleanliness, precision; high-contrast text essential |
-| **Fintech** | Deep navy or dark teal (220–185°) | Gold / amber accents | Frivolous pastels; neon greens | Authority, security; dark palette signals weight and trust |
+| **Fintech** | Deep navy or dark teal (185–220°) | Gold / amber accents | Frivolous pastels; neon greens | Authority, security; dark palette signals weight and trust |
 | **Cybersecurity** | Dark backgrounds + cool cyan/green (165–195°) | Amber warnings | Soft pastels; warm oranges as primary | Technical competence; dark-mode-first is expected |
 | **Gaming** | Depends on genre — vibrant purples/blues for competitive; earthy tones for RPG | Neon accents, gradients | Muted corporate palettes; plain white bg | Energy and immersion; high-saturation is the norm |
 | **Education** | Warm blues (215°) or friendly teals; brighter for K-12, deeper for higher ed | Yellow / green highlights | Cold, clinical whites; overly dark UIs | Approachability and focus; colour signals grade level |
@@ -198,7 +198,7 @@ Choose the visual style before production starts. Mixing styles reads as inconsi
 
 ## Design principles
 
-Distilled from Apple's eight design principles (WWDC 2026) via the `emilkowalski/skills` apple-design source. Applied to UI/UX in general, not Apple-only products.
+Distilled from Apple's design principles (via emilkowalski/skills apple-design) applied to UI/UX in general, not Apple-only products.
 
 ### 1. Purpose
 

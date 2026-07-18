@@ -34,7 +34,7 @@ The fields below define what the build skill must know before generating a page.
 | **Trust level required** | Low (curiosity) / Medium (lead) / High (purchase / data access) | Correlates with primary goal: sign-up ≈ medium; payment / health / finance ≈ high. | Explicitly unclear or the product touches sensitive data/money. |
 | **Market segment** | B2B enterprise / B2B SMB / prosumer / consumer | Inferred from persona and pricing signals. "Per seat" pricing → B2B. "Free to start" → SMB or consumer. | Segment is unstated and it changes IA significantly. |
 | **Pricing model** | Free / freemium / subscription / one-time / usage-based / marketplace fee | Named in the prompt; if not named, note as unknown. Do not guess a pricing model. | Pricing is not stated — it changes conversion strategy fundamentally. |
-| **Competitors** | 1–3 products the user positions against | Named explicitly, or inferred from category (e.g., fintech API → Stripe, Plaid). List as assumptions if inferred. | Competitors matter for differentiation copy; ask if unknown. |
+| **Competitors** | 1–3 products the user positions against | Named explicitly, or inferred from category (e.g., fintech API → Stripe, Plaid). Do not infer silently; confirm inferred competitors with the user. | Competitors matter for differentiation copy; ask if unknown. |
 
 ### Confidence rule
 
