@@ -43,3 +43,29 @@ Only enter this mode when the user explicitly passes `--fix`.
 - Apply the findings as edits to source files in the working tree on the current branch.
 - Never auto-commit. Never touch files outside the working tree.
 - After applying, output a diff summary: files changed, lines added/removed, findings addressed vs. skipped (with reason for any skip).
+
+## Scored mode
+
+Triggered when the user passes `--score` OR when this skill is invoked as an adversarial grader by `ui-ux-build`.
+
+**Behavior:**
+
+1. Read `../knowledge/ux-rubric.md` `## Scorecard` — the single source of truth for the 12 categories, weights, band guide, and pass threshold. Do not restate them here.
+2. Score each of the 12 categories 0–100 with a one-line justification.
+3. Compute the weighted total per the weights defined in the Scorecard.
+4. Output the scorecard table followed by the standard findings table (same format as `## Output`).
+
+**Output shape:**
+
+```
+| Category | Score | Note |
+|----------|-------|------|
+| …        | NN    | one-line justification |
+… (12 rows, one per Scorecard category) …
+
+**Total: NN/100**  (pass = >=90 and no category <70)
+```
+
+Followed by the findings table from `## Output`.
+
+**READ-ONLY** — same as default review mode. No edits are applied.
