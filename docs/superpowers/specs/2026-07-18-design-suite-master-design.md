@@ -43,48 +43,51 @@ map 1:1 onto the nine target stages:
 | designer-toolkit | 7/3 | design rationale, presentations, case studies, UX writing, adoption |
 | visual-critique | 7/2 | hierarchy, brand consistency, composition, typography, colour, affordance, density |
 
-## Packaging (decided)
+## Packaging (decided — repo-wide marketplace monorepo)
 
-A **marketplace** of individually-installable plugins + a shared core + an orchestrator:
+The whole repo is ONE marketplace (`.claude-plugin/marketplace.json`, `metadata.pluginRoot:
+"./plugins"`). Plugins are grouped by suite under `plugins/<suite>/<plugin>/`. Every plugin
+is **self-contained** (Owl-Listener/freshtechbro pattern verified via R&D): its skills read
+its own `../knowledge/` (within-plugin relative paths survive marketplace install;
+cross-plugin file paths do NOT — verified pitfall). There is **no `shared/` dir and no sync
+step** — cross-plugin needs are met by **skill calls, not shared files** (cross-plugin skill
+invocation via `/plugin:skill` + `dependencies` is confirmed to work).
 
 ```
-design-suite/                         ← marketplace root (.claude-plugin/marketplace.json lists all)
-  design-core/                        ← PLUGIN: shared knowledge + the orchestrator skill
-    .claude-plugin/plugin.json
-    skills/
-      design-orchestrator/SKILL.md    ← MAIN skill: zero-assumption gate → route to stage sub-skills
-      knowledge/
-        references-full.md  taste-rules.md  motion-and-animation.md
-        design-intelligence.md  product-and-ux-strategy.md  ux-rubric.md (+ Scorecard)
-        landing-craft.md            ← Lenis/GSAP/Barba/Swiper recipe (from unitedcarriers decode)
-        SOURCES-COVERAGE.md         ← every distilled upstream file, MIT-credited, fail-loud
-    scripts/sync-*                    ← regenerable KB (brands, upstream distills)
-    NOTICE                            ← MIT notices: Owl-Listener, emil, VoltAgent, jiji262 (as used)
-
-  design-research/        ← PLUGIN (installable alone)   design-research skills/cmds
-  ux-strategy/            ← PLUGIN                        ux-strategy
-  design-systems/         ← PLUGIN                        design-systems
-  ui-design/              ← PLUGIN   (absorbs ui-ux-build: reference-grounded, anti-boring build)
-  interaction-design/     ← PLUGIN                        interaction/motion (emil-grounded)
-  prototyping-testing/    ← PLUGIN                        prototyping, heuristic eval, A/B
-  design-ops/             ← PLUGIN                        critique frameworks, handoff, debt
-  designer-toolkit/       ← PLUGIN                        rationale, decks, case studies, UX writing
-  visual-critique/        ← PLUGIN   (absorbs ui-ux-review: multi-input audit + scored /100 review)
-  interactive-landing-page/ ← PLUGIN  NET-NEW premium interactive landing builder
+<repo>/
+  .claude-plugin/marketplace.json      ← ONE catalog, pluginRoot ./plugins
+  plugins/
+    system-design/system-design-skills/   ← existing suite (migrated off source ".")
+    design/                               ← the design suite
+      orchestrator/        skills/orchestrate/   (deps: the stage plugins; holds no KB — routes)
+      design-references/   skills/retrieve/  knowledge/references/*.design.md + INDEX
+                           ↑ OWNS the GROWING corpus + synthesis method; a skill returns chosen refs
+      ui-design/           skills/build/     knowledge/ (taste-rules, craft, anti-boring)   deps: design-references
+      visual-critique/     skills/critique/  knowledge/ (ux-rubric + Scorecard)             ← owns the rubric
+      interaction-design/  knowledge/ (motion, GSAP/Motion.dev, emil)
+      interactive-landing-page/ knowledge/ (landing-craft)   deps: design-references, ui-design
+      design-research/  ux-strategy/  design-systems/  prototyping-testing/  design-ops/  designer-toolkit/
+  docs/  scripts/  REFERENCES.md  NOTICE  CLAUDE.md  RULES.md  README.md  LICENSE
 ```
 
-- **Dependency model:** every stage plugin depends on `design-core` (KB + shared rubric).
-  Installing a stage plugin alone pulls `design-core`. Installing the full suite = all
-  plugins. The orchestrator (in core) calls stage sub-skills by name; if a stage plugin
-  isn't installed, it says so and degrades gracefully (Rule 12 — never silently skip).
-- **Thin-skill pattern** throughout: SKILL.md orchestrates and reads `../knowledge/*.md`
-  (in core) or the plugin's own knowledge slice. Substance lives in knowledge docs.
-- **Fate of `ui-ux-studio` v2:** its capabilities are absorbed (ui-ux-build → `ui-design`,
-  ui-ux-review → `visual-critique`, KB → `design-core/knowledge`). Decide at Phase 0
-  whether to deprecate the old plugin or leave it in place; do not run both as the
-  advertised path (Rule 7 — surface the conflict, pick one).
+- **Knowledge lives with the plugin that owns the concern** (easy to maintain, self-contained).
+  Each plugin's skills read `../knowledge/` (within-plugin, install-safe).
+- **No shared KB by file reference; share BEHAVIORS via skill calls.** The rubric lives only
+  in `visual-critique`; `ui-design` never reads it — the orchestrator *calls* `visual-critique`
+  to score. This removes the drift class that bit v2 (scorecard mismatch).
+- **Single owner for the growing corpus:** `design-references` owns the reference corpus +
+  synthesis method and exposes a `retrieve` skill. `ui-design` / `interactive-landing-page`
+  declare a `dependencies` on it and call `retrieve` (no file sharing). Add-a-reference = drop
+  a `.design.md` into `design-references/knowledge/references/` → one place, grows over time.
+- **Dependency model:** stage plugins declare `dependencies` in `plugin.json`; the orchestrator
+  depends on the stages it routes to. Installing a plugin pulls its deps; each plugin is also
+  installable standalone. If a routed stage isn't installed, the orchestrator says so (Rule 12).
+- **Fate of `ui-ux-studio` v2:** migrated to `plugins/design/ui-ux-studio`, marked SUPERSEDED
+  in the marketplace; its capabilities are absorbed into the design plugins (ui-ux-build →
+  `ui-design`, ui-ux-review → `visual-critique`, KB → the owning plugins / `design-references`).
+  Kept installable during migration; not the advertised path (Rule 7).
 
-## The orchestrator (design-core/skills/design-orchestrator)
+## The orchestrator (plugins/design/orchestrator)
 
 Entry skill. Contract:
 1. **Zero-assumption gate** (carried over from v2, hard): when <100% confident of the
@@ -121,13 +124,17 @@ that plugin (MIT, credited) + folding in our v2 assets + net-new where the marke
 corresponding skill (or is deliberately merged) in the matching plugin, tracked in a
 per-plugin coverage manifest so nothing is silently dropped (Rule 12).
 
-## Knowledge core (single source of truth)
+## Knowledge (owned per plugin — no shared core)
 
-Reuse v2's KB verbatim where possible (references-full 74 brands, taste-rules, motion,
-design-intelligence, product-and-ux-strategy, ux-rubric+Scorecard) + new `landing-craft.md`
-+ distilled Owl-Listener stage knowledge. All regenerable via `scripts/sync-*`; a
-`SOURCES-COVERAGE.md` classifies every upstream file with a MIT-attribution ledger and
-fails loud on anything unclassified.
+Knowledge lives in the plugin that owns the concern; there is no shared KB dir. Reuse v2's
+KB verbatim, placed with its owner: taste-rules/craft → `ui-design`; ux-rubric+Scorecard →
+`visual-critique`; motion → `interaction-design`; product-and-ux-strategy → `ux-strategy`;
+the reference corpus + synthesis + `landing-craft.md` → `design-references` (corpus) and
+`interactive-landing-page` (landing recipe). Each distilled doc carries a `## Sources` note;
+each plugin has a `SOURCES-COVERAGE.md` classifying its upstream files with an MIT/Apache
+attribution ledger, fail-loud on anything unclassified. Cross-plugin knowledge needs are met
+by **skill calls** (e.g. call `design-references:retrieve`, `visual-critique:critique`), never
+by reading another plugin's files.
 
 ### The KB is a GROWING corpus (core differentiator)
 
@@ -241,10 +248,13 @@ any of their content (open item).
 
 ## Phasing (each phase = its own spec/plan/build)
 
-- **Phase 0 — Foundation:** marketplace scaffold, `design-core` (KB migrated from v2 +
-  landing-craft), the orchestrator skill + zero-assumption gate + routing, coverage-manifest
-  tooling, decide v2 deprecation. Deliverable: orchestrator routes to the two absorbed
-  skills (ui-design, visual-critique) end-to-end.
+- **Phase 0 — Foundation:** repo already restructured to the `plugins/` monorepo. Build the
+  design suite's spine as SEPARATE modular plugins under `plugins/design/`: `orchestrator`
+  (gate + routing + adversarial score + system.md), `design-references` (growing corpus +
+  `retrieve` skill), `ui-design` (build via synthesis, deps design-references), `visual-critique`
+  (absorb v2 review, owns rubric), + the `@google/design.md` lint contrast gate. Cross-plugin
+  skill calls (confirmed working) wire them. Deliverable: orchestrator routes build→score
+  end-to-end across the modular plugins.
 - **Phases 1–8 — Stage plugins:** one plugin per remaining stage, distilled from
   Owl-Listener + v2 assets, each with its coverage manifest and evals. Order by leverage:
   visual-critique, ui-design (absorb v2 first) → interaction-design → ux-strategy →
@@ -256,14 +266,15 @@ any of their content (open item).
 
 - One orchestrator entry that routes any design request through the right stage(s) with
   the zero-assumption gate intact.
-- Every stage plugin installable standalone (pulls `design-core`); full-suite install works.
+- Every stage plugin installable standalone (declares its `dependencies`); full-suite install works.
 - Any-input audit (URL/screenshot/source/Figma) → scored /100 fix list.
 - A generated interactive landing page that reproduces the Lenis/GSAP craft tier and passes
   the adversarial ≥90 gate with reduced-motion support.
 - Coverage manifest shows every Owl-Listener design-practice skill accounted for.
 - **Growing-corpus + synthesis:** a new reference can be added via the documented path
-  (drop-in → sync → indexed) with no skill-code change; a build blends ≥2 distinct sources
-  with named provenance and never clones a single reference verbatim.
+  (drop a `.design.md` into `design-references/knowledge/references/` → re-index) with no
+  skill-code change; a build blends ≥2 distinct sources with named provenance and never
+  clones a single reference verbatim.
 
 ## Testing / verification (Rule 9)
 
@@ -274,9 +285,12 @@ any of their content (open item).
 
 ## Open items (resolve during phase design)
 
-1. v2 deprecation vs coexistence — pick one before Phase 0 ships (Rule 7).
-2. Orchestrator's cross-plugin skill discovery/call mechanism in the target harness
-   (how one plugin's skill invokes another plugin's skill) — verify feasibility.
+1. ~~v2 deprecation vs coexistence~~ RESOLVED — migrated to `plugins/design/ui-ux-studio`,
+   marked SUPERSEDED in the marketplace, absorbed during the design phases, kept installable
+   during migration.
+2. ~~Cross-plugin skill invocation feasibility~~ RESOLVED (R&D) — a skill in one plugin CAN
+   invoke `/plugin:skill` in another installed plugin; declare `dependencies` in plugin.json.
+   Confirms the fully-modular design; no co-location needed.
 3. Production-framework target for interactive-landing-page (Next.js vs Vite+React vs
    framework-agnostic HTML+GSAP) — decide in Phase 9 design.
 4. Licenses of the non-MIT-confirmed upstreams before distilling their content.

@@ -1,5 +1,14 @@
 # Design Suite — Phase 0 (Foundation Spine) Implementation Plan
 
+> **⚠️ SUPERSEDED — regenerate before executing.** This plan predates the 2026-07-19 repo
+> restructure. It assumes a single `design-core` plugin with a `shared/`+sync KB and
+> co-located skills. Final architecture is MODULAR: separate plugins under `plugins/design/`
+> (`orchestrator`, `design-references`, `ui-design`, `visual-critique`), knowledge owned per
+> plugin, cross-plugin **skill calls** (not shared files), no `shared/`, no sync. Regenerate
+> from the updated master spec's Packaging + Phase 0 sections. Task *content* (DESIGN.md
+> format, design.md lint contrast gate, synthesis, zero-assumption gate, evals) still
+> applies — only file paths + plugin boundaries change.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Ship the design-suite foundation spine — a `design-core` plugin with the orchestrator, the DESIGN.md-format knowledge core, a combinatorial-synthesis build path, an absorbed multi-input scored critique, and the `@google/design.md` CLI wired as the deterministic WCAG-contrast gate — proving the whole risky pattern end-to-end before scaling to all nine stages.
