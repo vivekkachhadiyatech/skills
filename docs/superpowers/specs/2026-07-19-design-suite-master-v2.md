@@ -103,6 +103,20 @@ Full source→take detail in the R&D doc §1. Summary:
 - **google-labs design.md is ALPHA** — distill the logic, depend on the CLI behind our own thin
   wrapper, pin a version; own the contract not their internals.
 
+## Sourcing policy (locked)
+
+- **Distill knowledge, don't vendor files.** Read upstream, transcribe the *concrete, testable*
+  rules (exact gates, numbers, easings, token ranges — never vague summaries) into OUR coherent,
+  in-schema KB; reconcile conflicts (Rule 7); credit in `NOTICE` + per-doc `## Sources` +
+  `REFERENCES.md`. No upstream skill/KB files are copied into the repo.
+- **Depend on tools/libs directly — do NOT distill them.** The deterministic contrast math =
+  the `@google/design.md` CLI (wrapped, pinned); animation = the real GSAP/Motion/Lenis libs;
+  rendered-a11y = chrome-devtools Lighthouse. This is lossless where fidelity matters most.
+- **Fidelity guard:** each plugin ships an eval that fails if a distilled rule stops catching
+  its defect (as v2 did) — so distilled ≈ original is verified, not assumed.
+- **Hard exclusions:** wonjyou/design-audit UNLICENSED → re-express from primary sources only;
+  VoltAgent brands → link-only few-shot, never vendored.
+
 ## Top risks (+ mitigations)
 
 1. design.md alpha may shift under the foundation plugins → wrap + pin + own the contract.
