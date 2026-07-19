@@ -1,5 +1,8 @@
 # Design Suite — Master Architecture Spec
 
+> **⚠️ SUPERSEDED by `2026-07-19-design-suite-master-v2.md`** (research-grounded replan). Kept for history.
+
+
 **Date:** 2026-07-18
 **Branch:** `feat/design-suite`
 **Status:** Architecture design → decomposes into phase specs/plans
