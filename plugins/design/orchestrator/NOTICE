@@ -1,0 +1,13 @@
+This plugin incorporates patterns and ideas from the following sources:
+
+1. Zero-assumption gate + adversarial loop design pattern (v2) — MIT license
+   - Core orchestration logic for design routing and scoring
+
+2. Dammyjay93 system.md pattern
+   - Token persistence and design system documentation strategy
+
+3. julianoczkowski design-flow pattern
+   - Design request routing and workflow orchestration
+
+No vendored code is included. These attributions document the original sources
+of architectural patterns and design principles used in the orchestrator.
