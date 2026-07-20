@@ -1,0 +1,17 @@
+ux-strategy knowledge base — sourcing notices
+
+## First-party content (MIT)
+product-and-ux-strategy.md — original content produced for this plugin.
+strategy-methods.md — original first-party methods (competitive analysis, experience map,
+service blueprint, design principles, IA) produced for this plugin.
+
+## Distilled sources (upstream files NOT vendored)
+
+### Owl-Listener/awesome-design-md (MIT)
+Taxonomy structure (element classification and labeling conventions) distilled into
+strategy-methods.md. License: MIT. Notices retained; no files copied.
+
+### julianoczkowski/design-system-prompt (Apache-2.0)
+Information architecture procedure (card-sort synthesis, nav model patterns) distilled
+into strategy-methods.md § Information architecture. License: Apache-2.0. Notices
+retained; no files copied.

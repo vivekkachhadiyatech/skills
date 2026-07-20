@@ -47,6 +47,11 @@
       "name": "orchestrator",
       "source": "./plugins/design/orchestrator",
       "description": "Design-suite entry: zero-assumption gate → route → adversarial score → system.md persist."
+    },
+    {
+      "name": "ux-strategy",
+      "source": "./plugins/design/ux-strategy",
+      "description": "Product direction: competitive analysis, design principles, experience/service maps, IA."
     }
   ]
 }
