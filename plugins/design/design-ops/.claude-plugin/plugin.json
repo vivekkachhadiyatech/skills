@@ -1,0 +1,9 @@
+{
+  "name": "design-ops",
+  "version": "0.1.0",
+  "description": "Design ops layer: dev-ready handoff specs with scored audit via visual-critique, and a design-debt ledger with drift detection against the project DESIGN.md / system.md.",
+  "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
+  "keywords": ["design", "handoff", "design-debt", "drift", "tokens", "a11y"],
+  "license": "MIT",
+  "dependencies": ["visual-critique"]
+}

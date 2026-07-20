@@ -62,6 +62,11 @@
       "name": "prototyping-testing",
       "source": "./plugins/design/prototyping-testing",
       "description": "Fidelity ladder (paper→wireframe→hi-fi→coded) + Nielsen-10 heuristic evaluation (0–4 severity) + browser QA via Lighthouse. Contrast/a11y delegated to quality-gate; nothing self-attests."
+    },
+    {
+      "name": "design-ops",
+      "source": "./plugins/design/design-ops",
+      "description": "Design ops layer: dev-ready handoff specs (tokens, states, breakpoints, a11y) with scored audit delegated to visual-critique; design-debt ledger with drift detection against project DESIGN.md."
     }
   ]
 }
