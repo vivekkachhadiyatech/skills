@@ -6,10 +6,15 @@ set -uo pipefail
 type=""; prompt=""; aspect="16:9"; resolution="720p"
 while [ $# -gt 0 ]; do
   case "$1" in
-    --type) type="${2:-}"; shift 2;;
-    --prompt) prompt="${2:-}"; shift 2;;
-    --aspect) aspect="${2:-}"; shift 2;;
-    --resolution) resolution="${2:-}"; shift 2;;
+    --type|--prompt|--aspect|--resolution)
+      [ $# -ge 2 ] || { echo "ERROR: $1 requires a value" >&2; exit 4; }
+      case "$1" in
+        --type) type="$2";;
+        --prompt) prompt="$2";;
+        --aspect) aspect="$2";;
+        --resolution) resolution="$2";;
+      esac
+      shift 2;;
     *) echo "Unknown arg: $1" >&2; exit 4;;
   esac
 done

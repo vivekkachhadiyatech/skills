@@ -25,4 +25,9 @@ check "unconfirmed requires confirm" 'echo "$out" | grep -q "MEDIA_ASSET_CONFIRM
 # 4. Key never leaked to output on any guard path
 check "key never echoed" '! echo "$out" | grep -q "dummy"'
 
+# 5. Trailing flag with no value → exit 4, does not hang (10s timeout guard)
+if command -v timeout >/dev/null 2>&1; then TO="timeout 10"; else TO=""; fi
+( unset FAL_KEY; $TO "$gen" --type >/dev/null 2>&1 ); rc=$?
+check "trailing flag no value exits 4 (no hang)" "[ $rc -eq 4 ]"
+
 exit $fail
