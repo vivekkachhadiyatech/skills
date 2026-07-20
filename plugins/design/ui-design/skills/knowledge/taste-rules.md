@@ -1,6 +1,6 @@
 # Taste Rules
 
-Craft and anti-boring rules for the `ui-ux-build` skill. Apply these every time UI is generated. Read alongside `ux-rubric.md` (evaluation lens); this doc is the **build** lens.
+Craft and anti-boring rules for the `ui-design` skill. Apply these every time UI is generated. Read alongside `ux-rubric.md` (evaluation lens); this doc is the **build** lens.
 
 ---
 
@@ -90,7 +90,7 @@ These patterns signal templated, low-craft output. Zero of them may appear in ge
 
 ## Output contract
 
-Every response from `ui-ux-build` MUST include a brief craft attestation block. Place it after the code, before any explanation:
+Every response from `ui-design` MUST include a brief craft attestation block. Place it after the code, before any explanation:
 
 ```
 <!-- craft attestation

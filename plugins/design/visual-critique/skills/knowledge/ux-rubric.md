@@ -1,6 +1,6 @@
 # UX Review Rubric
 
-Evaluation dimensions for the `ui-ux-review` skill. Each dimension supplies: what to check, a pass heuristic, severity guidance, and concrete fix examples.
+Evaluation dimensions for the `visual-critique` skill. Each dimension supplies: what to check, a pass heuristic, severity guidance, and concrete fix examples.
 
 ## Dimension index
 
@@ -313,9 +313,9 @@ Supplements [Accessibility](#accessibility) and [Layout & responsive](#layout--r
 
 ## Scorecard
 
-Single source of truth for `ui-ux-review` scored mode. Each category scores 0–100; the total is the weighted mean (weights are equal at `1.0` each and are tunable), rounded to an integer /100.
+Single source of truth for `visual-critique` scored mode. Each category scores 0–100; the total is the weighted mean (weights are equal at `1.0` each and are tunable), rounded to an integer /100.
 
-**Pass threshold (ui-ux-build adversarial gate): total ≥ 90 with no category < 70.**
+**Pass threshold (ui-design adversarial gate): total ≥ 90 with no category < 70.**
 
 Cross-references: Motion scoring rows use `motion-and-animation.md` `## Motion standards checklist`; Accessibility scoring rows use the [Accessibility](#accessibility) and [Color & contrast](#color--contrast) dimensions above.
 

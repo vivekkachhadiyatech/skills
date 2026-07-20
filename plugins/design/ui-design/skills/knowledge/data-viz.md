@@ -1,6 +1,6 @@
 # Data Visualization Craft
 
-NET-NEW first-party craft reference for `ui-ux-build`. No single upstream source ships these rules in this form. Apply whenever a chart, graph, or data display is part of the build. Read alongside `design-intelligence.md` component intelligence (chart signal row).
+NET-NEW first-party craft reference for `ui-design`. No single upstream source ships these rules in this form. Apply whenever a chart, graph, or data display is part of the build. Read alongside `design-intelligence.md` component intelligence (chart signal row).
 
 ---
 

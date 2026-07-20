@@ -1,6 +1,6 @@
 # Design Intelligence
 
-Component, color, and layout decision reference for `ui-ux-build` stages 5–7. Read alongside `taste-rules.md` (overall aesthetic bias) and `ux-rubric.md` (review checklist).
+Component, color, and layout decision reference for `ui-design` stages 5–7. Read alongside `taste-rules.md` (overall aesthetic bias) and `ux-rubric.md` (review checklist).
 
 ---
 
