@@ -10,7 +10,7 @@ Motion judgment gate + animation library router for the design suite.
 
 ## Skills
 
-- **motion-judgment** — Should this element animate? Route to CSS/Motion/GSAP/Lenis.
+- **motion** — Should this element animate? Route to CSS/Motion/GSAP/Lenis.
 
 ## Dependencies
 
