@@ -74,6 +74,14 @@ PASS: color: hsl(228, 85%, 60%), triadic palette     ← hue shifted +18°, pale
 
 If any axis fails the gate, revise the transform until the minimum delta is met. Document what changed in the `transform` field.
 
+## Verification ceiling
+
+The divergence gate is currently **self-reported**: it verifies the `transform:` field is present, non-empty, and does not use copy-language ("inherited", "copied", "unchanged", "verbatim", "same", "none"), and that ≥2 distinct parents are used — all mechanically checkable. However, it does NOT yet compute the actual per-axis delta between the emitted value and the corpus parent value, so a fabricated transform (e.g., claiming "hue shifted +18°" when the value is unchanged) could pass the gate.
+
+**Upgrade path** (named follow-up task): a deterministic `divergence-check` that extracts the parent axis values from the corpus `DESIGN.md` entry + the emitted values from the spec and computes each delta (hue °, timing %, radius px, type-scale ratio) against the stated minimums — mechanical pass/fail, not author-attested.
+
+Until then, callers must treat the gate as **good-faith** and **MUST NOT fabricate transforms**. Actual divergence is the caller's responsibility.
+
 ---
 
 ## Output
