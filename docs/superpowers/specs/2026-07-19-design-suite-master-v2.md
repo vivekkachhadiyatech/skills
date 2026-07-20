@@ -90,7 +90,9 @@ Full source→take detail in the R&D doc §1. Summary:
 - **Phase 3 — Method plugins** (authored prose, low risk): `design-research`, `ux-strategy`,
   `prototyping-testing`, then `design-ops` + `designer-toolkit`.
 - **Phase 4 — Premium/optional** (external risk, isolated): `interactive-landing-page`, then
-  `media-asset` (optional, paid, last).
+  `media-asset` (optional, paid, last). — DONE
+
+**Status: Phases 0–4 complete. Suite done (15 plugins).**
 
 ## Licensing (verified nuances — critical)
 

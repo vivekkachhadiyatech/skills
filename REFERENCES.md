@@ -55,7 +55,8 @@ Tool (CLI/deterministic) · Recipe (technique) · Corpus (reference entries) · 
 | Source | URL | License | What we took | Take | Used in | Status |
 |---|---|---|---|---|---|---|
 | **higgsfield-ai/skills** (+ AKCodez, robonuggets community) | github.com/higgsfield-ai/skills | verify + paid API | AI image/video generation (30+ models) — hero imagery, video backgrounds | Asset | `designer-toolkit/` + landing (optional) | optional |
-| **Seedance skills** (songguoxs, dexhunter, robonuggets, smixs) | github.com/topics/seedance-2 | verify + paid API | ByteDance video-gen prompts — motion graphics, promo clips | Asset | `designer-toolkit/` + landing (optional) | optional |
+| **Seedance skills** (songguoxs, dexhunter, robonuggets, smixs) | github.com/topics/seedance-2 | verify + paid API | ByteDance video-gen prompts — motion graphics, promo clips; prompt-formula.md distilled into `media-asset` | Asset | `plugins/design/media-asset/knowledge/prompt-formula.md` | optional |
+| **fal.ai** | fal.ai | provider ToS (no license on our side) | AI image/video generation API; depend-not-distill (thin ~20-line wrapper, hard spend gate, fail-loud) | Tool (provider) | `plugins/design/media-asset/` (sole provider wrapper; isolated — nothing depends on it) | optional |
 
 *Higgsfield + Seedance are media generators, not UI design. In scope only as an optional,
 availability-gated asset step (e.g. the video-flight landing tier scroll-world produces).*
