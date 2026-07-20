@@ -1,0 +1,9 @@
+{
+  "name": "prototyping-testing",
+  "version": "0.1.0",
+  "description": "Fidelity ladder for prototyping + Nielsen-10 heuristic evaluation (0–4 severity) + browser QA via Lighthouse. Contrast/a11y delegated to quality-gate; nothing self-attests.",
+  "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
+  "keywords": ["design", "prototyping", "usability", "heuristics", "testing", "qa"],
+  "license": "MIT",
+  "dependencies": ["quality-gate"]
+}

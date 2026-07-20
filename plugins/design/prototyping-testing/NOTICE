@@ -1,0 +1,19 @@
+prototyping-testing — sourcing notices
+
+## First-party content (MIT)
+testing-methods.md — original content produced for this plugin.
+skills/prototype/SKILL.md — original.
+skills/heuristic-eval/SKILL.md — original.
+skills/verify/SKILL.md — original.
+
+## Heuristic evaluation (re-derived; upstream files NOT vendored)
+
+### Nielsen, J. (1994) — primary source
+Ten Usability Heuristics. Nielsen Norman Group.
+https://www.nngroup.com/articles/ten-usability-heuristics/
+The ten heuristics and 0–4 severity scale in testing-methods.md are re-derived
+from Nielsen's own first-party publication and NN/g articles. No text copied verbatim.
+
+### wonjyou/ux-heuristics — UNLICENSED
+Consulted for structure reference only; no text, code, or content reproduced.
+Content in this plugin is an independent re-derivation from Nielsen 1994 primary.

@@ -57,6 +57,11 @@
       "name": "design-research",
       "source": "./plugins/design/design-research",
       "description": "First-party user research methods: personas, journey maps, JTBD, semi-structured interviews, surveys, usability testing, and heuristic evaluation (Nielsen 10 heuristics re-derived from primary source; Fitts 1954; Hick 1952)."
+    },
+    {
+      "name": "prototyping-testing",
+      "source": "./plugins/design/prototyping-testing",
+      "description": "Fidelity ladder (paper→wireframe→hi-fi→coded) + Nielsen-10 heuristic evaluation (0–4 severity) + browser QA via Lighthouse. Contrast/a11y delegated to quality-gate; nothing self-attests."
     }
   ]
 }
