@@ -19,7 +19,7 @@ Library router: given a motion need, pick the right tool. Read alongside `motion
 | **CSS transitions / animations** | Simple state changes, hovers, press feedback, small reveals, anything that doesn't need JS orchestration | Complex sequencing, scroll-triggered, exit animations |
 | **Motion.dev** (`motion/react`) | React component animation, spring physics, gestures, layout animation, exit/unmount animation | Non-React targets, heavy scroll timelines |
 | **GSAP (+ ScrollTrigger)** | Complex timelines, staggered sequences, `.from()` reveals, clip-path animations, scroll-scrubbed effects | Lightweight pages with simple state transitions |
-| **Lenis** | Smooth / inertial scroll baseline (pairs with GSAP ScrollTrigger; replaces native scroll events) | Projects not using GSAP ScrollTrigger; mobile apps where native momentum is preferred |
+| **Lenis** | Smooth / inertial scroll baseline (pairs with GSAP ScrollTrigger; replaces native scroll events) | When native scroll behavior is required (e.g. iOS overflow momentum) or when you're not using GSAP ScrollTrigger |
 
 ---
 
@@ -93,7 +93,7 @@ function Drawer({ open }) {
 }
 ```
 
-**Performance note:** use full transform strings on hot paths — `{ transform: "translateX(100px)" }` not `{ x: 100 }`. Shorthand values (`x`, `y`, `scale`) run on the main thread via rAF, not GPU. See motion-and-animation.md (Performance rules).
+**Performance note:** `x`/`y`/`scale` shorthands compile to `transform` (compositor-friendly). Prefer declarative `<motion.div animate={...}>` for most cases; the imperative `animate()` uses the Web Animations API. Avoid driving animations from rapidly-updating React state on hot paths. See motion-and-animation.md (Performance rules).
 
 *Source: motion.dev/docs/react-quick-start, motion.dev/docs/react-use-reduced-motion.*
 
@@ -189,7 +189,9 @@ gsap.ticker.lagSmoothing(0);
 /* CSS — remove position motion, keep opacity */
 @media (prefers-reduced-motion: reduce) {
   .animated {
-    animation: fade 0.2s ease;
+    animation: none;
+    opacity: 1;
+    transition: none;
     /* transform-based motion stripped */
   }
 }
