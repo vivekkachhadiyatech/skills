@@ -99,9 +99,9 @@ layout:
   transform: "inverted macro-structure (hero-first → hero-last); gutter widened 16→24 px"
 
 motion:
-  value: "spring easing (tension 200, friction 20); micro 80 ms / medium 280 ms / macro 560 ms"
+  value: "spring easing (tension 200, friction 20); micro 80 ms / medium 240 ms / macro 480 ms"
   from: R2 (Duolingo)
-  transform: "easing changed ease-in-out→spring; all timing tiers reduced ~7% for snappier feel"
+  transform: "easing changed ease-in-out→spring; all timing tiers reduced 20% (100→80, 300→240, 600→480 ms) for snappier feel"
 
 surface:
   value: "soft-shadow elevation (0 2px 8px rgba(0,0,0,0.12)); 8 px border-radius; no texture"
