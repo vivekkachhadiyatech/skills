@@ -158,7 +158,7 @@ done <<< "$EMIL_PATHS"
 
 {
   echo ""
-  echo "Brands: ${brand_count} distilled"
+  echo "Brands: ${brand_count} referenced"
   echo ""
   echo "## Class Counts"
   echo "| Class | Count |"
