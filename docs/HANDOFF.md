@@ -6,7 +6,7 @@
 
 **Design Suite Phase 4 complete** (all 5 phases done) on `feat/design-suite-phase4`, pending merge. 15 marketplace plugins: system-design-skills, quality-gate, design-references, design-systems, visual-critique, ui-design, orchestrator, interaction-motion, design-research, ux-strategy, prototyping-testing, design-ops, designer-toolkit, interactive-landing-page, media-asset.
 
-- `interactive-landing-page`: Lenis+GSAP premium motion tier; scroll-scrubbed clip-path stagger; delegates motion judgment → `interaction-motion`, browser QA → `quality-gate:gate`; hard reduced-motion via `gsap.matchMedia`; no WebGL in baseline tier.
+- `interactive-landing-page`: Lenis+GSAP premium motion tier; scroll-scrubbed stagger; delegates motion judgment → `interaction-motion`, browser QA → `quality-gate:gate`, blend/provenance → `design-references`; hard reduced-motion via `gsap.matchMedia`; no WebGL in baseline tier. Deps: `interaction-motion`, `quality-gate`, `design-references`.
 - `media-asset` (optional): fal.ai wrapper (~20-line); hard spend gate (env guard + `MEDIA_ASSET_CONFIRM=1` flag); fail-loud (no silent fallback); fully isolated — no other plugin depends on it.
 
 ## Verified
@@ -26,4 +26,4 @@
 - **Branch:** `feat/design-suite-phase4` (pending merge to main)
 - **V2 Master Spec:** `docs/superpowers/specs/2026-07-19-design-suite-master-v2.md`
 - **References ledger:** `REFERENCES.md`
-- **Cross-plugin dependencies:** declared in `plugins/design/*/plugin.json` (interactive-landing-page → interaction-motion, quality-gate; media-asset → isolated).
+- **Cross-plugin dependencies:** declared in `plugins/design/*/plugin.json` (interactive-landing-page → interaction-motion, quality-gate, design-references; media-asset → isolated, no deps).
