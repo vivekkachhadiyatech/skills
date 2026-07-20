@@ -1,0 +1,9 @@
+media-asset contains and depends on:
+
+- fal.ai — third-party generation provider, depended on at runtime via HTTP (Flux image, Veo/Seedance video). Not distilled, not vendored. Requires the caller's own FAL_KEY. Selected over Seedance-official (region/enterprise-gated) and Higgsfield (no first-party-documented raw HTTP contract) for self-serve, documented, global access.
+- oso95 / scroll-world — MIT (caller-split pattern: background generation, a cost gate that states estimated spend before triggering, swappable provider backend; re-expressed, not vendored).
+- Seedance prompt formula — MIT (video prompt structure; re-expressed).
+
+Alternate providers (Replicate, Google Veo/Imagen via Gemini, Runway) are documented in skills/knowledge/provider-matrix.md as swappable backends.
+
+No vendored files. No API keys in this repo — the wrapper reads FAL_KEY from the environment only, never accepts, echoes, or stores a key. Nothing in the design suite depends on this plugin.

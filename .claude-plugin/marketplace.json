@@ -77,6 +77,11 @@
       "name": "interactive-landing-page",
       "source": "./plugins/design/interactive-landing-page",
       "description": "Premium Lenis+GSAP scroll-motion landing pages; motion judgment via interaction-motion, a11y/perf via quality-gate."
+    },
+    {
+      "name": "media-asset",
+      "source": "./plugins/design/media-asset",
+      "description": "OPTIONAL, paid. AI image/video via one self-serve provider wrapper (fal.ai); hard spend gate; fail-loud without a key; nothing depends on it."
     }
   ]
 }
