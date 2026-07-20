@@ -37,6 +37,11 @@
       "name": "visual-critique",
       "source": "./plugins/design/visual-critique",
       "description": "Multi-input UI audit → prioritized findings + 12-category /100; contrast via quality-gate."
+    },
+    {
+      "name": "ui-design",
+      "source": "./plugins/design/ui-design",
+      "description": "Reference-blended UI build; calls design-references + visual-critique + quality-gate; never self-grades."
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "name": "ui-design",
+  "version": "0.1.0",
+  "description": "Build or redesign UI — page, component, screen, or layout — as an ORIGINAL design blended from ≥2 references (never a single-brand clone). Retrieves references from design-references, applies craft + anti-boring rules, has a genre gate (product vs marketing) and a data-viz sub-skill, scores itself by CALLING visual-critique, and validates contrast via quality-gate. Never self-grades.",
+  "author": {
+    "name": "Pranav Dalal",
+    "email": "Pdalal@officebeacon.com"
+  },
+  "keywords": ["design", "ui", "frontend", "synthesis", "data-viz"],
+  "license": "MIT",
+  "dependencies": ["design-references", "visual-critique", "quality-gate"]
+}
