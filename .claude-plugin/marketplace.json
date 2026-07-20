@@ -72,6 +72,11 @@
       "name": "designer-toolkit",
       "source": "./plugins/design/designer-toolkit",
       "description": "Practitioner tools for design rationale (problem→option→tradeoff→choice), design-review decks, STAR case studies, and UX writing (microcopy, error messages, empty states)."
+    },
+    {
+      "name": "interactive-landing-page",
+      "source": "./plugins/design/interactive-landing-page",
+      "description": "Premium Lenis+GSAP scroll-motion landing pages; motion judgment via interaction-motion, a11y/perf via quality-gate."
     }
   ]
 }
