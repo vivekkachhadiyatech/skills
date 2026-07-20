@@ -67,6 +67,11 @@
       "name": "design-ops",
       "source": "./plugins/design/design-ops",
       "description": "Design ops layer: dev-ready handoff specs (tokens, states, breakpoints, a11y) with scored audit delegated to visual-critique; design-debt ledger with drift detection against project DESIGN.md."
+    },
+    {
+      "name": "designer-toolkit",
+      "source": "./plugins/design/designer-toolkit",
+      "description": "Practitioner tools for design rationale (problem→option→tradeoff→choice), design-review decks, STAR case studies, and UX writing (microcopy, error messages, empty states)."
     }
   ]
 }

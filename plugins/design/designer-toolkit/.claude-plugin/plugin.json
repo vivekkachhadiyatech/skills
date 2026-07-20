@@ -1,0 +1,12 @@
+{
+  "name": "designer-toolkit",
+  "version": "0.1.0",
+  "description": "Practitioner tools for design rationale, presentations/decks, case studies, and UX writing. Routes to the right method from a single `toolkit` skill.",
+  "author": {
+    "name": "Pranav Dalal",
+    "email": "Pdalal@officebeacon.com"
+  },
+  "keywords": ["design", "rationale", "ux-writing", "case-study", "deck"],
+  "license": "MIT",
+  "dependencies": []
+}

@@ -1,0 +1,7 @@
+designer-toolkit incorporates distilled methods and patterns from:
+
+- frontend-design UX-writing rules (Apache 2.0, distilled — no vendored files)
+- jiji262/impress.js-based deck structural patterns (MIT, distilled — no vendored files)
+- First-party design rationale and case-study frameworks (MIT, author: Pranav Dalal)
+
+No vendored files. All sources are distillations; original licenses are preserved in attribution above.
