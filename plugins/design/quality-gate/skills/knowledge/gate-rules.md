@@ -21,7 +21,7 @@ Rules below produce a binary pass/fail from grep, lint, or math. No model opinio
 | No `overflow-x` on body/html | `\b(body\|html)\b[^{]*\{[^}]*overflow-x` | Any match |
 | No inline color | `style="[^"]*color:` | Any match in rendered HTML |
 | No inline font-family | `style="[^"]*font-family:` | Any match in rendered HTML |
-| No hardcoded hex/rgb color (non-token) | `color:\s*(#[0-9a-fA-F]{3,8}\|rgb\|rgba)\b` outside token definition files | Any match |
+| No hardcoded hex/rgb color (non-token) | `color:\s*(#[0-9a-fA-F]{3,8}\|rgb\|rgba)\b` in component CSS/JS, exclude `*tokens*` and `*theme*` files | Any match in component scope |
 
 ### AI-tell grep rules (distilled from higgsfield)
 
@@ -78,7 +78,7 @@ Distilled from emilkowalski/skills. All rules are grep-checkable on CSS/JS anima
 | `prefers-reduced-motion` required for every animation block | For each `@keyframes` or `transition:`, a `@media (prefers-reduced-motion: reduce)` block must exist in the same file | Missing media query |
 | No `animation-duration` under 100ms (imperceptible, wastes paint) | `animation-duration:\s*[0-9]{1,2}ms\b` | Any value < 100ms |
 | No `animation-duration` over 600ms for UI feedback | `animation-duration:\s*[6-9]\d{2}ms\|[1-9]\d{3}ms` | Any value > 600ms for interactive feedback |
-| `animation-fill-mode: both` or `forwards` required when state persists | Absence of `animation-fill-mode` on persistent state animations | Missing fill-mode |
+| `animation-fill-mode` required for persistent state | If `animation:` shorthand or `animation-*` property exists in a rule block, `animation-fill-mode` must be present (manual verification: confirm intent persists after animation ends) | Missing fill-mode on state-dependent animation |
 | No `animation: none` override without reduced-motion guard | `animation:\s*none` outside `prefers-reduced-motion` block | Any match |
 
 ---

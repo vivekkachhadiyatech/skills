@@ -36,7 +36,7 @@ Ask the caller: "Is this a file path or a rendered URL?" Do not guess.
 
 ## Rules
 
-Read `../knowledge/gate-rules.md`. Apply the **Deterministic** and **Contrast** sections in order. Skip the Judgment section — that is not this gate's job.
+Read `../knowledge/gate-rules.md`. Apply the **Deterministic** and **Contrast (math)** sections in order. Skip the Judgment section — that is not this gate's job.
 
 **Run these grep checks on the target file(s):**
 
@@ -46,6 +46,12 @@ grep -E 'transition:\s*all' <file>
 
 # transition-property: all
 grep -E 'transition-property:\s*all' <file>
+
+# font-family count — FAIL if > 3 distinct families
+grep -oE "font-family:\s*[^;]+" <file> | sort -u | wc -l
+
+# off-scale spacing — any margin/padding px NOT on the 4/8 scale is a FAIL
+grep -oE '(margin|padding)(-[a-z]+)?:\s*[0-9]+px' <file> | grep -vE ':\s*(4|8|12|16|24|32|40|48|64|80|96)px'
 
 # overflow-x on body/html
 grep -E '\b(body|html)\b[^{]*\{[^}]*overflow-x' <file>
@@ -70,10 +76,6 @@ grep -E 'prefers-reduced-motion' <file>  # must exist if @keyframes or transitio
 ```
 
 Any grep hit → that rule **FAILS**.
-
-For font-family count: extract unique `font-family` values; fail if > 3 unique families.
-
-For spacing values: any `px` spacing not in `{4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 96}` → FAIL.
 
 ---
 
