@@ -74,5 +74,5 @@ Sometimes only one strong reference is available. In that case:
 
 ## Sources
 
-- **Hallmark forced-diversification** (MIT) — the principle that creative outputs improve when inputs are drawn from structurally distinct domains; applied here as the ≥2-ref requirement and the axis-specificity constraint.
+- **Hallmark forced-diversification principle** — named principle from github.com/nutlope/hallmark (MIT); distilled here as the ≥2-ref requirement and axis-specificity constraint. The principle: creative outputs improve when inputs are drawn from structurally distinct domains. First-party adaptation for design synthesis.
 - **This codebase** — anti-boring guardrail table in `taste-rules.md`; provenance manifest format defined here (first-party).

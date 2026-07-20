@@ -72,7 +72,7 @@ Ranked by perceptual accuracy (Cleveland & McGill hierarchy). Use the highest-ac
 | 1 | **Position (common scale)** | Highest | Primary quantitative variable — always. |
 | 2 | **Position (non-aligned scale)** | High | Secondary quantitative variable (small multiples). |
 | 3 | **Length** | High | Bar charts; error bars. |
-| 4 | **Angle** | Moderate | Avoid except pie/donut (and only for ≤ 5 categories). |
+| 4 | **Angle** | Moderate | Avoid except donut (≤ 5 categories); pie is banned — see chart mapping. |
 | 5 | **Area** | Moderate-low | Bubble size — encode a 3rd variable only; never primary. |
 | 6 | **Color hue** | Moderate (categorical) | Category membership — up to 8 hues; not for quantitative ordering. |
 | 7 | **Color saturation/lightness** | Moderate (sequential) | Quantitative continuous variable (heatmaps, choropleths). |
@@ -94,9 +94,9 @@ Blue sequential — default for neutral sequential data:
 #f7fbff  #deebf7  #c6dbef  #9ecae1  #6baed6  #4292c6  #2171b5  #08519c  #08306b
 ```
 
-Teal-to-purple (perceptually uniform, good for dark backgrounds):
+Viridis (perceptually uniform, colorblind-safe across all forms of color vision):
 ```
-#e8f4f8  #b8d9e8  #7db8d4  #4a9bbf  #2178a4  #195d82  #114561  #0a3040  #041c25
+#440154  #482878  #3e4a89  #31688e  #26828e  #1f9e89  #35b779  #6ece58  #b5de2b  #fde725
 ```
 
 ### Diverging (two directions from a midpoint)
@@ -172,3 +172,4 @@ A chart is not always the answer. Skip the chart when:
 - **First-party** — data-shape mapping, encoding channel hierarchy, axis discipline rules, and "when NOT to chart" defined here for this codebase.
 - **Cleveland & McGill (1984)** — perceptual accuracy ranking of graphical encoding channels; the foundational research behind the encoding channel table.
 - **Okabe & Ito (2008)** — colorblind-safe categorical palette; the standard in scientific visualization. Palette hex values verified against the original publication.
+- **Viridis (Smith & van der Walt, matplotlib)** — perceptually uniform sequential palette; colorblind-safe across protanopia, deuteranopia, and tritanopia.
