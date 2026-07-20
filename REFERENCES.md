@@ -18,13 +18,13 @@ Tool (CLI/deterministic) · Recipe (technique) · Corpus (reference entries) · 
 |---|---|---|---|---|---|---|
 | **VoltAgent/awesome-design-md** → awesome-claude-design | github.com/VoltAgent/awesome-design-md · awesome-claude-design | MIT | 74–127 brand DESIGN.md as the reference corpus; **design-references:synthesize** blends ≥2 refs per axis (color/type/layout/motion/surface) w/ anti-copy divergence gate (no axis inherited unchanged) + provenance | Corpus/KB | `plugins/design/design-references/knowledge/` (seed 8 in P0, full later); synthesize engine in `design-references:synthesize` | in-v2 → P0 |
 | **emilkowalski/skills** (6 skills + STANDARDS/AUDIT/PLAN-TEMPLATE) | github.com/emilkowalski/skills | MIT | motion easings/durations/vocab + `prefers-reduced-motion`; critique/improve behaviors; apple-design principles | KB + Skill | `plugins/design/interaction-motion/knowledge/` (motion-and-animation); visual-critique (P1) | in-v2 |
-| **Owl-Listener/designer-skills** (97 skills/9 plugins; 239/88/33 across 5 collections) | github.com/Owl-Listener/designer-skills | MIT © 2026 MC Dean | the 9-stage encoded "what/when/never" rules + skill behaviors | KB + Skill | all 9 stage plugins + their `knowledge/` | later (P1–8) |
+| **Owl-Listener/designer-skills** (97 skills/9 plugins; 239/88/33 across 5 collections) | github.com/Owl-Listener/designer-skills | MIT © 2026 MC Dean | the 9-stage encoded "what/when/never" rules + skill behaviors | KB + Skill | `plugins/design/{design-research,ux-strategy,prototyping-testing,design-ops,designer-toolkit}/knowledge/` (Phase 3 method plugins) | P1–3 |
 | **nutlope/hallmark** (Together AI, 13k★) | github.com/nutlope/hallmark | MIT | 57 slop-test gates → anti-boring guardrail; 20 themes → directions; **extract-DNA** → corpus ingestion; redesign-with-different-fingerprint; slop gates → audit dimensions | KB + Skill | `plugins/design/ui-design/` (taste-rules, design-intelligence), `plugins/design/design-systems/`, the add-a-reference path | P0/P1 (HIGH) |
 | **jiji262/claude-design-skill** | github.com/jiji262/claude-design-skill | verify | anti-slop rules + 10-philosophy pack; HTML/deck/proto templates; WebSearch-first product facts | KB + Skill | `taste-rules.md`/`design-intelligence.md`; landing templates; a web-facts build step | later |
-| **Anthropic frontend-design** | github.com/anthropics/skills/…/frontend-design | Anthropic | named AI-default looks to avoid; two-pass self-critique | KB + Skill | `design-intelligence.md` / anti-boring; build self-critique | later |
-| **wonjyou/design-audit** | github.com/wonjyou/design-audit | verify | 6-category audit + ASK severity scoring | KB | `plugins/design/visual-critique/` (ux-rubric.md); we already exceed: multi-input | P1 |
+| **Anthropic frontend-design** | github.com/anthropics/skills/…/frontend-design | Anthropic | named AI-default looks to avoid; two-pass self-critique; UX writing patterns | KB + Skill | `plugins/design/{design-intelligence.md,designer-toolkit}/` (anti-boring foundations + actionable error copy) | P1–3 |
+| **wonjyou/design-audit** | github.com/wonjyou/design-audit | verify | 6-category audit + ASK severity scoring (re-derived from primary Nielsen/Fitts/Hick, not vendored) | KB | `plugins/design/{prototyping-testing,design-research}/` (heuristic methodology, usability rubric) | P1–3 |
 | **Dammyjay93/interface-design** | github.com/Dammyjay93/interface-design | verify | 6 encoded directions; `system.md` token persistence | KB + Skill | `design-intelligence.md`; `system-md.md` persistence behavior | P0 (system.md) |
-| **julianoczkowski/designer-skills** (8 skills, `design-flow`) | github.com/julianoczkowski/designer-skills | verify | orchestrator pattern (guided/skippable/confirm-between-steps); 8 named philosophies | Skill (pattern) | `design-orchestrator` design | pattern-only |
+| **julianoczkowski/designer-skills** (8 skills, `design-flow`) | github.com/julianoczkowski/designer-skills | verify | orchestrator pattern (guided/skippable/confirm-between-steps); 8 named philosophies | Skill (pattern) | `plugins/design/orchestrator/` (routes to all 9 method stages) + `ux-strategy` methodology | P3 |
 
 ## B. Format + deterministic tooling
 
@@ -64,7 +64,8 @@ availability-gated asset step (e.g. the video-flight landing tier scroll-world p
 
 | Source | What it is | → Suite |
 |---|---|---|
-| **ui-ux-studio v2 — KB** | references-full (74 brands), taste-rules, motion-and-animation, design-intelligence, product-and-ux-strategy, ux-rubric+Scorecard | `design-core/knowledge/` (verbatim) |
+| **ui-ux-studio v2 — KB** | references-full (74 brands), taste-rules, motion-and-animation, design-intelligence, ux-rubric+Scorecard | `design-core/knowledge/` (verbatim) |
+| **ui-ux-studio v2 — product-and-ux-strategy** | competitive analysis, service/experience maps, IA methodology (Phase 3 migration) | `plugins/design/ux-strategy/knowledge/` |
 | **ui-ux-studio v2 — ui-ux-build** | reference-grounded anti-boring builder + zero-assumption gate + contrast self-check | absorbed → `ui-design` (+ combinatorial synthesis) |
 | **ui-ux-studio v2 — ui-ux-review** | multi-input audit (URL/screenshot/source/Figma) + 12-category /100 scored mode | absorbed → `visual-critique` |
 
