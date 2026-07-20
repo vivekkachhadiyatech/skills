@@ -14,7 +14,7 @@ Look for the project design system file in this order:
 2. `system.md` or `docs/DESIGN.md` or `docs/system.md`
 3. Any file matching `*DESIGN*.md` or `*design-system*.md`
 
-If no canonical source is found: output **NO CANONICAL SOURCE — run `design-systems:emit` to generate one**, and stop. Do not proceed without a reference to diff against.
+If no canonical source is found: output **NO CANONICAL SOURCE — run `design-systems:design-system` to generate one**, and stop. Do not proceed without a reference to diff against.
 
 ## Step 2: Drift detection
 

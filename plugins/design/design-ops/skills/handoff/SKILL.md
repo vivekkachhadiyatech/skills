@@ -49,7 +49,7 @@ List any issues from the `visual-critique:critique` audit that must be resolved 
 Format:
 
 ```
-## Handoff blockers (resolve before engineering)
+## Handoff blockers
 
 | # | Source | Issue | Action |
 |---|--------|-------|--------|
