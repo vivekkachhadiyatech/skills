@@ -47,4 +47,4 @@ If `@google/design.md@0.3.0` CLI is unavailable (no npx or npm), the gate report
 - `emit-system/EXPECTED.md` — expected output and assertions (this file documents what must be true)
 - `../skills/design-system/SKILL.md` — the design-system skill definition (emit, validate with quality-gate, output)
 - `../skills/knowledge/tokens.md` — OKLCH token rules, DESIGN.md schema, sourcing policies
-- `../../quality-gate/skills/gate/SKILL.md` — the gate skill (the single source of contrast truth)
+- `quality-gate:gate` skill — the gate skill (the single source of contrast truth)

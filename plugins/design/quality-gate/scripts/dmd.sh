@@ -29,9 +29,8 @@ if [ "${1:-}" = "lint" ]; then
       exit 1
     fi
   else
-    # jq not installed: fall back to structured-token grep on the message field value
-    # ponytail: "contrast ratio" is a stable phrase in the message string, not a free-text sentence
-    if echo "$output" | grep -qi '"contrast ratio"'; then
+    # jq not installed: fall back to phrase grep — phrase appears mid-sentence, no surrounding quotes
+    if echo "$output" | grep -qi 'contrast ratio'; then
       exit 1
     fi
   fi
