@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bad UI Fixture</title>
+  <style>
+    * {
+      outline: none;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #ffffff;
+    }
+
+    .container {
+      max-width: 400px;
+    }
+
+    h1 {
+      font-size: 16px;
+      font-weight: 400;
+      color: #aaaaaa;
+      margin: 0 0 20px 0;
+    }
+
+    p {
+      font-size: 14px;
+      font-weight: 400;
+      color: #aaaaaa;
+      margin: 0 0 15px 0;
+      line-height: 1.2;
+    }
+
+    input {
+      padding: 4px 8px;
+      font-size: 14px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      width: 100px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      padding: 8px 16px;
+      font-size: 14px;
+      background: #0066cc;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-right: 8px;
+    }
+
+    button:hover {
+      background: #0052a3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Sign up for updates</h1>
+    <p>Enter your email below to receive news and special offers.</p>
+
+    <input type="email" placeholder="email@example.com">
+
+    <button>Subscribe</button>
+    <button>Cancel</button>
+  </div>
+</body>
+</html>
