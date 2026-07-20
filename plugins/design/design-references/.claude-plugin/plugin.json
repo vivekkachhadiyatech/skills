@@ -1,0 +1,8 @@
+{
+  "name": "design-references",
+  "version": "0.1.0",
+  "description": "The growing design reference corpus + retrieval for the design suite. Owns a tag-indexed DESIGN.md-format corpus (add a .design.md → re-index) and a retrieve skill that returns a relevant shortlist across ALL references for downstream blending. Combinatorial synthesis lands in a later phase.",
+  "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
+  "keywords": ["design", "design.md", "reference", "corpus", "tokens"],
+  "license": "MIT"
+}

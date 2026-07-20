@@ -22,6 +22,11 @@
       "name": "quality-gate",
       "source": "./plugins/design/quality-gate",
       "description": "Deterministic WCAG/contrast + design.md lint + Lighthouse a11y gate. Callable by other design plugins; nothing self-attests."
+    },
+    {
+      "name": "design-references",
+      "source": "./plugins/design/design-references",
+      "description": "Growing DESIGN.md reference corpus + retrieve skill; the single owner of the corpus other design plugins blend from."
     }
   ]
 }
