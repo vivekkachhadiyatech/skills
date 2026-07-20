@@ -52,20 +52,16 @@ Produce a DESIGN.md following the schema in `../knowledge/tokens.md`:
 
 ## Validate
 
-Call `quality-gate:gate` on the emitted DESIGN.md:
-
-```bash
-# from the quality-gate plugin directory
-../../quality-gate/scripts/dmd.sh lint <path-to-DESIGN.md>
-```
+Invoke the `quality-gate:gate` skill on the emitted DESIGN.md path. The skill
+internally runs design.md lint and Lighthouse checks.
 
 - If the gate returns **PASS**: proceed to Output.
 - If the gate returns **FAIL**: read every finding. Fix the named tokens (exact
   values, not vague adjustments). Re-emit only the affected front-matter entries
-  and body sections. Call `quality-gate:gate` again. Repeat until PASS.
+  and body sections. Invoke `quality-gate:gate` again. Repeat until PASS.
 
 **Never self-attest contrast.** Do not write "this passes WCAG AA" without a
-PASS verdict from `quality-gate:gate`. If `dmd.sh` is unavailable (exit code 3),
+PASS verdict from `quality-gate:gate`. If the gate is unavailable (exit code 3),
 report the blocker and stop — do not proceed.
 
 ## Output

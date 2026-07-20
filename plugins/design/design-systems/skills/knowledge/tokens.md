@@ -43,6 +43,7 @@ WCAG AA (4.5:1 for normal text, 3:1 for large text / UI components).
 6. `## Shapes` — border-radius tokens
 7. `## Components` — per-component token assignments (reference `{token.path}`)
 8. `## Do's and Don'ts` — concrete use/misuse examples
+9. `## Decision Log` — token choices and rationale, one entry per decision
 
 Reference tokens inline: e.g. `{colors.background}`, `{components.body-text.textColor}`.
 
@@ -94,7 +95,7 @@ progress indicators, and selected states.
 | Token | Value | Notes |
 |-------|-------|-------|
 | `accent.primary` | `oklch(55% 0.18 H)` | Primary action; verify 3:1 on paper.base |
-| `accent.on-primary` | `oklch(100% 0 0)` | Text/icon on accent.primary |
+| `accent.on-primary` | `oklch(100% 0 0)` | Text/icon on accent.primary; must verify contrast against `accent.primary`, not `paper.base` |
 | `accent.subtle` | `oklch(92% 0.04 H)` | Accent-tinted surface (badges, chips) |
 
 **~5% cap rule:** count all token slots in a design. Accent tokens should be ≤ 5% of
