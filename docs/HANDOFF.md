@@ -4,7 +4,7 @@
 
 ## State
 
-**Design Suite Phase 3** built on `feat/design-suite-phase3`: 5 method plugins (design-research, ux-strategy, prototyping-testing, design-ops, designer-toolkit). Orchestrator routes all 9 design stages. ui-ux-studio DELETED — fully absorbed (KB migrated to design-core, product-and-ux-strategy → ux-strategy, ui-ux-build → ui-design, ui-ux-review → visual-critique). 12 marketplace plugins now: system-design-skills, quality-gate, design-references, design-systems, visual-critique, ui-design, orchestrator, interaction-motion, design-research, ux-strategy, prototyping-testing, design-ops, designer-toolkit.
+**Design Suite Phase 3** built on `feat/design-suite-phase3`: 5 method plugins (design-research, ux-strategy, prototyping-testing, design-ops, designer-toolkit). Orchestrator routes all 9 design stages. ui-ux-studio DELETED — fully absorbed (KB migrated to design-core, product-and-ux-strategy → ux-strategy, ui-ux-build → ui-design, ui-ux-review → visual-critique). 13 marketplace plugins now: system-design-skills, quality-gate, design-references, design-systems, visual-critique, ui-design, orchestrator, interaction-motion, design-research, ux-strategy, prototyping-testing, design-ops, designer-toolkit.
 
 - `design-research`: personas, journeys, interviews, usability testing, surveys; heuristics re-derived from Nielsen/Fitts/Hick (primary sources, not wonjyou); evidence-grounding for all assertions.
 - `ux-strategy`: competitive analysis w/ evidence ledger; experience/service maps; information architecture; migrates product-and-ux-strategy.

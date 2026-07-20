@@ -64,7 +64,7 @@ availability-gated asset step (e.g. the video-flight landing tier scroll-world p
 
 | Source | What it is | → Suite |
 |---|---|---|
-| **ui-ux-studio v2 — KB** | references-full (74 brands), taste-rules, motion-and-animation, design-intelligence, ux-rubric+Scorecard | `design-core/knowledge/` (verbatim) |
+| **ui-ux-studio v2 — KB** | references-full (74 brands), taste-rules, motion-and-animation, design-intelligence, ux-rubric+Scorecard | → design-references (corpus), ui-design (taste/intelligence), interaction-motion (motion), visual-critique (rubric) |
 | **ui-ux-studio v2 — product-and-ux-strategy** | competitive analysis, service/experience maps, IA methodology (Phase 3 migration) | `plugins/design/ux-strategy/knowledge/` |
 | **ui-ux-studio v2 — ui-ux-build** | reference-grounded anti-boring builder + zero-assumption gate + contrast self-check | absorbed → `ui-design` (+ combinatorial synthesis) |
 | **ui-ux-studio v2 — ui-ux-review** | multi-input audit (URL/screenshot/source/Figma) + 12-category /100 scored mode | absorbed → `visual-critique` |
