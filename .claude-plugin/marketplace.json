@@ -17,6 +17,11 @@
       "name": "ui-ux-studio",
       "source": "./plugins/design/ui-ux-studio",
       "description": "SUPERSEDED by the design suite (in progress). UI/UX build + review: ui-ux-build produces reference-grounded, non-templated UI; ui-ux-review audits a given UI (URL, screenshot, code, Figma) into a prioritized fix list. Kept installable during migration."
+    },
+    {
+      "name": "quality-gate",
+      "source": "./plugins/design/quality-gate",
+      "description": "Deterministic WCAG/contrast + design.md lint + Lighthouse a11y gate. Callable by other design plugins; nothing self-attests."
     }
   ]
 }

@@ -1,0 +1,5 @@
+quality-gate depends on / distills from:
+google-labs-code/design.md — Copyright (c) 2026 Google LLC — Apache-2.0 (CLI dependency)
+higgsfield-ai/skills — MIT (AI-tell grep rules, distilled)
+emilkowalski/skills — MIT (motion standards, distilled)
+Notices retained per their licenses; upstream files are not vendored.
