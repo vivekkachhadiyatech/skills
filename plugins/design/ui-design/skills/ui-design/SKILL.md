@@ -53,13 +53,13 @@ If fewer than 2 references are returned, re-invoke `design-references:retrieve` 
 
 ## Synthesize + emit
 
-Read `../knowledge/synthesis.md`, `../knowledge/taste-rules.md`, and `../knowledge/design-intelligence.md` before writing a token.
+Read `../knowledge/taste-rules.md` and `../knowledge/design-intelligence.md` before writing a token.
 
-**Step 1 — Extract one distinct idea per reference** (axis-specific per `../knowledge/synthesis.md § Step 2`): palette, grid, motion, type, depth, or texture. One axis per reference.
+**Step 1 — Invoke `design-references:synthesize`** with the retrieved references (≥2) and the build request. This skill performs the blending: assigns each design axis to a distinct parent reference, applies the anti-copy divergence gate, and returns a per-axis blended spec + provenance manifest. If the synthesize engine returns `divergence_gate: failed`, identify and revise the failing axis, then re-invoke. (Provenance now comes from synthesize's manifest; no inline blend.)
 
-**Step 2 — Blend**: combine extracted ideas into a direction no single reference would produce. Name the tension between them. Apply the anti-copy rule: no axis may be inherited unchanged from a reference — transform hue, scale, curve, or weight.
+**Step 2 — Apply genre ruleset + craft rules**: density, type scale, spacing, states, and motion per the classified genre and `../knowledge/taste-rules.md`. Apply the blended spec from synthesize as the design direction foundation.
 
-**Step 3 — Apply genre ruleset + craft rules**: density, type scale, spacing, states, and motion per the classified genre and `../knowledge/taste-rules.md`.
+**Step 3 — Apply anti-boring guardrail**: the synthesized direction must violate at least one pattern from the anti-boring table in `taste-rules.md` (verify this is encoded in synthesize's manifest).
 
 **Step 4 — Emit code** in the target stack (default React + Tailwind):
 - Real copy — no lorem ipsum, no placeholder text.
@@ -87,12 +87,15 @@ The skill does NOT read a rubric, compute contrast ratios, or attest its own qua
 
 Emit the final UI followed by the provenance + attestation block. **No block = build is incomplete.**
 
+Provenance comes from `design-references:synthesize`'s manifest (per-axis parent reference + transform record). Include it in the block below. Do not re-derive it locally.
+
 ```
-<!-- synthesis provenance
-  ref-A: <reference name> → <axis> extracted: <specific idea>
-  ref-B: <reference name> → <axis> extracted: <specific idea>
-  blend: <one sentence — how the two create a direction neither alone would produce>
-  anti-copy: ref-A <axis> shifted by <what changed>; ref-B <axis> shifted by <what changed>
+<!-- synthesis provenance (from design-references:synthesize)
+  axis_map: <color/type/layout/motion/surface axis → reference assignment>
+  ref-A: <reference name> → <axis> → transform: <what changed>
+  ref-B: <reference name> → <axis> → transform: <what changed>
+  vibe: <one sentence — character of the blend>
+  divergence_gate: passed
   guardrail violated: #<n> — <why this direction avoids that pattern>
 -->
 
@@ -108,4 +111,4 @@ Emit the final UI followed by the provenance + attestation block. **No block = b
 -->
 ```
 
-The provenance block must name ≥2 references, which idea each gave, and how they blend. The attestation block must include the `visual-critique:critique` score (never self-assessed). Zero anti-boring and zero anti-copy violations unless an exception is named and justified.
+The provenance block must name ≥2 references and the axis assignment from synthesize (never inline derivation). The attestation block must include the `visual-critique:critique` score (never self-assessed). Zero anti-boring and zero anti-copy violations unless an exception is named and justified.
