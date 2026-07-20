@@ -16,8 +16,8 @@ Tool (CLI/deterministic) · Recipe (technique) · Corpus (reference entries) · 
 
 | Source | URL | License | What we took | Take | Used in | Status |
 |---|---|---|---|---|---|---|
-| **VoltAgent/awesome-design-md** → awesome-claude-design | github.com/VoltAgent/awesome-design-md · awesome-claude-design | MIT | 74–127 brand DESIGN.md as the reference corpus | Corpus/KB | `plugins/design/design-references/knowledge/` (seed 8 in P0, full later) | in-v2 → P0 |
-| **emilkowalski/skills** (6 skills + STANDARDS/AUDIT/PLAN-TEMPLATE) | github.com/emilkowalski/skills | MIT | motion easings/durations/vocab + `prefers-reduced-motion`; critique/improve behaviors; apple-design principles | KB + Skill | `plugins/design/design-references/knowledge/` (motion-and-animation, design-intelligence); visual-critique (P1) | in-v2 |
+| **VoltAgent/awesome-design-md** → awesome-claude-design | github.com/VoltAgent/awesome-design-md · awesome-claude-design | MIT | 74–127 brand DESIGN.md as the reference corpus; **design-references:synthesize** blends ≥2 refs per axis (color/type/layout/motion/surface) w/ anti-copy divergence gate (no axis inherited unchanged) + provenance | Corpus/KB | `plugins/design/design-references/knowledge/` (seed 8 in P0, full later); synthesize engine in `design-references:synthesize` | in-v2 → P0 |
+| **emilkowalski/skills** (6 skills + STANDARDS/AUDIT/PLAN-TEMPLATE) | github.com/emilkowalski/skills | MIT | motion easings/durations/vocab + `prefers-reduced-motion`; critique/improve behaviors; apple-design principles | KB + Skill | `plugins/design/interaction-motion/knowledge/` (motion-and-animation); visual-critique (P1) | in-v2 |
 | **Owl-Listener/designer-skills** (97 skills/9 plugins; 239/88/33 across 5 collections) | github.com/Owl-Listener/designer-skills | MIT © 2026 MC Dean | the 9-stage encoded "what/when/never" rules + skill behaviors | KB + Skill | all 9 stage plugins + their `knowledge/` | later (P1–8) |
 | **nutlope/hallmark** (Together AI, 13k★) | github.com/nutlope/hallmark | MIT | 57 slop-test gates → anti-boring guardrail; 20 themes → directions; **extract-DNA** → corpus ingestion; redesign-with-different-fingerprint; slop gates → audit dimensions | KB + Skill | `plugins/design/ui-design/` (taste-rules, design-intelligence), `plugins/design/design-systems/`, the add-a-reference path | P0/P1 (HIGH) |
 | **jiji262/claude-design-skill** | github.com/jiji262/claude-design-skill | verify | anti-slop rules + 10-philosophy pack; HTML/deck/proto templates; WebSearch-first product facts | KB + Skill | `taste-rules.md`/`design-intelligence.md`; landing templates; a web-facts build step | later |
@@ -36,8 +36,8 @@ Tool (CLI/deterministic) · Recipe (technique) · Corpus (reference entries) · 
 
 | Source | URL | License | What we took | Take | Used in | Status |
 |---|---|---|---|---|---|---|
-| **greensock/gsap-skills** (official GreenSock) | github.com/greensock/gsap-skills | verify | authoritative GSAP: core/timelines/ScrollTrigger/plugins/frameworks/perf | KB | `motion-and-animation.md`, `landing-craft.md` | interaction / landing |
-| **199-biotechnologies/motion-dev-animations-skill** | github.com/199-biotechnologies/motion-dev-animations-skill | verify | Motion.dev (ex-Framer Motion): 120fps, spring physics, scroll, gestures | KB + Skill | `motion-and-animation.md`; Motion/Framer emit path | interaction |
+| **greensock/gsap-skills** (official GreenSock) | github.com/greensock/gsap-skills | verify | authoritative GSAP: core/timelines/ScrollTrigger/plugins/frameworks/perf | KB | `plugins/design/interaction-motion/knowledge/motion-and-animation.md`, `landing-craft.md` | interaction / landing |
+| **199-biotechnologies/motion-dev-animations-skill** | github.com/199-biotechnologies/motion-dev-animations-skill | verify | Motion.dev (ex-Framer Motion): 120fps, spring physics, scroll, gestures | KB + Skill | `plugins/design/interaction-motion/knowledge/motion-and-animation.md`; Motion/Framer emit path | interaction |
 | **freshtechbro/claudedesignskills** | github.com/freshtechbro/claudedesignskills | verify | 3D/WebGL/animation: Three.js, GSAP, R3F, Framer, Babylon | KB + Skill | interaction + landing 3D/WebGL | interaction / landing |
 
 ## D. Landing-page craft
