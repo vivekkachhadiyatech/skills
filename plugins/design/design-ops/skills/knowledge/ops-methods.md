@@ -156,7 +156,7 @@ Found: <value>
 Action: <update component | update DESIGN.md if intent changed>
 ```
 
-When the canonical file is absent (`DESIGN.md` / `system.md` not found), flag it as **NO CANONICAL SOURCE — run `design-systems:emit` to generate one** and stop drift detection.
+When the canonical file is absent (`DESIGN.md` / `system.md` not found), flag it as **NO CANONICAL SOURCE — run `design-systems:design-system` to generate one** and stop drift detection.
 
 ---
 

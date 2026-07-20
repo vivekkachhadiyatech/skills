@@ -236,9 +236,9 @@ meaningful token choice. Format:
 
 ## Sources
 
-- **google-labs/design.md** (Apache 2.0) — DESIGN.md schema, front-matter token
+- **google-labs-code/design.md** (Apache 2.0) — DESIGN.md schema, front-matter token
   structure, `{path.to.token}` reference syntax, canonical body sections.
-  <https://github.com/google-labs/design.md>
+  <https://github.com/google-labs-code/design.md>
 
 - **Hallmark Design Tokens** (MIT) — OKLCH 4-layer system (paper/ink/neutrals/accent),
   anchor-hue-tinted neutrals, ~5% accent cap rule, 3-tier primitive→semantic→component

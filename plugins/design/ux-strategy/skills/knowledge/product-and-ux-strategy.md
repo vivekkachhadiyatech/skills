@@ -1,6 +1,6 @@
 # Product and UX Strategy
 
-Planning reference for the `ui-ux-build` skill (stages 1–4) and the trust/psychology build stage. Covers intake, journey mapping, IA templates, conversion logic, microcopy patterns, trust signals, and ethical psychology. The `ui-ux-build` skill reads this doc before generating any output.
+Planning reference for the `ui-design` skill (stages 1–4) and the trust/psychology build stage. Covers intake, journey mapping, IA templates, conversion logic, microcopy patterns, trust signals, and ethical psychology. The `ui-design` skill reads this doc before generating any output.
 
 ---
 
