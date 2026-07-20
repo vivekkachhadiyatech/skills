@@ -5,5 +5,5 @@
   "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
   "keywords": ["design", "orchestrator", "routing"],
   "license": "MIT",
-  "dependencies": ["ui-design", "visual-critique", "design-systems"]
+  "dependencies": ["ui-design", "visual-critique", "design-systems", "interaction-motion", "design-research", "ux-strategy", "prototyping-testing", "design-ops", "designer-toolkit"]
 }

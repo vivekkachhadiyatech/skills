@@ -54,12 +54,21 @@ Classify the request into exactly one of the following routes. If ambiguous, re-
 | Build or redesign a UI (component, page, app) | `/ui-design:ui-design` |
 | Audit, score, or critique an existing UI | `/visual-critique:critique` |
 | Create or extend a design system / token set | `/design-systems:design-system` |
+| User research, personas, journey mapping, interviews, usability testing | `/design-research:discover` |
+| UX strategy, competitive analysis, information architecture, design principles | `/ux-strategy:ux-strategy` |
+| Prototyping or interactive mock-up | `/prototyping-testing:prototype` |
+| Heuristic evaluation | `/prototyping-testing:heuristic-eval` |
+| Motion design or animation | `/interaction-motion:motion` |
+| Developer handoff or spec export | `/design-ops:handoff` |
+| Design debt audit or clean-up | `/design-ops:design-debt` |
+| Design rationale, deck, case study, or UX writing | `/designer-toolkit:toolkit` |
 
 **Not-yet-installed stages:** if the request needs a stage not in the table above
-(e.g., user research, strategy, motion design, landing-page copywriting) — say so
-clearly and stop. Do not fake the output, do not route to an approximate skill
-(Rule 12). Example response: "This request needs a research/strategy skill not yet
-installed. I can handle build, audit, or design-system tasks today."
+(e.g., interactive landing-page build, media asset production) — say so clearly
+and stop. Do not fake the output, do not route to an approximate skill (Rule 12).
+Example response: "This request needs a skill not yet installed (Phase 4). I can
+handle build, audit, design-system, research, strategy, prototyping, motion,
+handoff, or toolkit tasks today."
 
 ---
 
