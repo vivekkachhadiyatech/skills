@@ -58,6 +58,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 
 ## Linear
 
+tags: industry=dev-tool, product-type=dashboard, style=minimal, mood=calm, era=2020s, motion-intensity=subtle, density=tight
+
 **Palette.** `#0F0F10` near-black bg · `#1C1C1F` surface · `#5E5CE6` violet accent · `#EBEBEF` primary text · `#6B6B6B` muted text · `#2A2A2D` border.
 
 **Type.** Inter · display 24–48px / weight 600–700 / tracking -0.03em · body 14px / 400 / 1.5 · mono labels (e.g. `font-feature-settings: "tnum"`) for metadata.
@@ -71,6 +73,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 ---
 
 ## Stripe
+
+tags: industry=fintech, product-type=landing, style=minimal, mood=trust, era=2020s, motion-intensity=subtle, density=comfortable
 
 **Palette.** `#FFFFFF` canvas · `#F6F9FC` section bg · `#635BFF` indigo CTA · `#0A2540` dark text · `#425466` body text · `#E6EBF1` border.
 
@@ -86,6 +90,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 
 ## Vercel
 
+tags: industry=dev-tool, product-type=dashboard, style=minimal, mood=calm, era=2020s, motion-intensity=none, density=tight
+
 **Palette.** `#000000` bg · `#111111` surface · `#FFFFFF` primary text · `#888888` muted · `#333333` border · `#FFFFFF` as the only "accent" (inverted button).
 
 **Type.** Geist (sans + mono) · display 48–72px / 700 / tracking -0.04em · body 16px / 400 / 1.5 · mono for CLI snippets and file paths.
@@ -99,6 +105,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 ---
 
 ## Notion
+
+tags: industry=saas, product-type=docs, style=minimal, mood=calm, era=2020s, motion-intensity=none, density=comfortable
 
 **Palette.** `#FFFFFF` canvas (light) · `#191919` bg (dark) · `#37352F` primary text · `#787774` muted text · `#E3E2E0` border · `#2EAADC` blue accent (used sparingly).
 
@@ -114,6 +122,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 
 ## Figma
 
+tags: industry=dev-tool, product-type=dashboard, style=minimal, mood=calm, era=2020s, motion-intensity=none, density=tight
+
 **Palette.** `#FFFFFF` app bg · `#1E1E1E` canvas (dark mode) · `#7B61FF` brand purple CTA · `#F24E1E` component red · `#A259FF` prototype purple · `#1ABCFE` frame blue — multi-hue but used at token roles, not freely.
 
 **Type.** Inter · UI labels 12–13px / 500 · panel headings 11px / 700 / UPPERCASE / tracking +0.08em · editor body 14px.
@@ -127,6 +137,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 ---
 
 ## Supabase
+
+tags: industry=dev-tool, product-type=dashboard, style=bold, mood=trust, era=2020s, motion-intensity=none, density=tight
 
 **Palette.** `#0F0F10` bg · `#1C1C1C` surface · `#3ECF8E` green accent · `#F0F0F0` text · `#6E6E6E` muted · `#2A2A2A` border.
 
@@ -142,6 +154,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 
 ## Raycast
 
+tags: industry=dev-tool, product-type=launcher, style=glassmorphic, mood=elite, era=2020s, motion-intensity=subtle, density=tight
+
 **Palette.** `#1C1C1E` dark bg · `#2C2C2E` surface · `#FF6363` red/coral accent (icon) · `#FFFFFF` primary text · `#98989E` muted · gradient overlays on active items.
 
 **Type.** SF Pro Display (fallback: system-ui) · launcher items 15px / 500 · metadata 12px / 400 / muted · zero-padding, extreme density.
@@ -155,6 +169,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 ---
 
 ## Cal.com
+
+tags: industry=saas, product-type=marketplace, style=minimal, mood=trust, era=2020s, motion-intensity=none, density=comfortable
 
 **Palette.** `#FFFFFF` bg · `#101010` text · `#111827` dark surface · `#10B981` emerald accent · `#6B7280` muted · `#E5E7EB` border.
 
@@ -170,6 +186,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 
 ## Framer
 
+tags: industry=dev-tool, product-type=landing, style=editorial, mood=energetic, era=2020s, motion-intensity=heavy, density=comfortable
+
 **Palette.** `#0A0A0A` hero bg · `#FFFFFF` canvas/text · `#0099FF` blue accent · gradient text (blue→purple) on display headings · `#1A1A1A` card surface.
 
 **Type.** Inter · display 56–96px / 800–900 / tracking -0.05em · body 18px / 400 / 1.6 · gradient text via `background-clip: text` on hero headings.
@@ -183,6 +201,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 ---
 
 ## PostHog
+
+tags: industry=dev-tool, product-type=dashboard, style=warm, mood=playful, era=2020s, motion-intensity=none, density=comfortable
 
 **Palette.** `#FFFBF5` cream bg · `#1D1D1D` text · `#F54E00` hedgehog-orange accent · `#FFF1E7` accent-subtle · `#E5E0D8` border · `#2C2C2C` dark surface.
 
@@ -198,6 +218,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 
 ## Coinbase
 
+tags: industry=fintech, product-type=dashboard, style=bold, mood=trust, era=2020s, motion-intensity=none, density=tight
+
 **Palette.** `#FFFFFF` bg (consumer) · `#001A35` navy dark surface · `#0052FF` blue accent · `#05B169` green (positive) · `#F05B4F` red (negative) · `#98A1C0` muted text.
 
 **Type.** Coinbase Display (fallback: Inter) · display 40–64px / 700 / tight · body 16px / 400 · financial data: mono, tabular nums (`font-variant-numeric: tabular-nums`).
@@ -211,6 +233,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 ---
 
 ## Wise
+
+tags: industry=fintech, product-type=landing, style=minimal, mood=warm, era=2020s, motion-intensity=subtle, density=comfortable
 
 **Palette.** `#FFFFFF` bg · `#163300` dark forest green (brand) · `#9FE870` lime green accent · `#37474F` body text · `#F0F2F0` section bg · `#DDE8D0` subtle border.
 
@@ -226,6 +250,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 
 ## Airbnb
 
+tags: industry=hospitality, product-type=marketplace, style=warm, mood=warm, era=2020s, motion-intensity=subtle, density=comfortable
+
 **Palette.** `#FFFFFF` bg · `#FF5A5F` Rausch coral/red accent · `#484848` primary text · `#767676` muted · `#F7F7F7` section bg · `#EBEBEB` border.
 
 **Type.** Cereal (custom, fallback: system-ui) · display 32–56px / 600 · body 16px / 400 / 1.5 · listing price: 22px / 600.
@@ -240,6 +266,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 
 ## Apple
 
+tags: industry=consumer, product-type=landing, style=minimal, mood=elite, era=2020s, motion-intensity=subtle, density=spacious
+
 **Palette.** `#FFFFFF` bg (light) · `#000000` bg (dark) · `#0071E3` blue accent · `#1D1D1F` primary text · `#6E6E73` muted · `#D2D2D7` border.
 
 **Type.** SF Pro Display / SF Pro Text (fallback: system-ui) · display 56–96px / 700 / tracking -0.03em · body 17–19px / 400 / 1.5 · feature callout: 48px / 600, center-aligned.
@@ -253,6 +281,8 @@ These tags are optional on existing entries. Add them when creating a new entry 
 ---
 
 ## Spotify
+
+tags: industry=media, product-type=player, style=bold, mood=energetic, era=2020s, motion-intensity=moderate, density=comfortable
 
 **Palette.** `#121212` bg · `#1DB954` Spotify green accent · `#FFFFFF` primary text · `#B3B3B3` muted · `#282828` card surface · `#3E3E3E` border.
 
