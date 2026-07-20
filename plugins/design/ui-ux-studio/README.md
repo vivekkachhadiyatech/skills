@@ -1,6 +1,6 @@
 # UI/UX Studio
 
-**RETIRED from the marketplace.** Its build/review skills are replaced by `ui-design` + `visual-critique`; `motion-and-animation.md` and `product-and-ux-strategy.md` remain here as a holding pen until Phase 2 (`interaction-motion`) and Phase 3 (`ux-strategy`) migrate them. Not installable.
+**RETIRED from the marketplace.** Its build/review skills are replaced by `ui-design` + `visual-critique`; `product-and-ux-strategy.md` remains here as a holding pen until Phase 3 (`ux-strategy`) migrates it. `motion-and-animation.md` migrated to `interaction-motion`. Not installable.
 
 ---
 

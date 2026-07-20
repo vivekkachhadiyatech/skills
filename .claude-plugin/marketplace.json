@@ -19,6 +19,11 @@
       "description": "Deterministic WCAG/contrast + design.md lint + Lighthouse a11y gate. Callable by other design plugins; nothing self-attests."
     },
     {
+      "name": "interaction-motion",
+      "source": "./plugins/design/interaction-motion",
+      "description": "Motion judgment gate + library router (CSS/Motion/GSAP/Lenis); motion lint via quality-gate."
+    },
+    {
       "name": "design-references",
       "source": "./plugins/design/design-references",
       "description": "Growing DESIGN.md reference corpus + retrieve skill; the single owner of the corpus other design plugins blend from."

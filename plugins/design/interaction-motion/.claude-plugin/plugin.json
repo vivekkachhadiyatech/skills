@@ -1,0 +1,9 @@
+{
+  "name": "interaction-motion",
+  "version": "0.1.0",
+  "description": "Design meaningful motion for the design suite: a should-this-animate judgment gate, then a library router (CSS / Motion.dev / GSAP / Lenis) that emits animation with mandatory prefers-reduced-motion. Motion quality (transform/opacity-only, easing) is linted by quality-gate, never self-attested.",
+  "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
+  "keywords": ["design", "motion", "animation", "gsap", "motion.dev", "lenis"],
+  "license": "MIT",
+  "dependencies": ["quality-gate"]
+}
