@@ -1,5 +1,9 @@
 # UI/UX Studio
 
+**RETIRED from the marketplace.** Its build/review skills are replaced by `ui-design` + `visual-critique`; `motion-and-animation.md` and `product-and-ux-strategy.md` remain here as a holding pen until Phase 2 (`interaction-motion`) and Phase 3 (`ux-strategy`) migrate them. Not installable.
+
+---
+
 Two UI/UX skills that ground design output in real brand systems and craft best practices, then audit live interfaces for concrete, prioritized improvements.
 
 | Skill | Purpose |

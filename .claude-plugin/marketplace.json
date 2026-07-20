@@ -14,11 +14,6 @@
       "description": "24 architecture skills (9 decision-making task skills + 15 domain reference skills) grounded in a bundled system-design knowledge base. Task skills fire on design intent and force implementation-level concreteness; reference skills answer concept lookups from audited docs."
     },
     {
-      "name": "ui-ux-studio",
-      "source": "./plugins/design/ui-ux-studio",
-      "description": "SUPERSEDED by the design suite (in progress). UI/UX build + review: ui-ux-build produces reference-grounded, non-templated UI; ui-ux-review audits a given UI (URL, screenshot, code, Figma) into a prioritized fix list. Kept installable during migration."
-    },
-    {
       "name": "quality-gate",
       "source": "./plugins/design/quality-gate",
       "description": "Deterministic WCAG/contrast + design.md lint + Lighthouse a11y gate. Callable by other design plugins; nothing self-attests."

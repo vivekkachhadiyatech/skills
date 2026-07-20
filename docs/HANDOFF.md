@@ -1,38 +1,39 @@
 # Skills Repo — Handoff
 
-**Date:** 2026-07-20 · **Branch:** feat/design-suite-replan · **Last verified:** all 12 Phase 0 SDD tasks reviewed; ACCEPTANCE PASSED (deterministic cross-plugin contract proven end-to-end).
+**Date:** 2026-07-20 · **Branch:** feat/design-suite-phase1 · **Last verified:** all 11 Phase 1 SDD tasks reviewed; ACCEPTANCE PASSED (visual-critique bridges HTML→contrast; ui-design blends refs + calls critique/gate + zero self-grade; orchestrator routes all 5 scenarios + adversarial loop).
 
 ## State
 
-**Design Suite Phase 0** built on `feat/design-suite-replan`: three foundation plugins (`quality-gate`, `design-references`, `design-systems`) with skills + evals; each module verified against acceptance criteria.
+**Design Suite Phase 1** built on `feat/design-suite-phase1`: visual-critique + ui-design + orchestrator plugins (8 marketplace plugins now: system-design-skills, quality-gate, design-references, design-systems, visual-critique, ui-design, orchestrator; ui-ux-studio unregistered/holding-pen).
 
-- `quality-gate`: deterministic WCAG contrast validation + lint + Lighthouse audits, never self-attests, exit-code-driven callable. Pins `@google/design.md@0.3.0`.
-- `design-references`: growing tagged corpus (15 entries, 7-axis metadata: domain, tool, tier, motion, FX, scale, taste) + multi-source retrieve skill.
-- `design-systems`: synthesizes DESIGN.md with OKLCH tokens (4-layer: brand base → theme → component → deploy) and delegates contrast validation to quality-gate (cross-plugin determinism contract).
+- `visual-critique`: multi-input audit (URL/screenshot/code/Figma) → prioritized findings + 12-category /100 score; contrast sourced via quality-gate.
+- `ui-design`: reference-blended UI build (≥2 refs via retrieve); calls design-references + visual-critique + quality-gate; never self-grades.
+- `orchestrator`: design-suite entry, zero-assumption gate → route (audit/build+adversarial/design-system/ASK) → score → system.md persist.
 
-Branch not yet merged to main.
+Branch not yet merged to main. ui-ux-studio retired from marketplace; motion-and-animation.md + product-and-ux-strategy.md held in plugins/design/ui-ux-studio/ pending Phase 2 (interaction-motion) and Phase 3 (ux-strategy) migration.
 
 ## Verified
 
-- **Deterministic contrast gate:** quality-gate catches bad contrast (2.32:1) via `@google/design.md` CLI exit 1 (rule WCAG_AA).
-- **Design-references retrieve:** multi-source shortlist over 15-entry 7-axis-tagged corpus.
-- **Design-system→quality-gate cross-plugin call:** fintech DESIGN.md emitted by design-systems clears quality-gate exit 0 — determinism contract proven end-to-end.
-- **All 12 SDD tasks:** Tasks 1–12 reviewed clean; no TBDs, no placeholder greps.
+- **critique catches defects:** gate-sourced contrast (WCAG) via quality-gate determinism contract; HTML input → valid scoring.
+- **ui-design blends ≥2 refs + calls critique/gate:** design-references:retrieve invoked; calls visual-critique:critique + quality-gate:gate; zero self-grade (no score, no internal rubric call).
+- **orchestrator routes all 5 scenarios:** audit (→critique) → build+adversarial (→ui-design) → design-system (→systems:design-system) → ASK (passthrough) → UNAVAILABLE (honest gate, not faked).
+- **All 11 Phase 1 tasks:** Tasks 1–11 reviewed clean; no TBDs, no placeholder greps.
 
 ## Next
 
-**Phase 1 roadmap** (deferred, documented in v2 master spec):
-1. visual-critique (standalone audit, input: URL/screenshot/code).
-2. ui-design (synthesis, absorbs v2's `ui-ux-build`).
-3. orchestrator (chains visual-critique → ui-design; CALLS quality-gate and visual-critique, never self-grades).
-4. Retire `ui-ux-studio` (fold v2 KB into design-suite).
+**Phase 2 roadmap:**
+- `interaction-motion`: motion + animation defs; migrate motion-and-animation.md out of ui-ux-studio holding pen.
+- Synthesis engine (design-references:synthesize); multi-stage method plugins.
+
+**Phase 3:** `ux-strategy` plugin; migrate product-and-ux-strategy.md out of holding pen.
+
+**Phase 4:** Landing page + marketplace.
 
 ## Resume / where things live
 
-- **Branch:** `feat/design-suite-replan`
+- **Branch:** `feat/design-suite-phase1`
 - **V2 Master Spec:** `docs/superpowers/specs/2026-07-19-design-suite-master-v2.md`
-- **Phase 0 Plan:** `docs/superpowers/plans/2026-07-19-design-suite-phase0-foundations.md`
-- **Deep R&D:** `docs/research/2026-07-19-design-suite-deep-rd.md`
-- **Run evals:** under `plugins/design/*/evals/` (quality-gate, design-references, design-systems).
-- **Contrast gate CLI:** `plugins/design/quality-gate/scripts/dmd.sh` (wraps `@google/design.md@0.3.0` lint + export + diff).
-- **Plugin READMEs:** `plugins/design/{quality-gate,design-references,design-systems}/README.md`
+- **Phase 1 Plan:** `docs/superpowers/plans/2026-07-20-design-suite-phase1.md`
+- **Run evals:** under `plugins/design/*/evals/` (quality-gate, design-references, design-systems, visual-critique, ui-design, orchestrator).
+- **Cross-plugin dependencies:** declared in `plugins/design/{visual-critique,ui-design,orchestrator}/plugin.json`.
+- **Test scenario:** run orchestrator with audit/build/design-system/ASK/UNAVAILABLE inputs; evals must pass threshold ≥90 overall, no category <70.
