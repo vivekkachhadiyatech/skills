@@ -17,6 +17,10 @@ Determine input type from the argument and route deterministically:
 - **Figma URL** (`figma.com`) or file key → Figma MCP: `get_design_context`, `get_screenshot`, `get_variable_defs`.
   - If Figma MCP is unavailable: stop, tell the user, and ask for an exported screenshot + design tokens instead.
 - **Code path or directory** → `Read`/`Grep`/`Glob` the component and CSS/styling files to review structure, class usage, and computed token values.
+  - **For HTML/CSS source in scored mode:** when deterministic contrast is required, bridge to `quality-gate:gate` via one of two paths:
+    1. Serve locally: start `python3 -m http.server <port>` from the source directory, then pass `http://localhost:<port>/<file>.html` to `quality-gate:gate` (Lighthouse audit).
+    2. Extract to DESIGN.md: if the source is framework/component code (not directly servable), extract concrete color pairs into a minimal `components` block and gate via `quality-gate:gate` (dmd lint).
+  - If neither bridge is possible (no Chrome/MCP for serving AND not extractable to design tokens), mark contrast/accessibility dimensions **UNSCORED** — never model-estimate.
 
 Never fall back silently to a different branch — surface MCP unavailability explicitly.
 
