@@ -32,6 +32,11 @@
       "name": "design-systems",
       "source": "./plugins/design/design-systems",
       "description": "Emit a project DESIGN.md (3-tier tokens, theming, a11y-as-tokens); contrast validated by quality-gate."
+    },
+    {
+      "name": "visual-critique",
+      "source": "./plugins/design/visual-critique",
+      "description": "Multi-input UI audit → prioritized findings + 12-category /100; contrast via quality-gate."
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "name": "visual-critique",
+  "version": "0.1.0",
+  "description": "Multi-input UI/UX audit for the design suite: review a live URL, screenshot, source, or Figma into a prioritized findings table and a 12-category /100 scorecard. Contrast and accessibility are computed by quality-gate (never self-attested); only judgment dimensions are model-scored. Owns the review rubric; called by ui-design and the orchestrator.",
+  "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
+  "keywords": ["design", "ux", "audit", "critique", "accessibility", "review"],
+  "license": "MIT",
+  "dependencies": ["quality-gate"]
+}
