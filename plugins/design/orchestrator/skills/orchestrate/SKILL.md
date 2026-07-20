@@ -81,7 +81,11 @@ content into the build prompt. The gate is adversarial; the scorer is independen
 3. If pass criteria met → proceed to `## Persist`.
 4. If not:
    - If rounds < 2: surface specific failures to the builder (score only, no rubric
-     wording). Call `/ui-design:ui-design` again with the targeted deltas. Go to step 2.
+     wording). Pass ONLY the failing category names and their numeric scores (e.g.,
+     `Accessibility: 62, Contrast: fail`) — never any quotes, descriptions, fix-text,
+     or wording copied from the rubric document. The builder fixes from the scores;
+     it never reads the rubric. Call `/ui-design:ui-design` again with the targeted
+     deltas. Go to step 2.
    - If rounds = 2 and still failing: **stop and report honestly.** Deliver the best
      output so far, the scorecard, and the specific categories that did not pass.
      Do not fabricate a passing score.
