@@ -16,10 +16,10 @@ Tool (CLI/deterministic) · Recipe (technique) · Corpus (reference entries) · 
 
 | Source | URL | License | What we took | Take | Used in | Status |
 |---|---|---|---|---|---|---|
-| **VoltAgent/awesome-design-md** → awesome-claude-design | github.com/VoltAgent/awesome-design-md · awesome-claude-design | MIT | 74–127 brand DESIGN.md as the reference corpus | Corpus/KB | `design-core/knowledge/references/` (seed 8 in P0, full later) | in-v2 → P0 |
-| **emilkowalski/skills** (6 skills + STANDARDS/AUDIT/PLAN-TEMPLATE) | github.com/emilkowalski/skills | MIT | motion easings/durations/vocab + `prefers-reduced-motion`; critique/improve behaviors; apple-design principles | KB + Skill | `motion-and-animation.md`, `design-intelligence.md`; interaction-design + visual-critique | in-v2 |
+| **VoltAgent/awesome-design-md** → awesome-claude-design | github.com/VoltAgent/awesome-design-md · awesome-claude-design | MIT | 74–127 brand DESIGN.md as the reference corpus | Corpus/KB | `plugins/design/design-references/knowledge/` (seed 8 in P0, full later) | in-v2 → P0 |
+| **emilkowalski/skills** (6 skills + STANDARDS/AUDIT/PLAN-TEMPLATE) | github.com/emilkowalski/skills | MIT | motion easings/durations/vocab + `prefers-reduced-motion`; critique/improve behaviors; apple-design principles | KB + Skill | `plugins/design/design-references/knowledge/` (motion-and-animation, design-intelligence); visual-critique (P1) | in-v2 |
 | **Owl-Listener/designer-skills** (97 skills/9 plugins; 239/88/33 across 5 collections) | github.com/Owl-Listener/designer-skills | MIT © 2026 MC Dean | the 9-stage encoded "what/when/never" rules + skill behaviors | KB + Skill | all 9 stage plugins + their `knowledge/` | later (P1–8) |
-| **nutlope/hallmark** (Together AI, 13k★) | github.com/nutlope/hallmark | MIT | 57 slop-test gates → anti-boring guardrail; 20 themes → directions; **extract-DNA** → corpus ingestion; redesign-with-different-fingerprint; slop gates → audit dimensions | KB + Skill | `taste-rules.md`, `design-intelligence.md`, `visual-critique/`, the add-a-reference path | P0/P1 (HIGH) |
+| **nutlope/hallmark** (Together AI, 13k★) | github.com/nutlope/hallmark | MIT | 57 slop-test gates → anti-boring guardrail; 20 themes → directions; **extract-DNA** → corpus ingestion; redesign-with-different-fingerprint; slop gates → audit dimensions | KB + Skill | `plugins/design/design-references/knowledge/` (taste-rules, design-intelligence), `plugins/design/design-systems/`, the add-a-reference path | P0/P1 (HIGH) |
 | **jiji262/claude-design-skill** | github.com/jiji262/claude-design-skill | verify | anti-slop rules + 10-philosophy pack; HTML/deck/proto templates; WebSearch-first product facts | KB + Skill | `taste-rules.md`/`design-intelligence.md`; landing templates; a web-facts build step | later |
 | **Anthropic frontend-design** | github.com/anthropics/skills/…/frontend-design | Anthropic | named AI-default looks to avoid; two-pass self-critique | KB + Skill | `design-intelligence.md` / anti-boring; build self-critique | later |
 | **wonjyou/design-audit** | github.com/wonjyou/design-audit | verify | 6-category audit + ASK severity scoring | KB | `ux-rubric.md`; visual-critique (we already exceed: multi-input) | later |
@@ -30,7 +30,7 @@ Tool (CLI/deterministic) · Recipe (technique) · Corpus (reference entries) · 
 
 | Source | URL | License | What we took | Take | Used in | Status |
 |---|---|---|---|---|---|---|
-| **google-labs-code/design.md** — format spec + `@google/design.md` CLI | github.com/google-labs-code/design.md · npm `@google/design.md` | Apache-2.0 | the canonical DESIGN.md schema (YAML tokens + `{path.to.token}` + sections); `lint` (deterministic WCAG contrast + broken refs), `export` (Tailwind/DTCG), `diff` (drift), `spec` | Format + Tool | corpus/token/`system.md` format; **`lint` = the contrast gate**; export/diff in build/design-systems/design-ops | P0 |
+| **google-labs-code/design.md** — format spec + `@google/design.md` CLI | github.com/google-labs-code/design.md · npm `@google/design.md` | Apache-2.0 | the canonical DESIGN.md schema (YAML tokens + `{path.to.token}` + sections); `lint` (deterministic WCAG contrast + broken refs), `export` (Tailwind/DTCG), `diff` (drift), `spec` | Format + Tool | `plugins/design/quality-gate/` (contrast gate + lint), `plugins/design/design-systems/` (synthesis + export) | P0 |
 
 ## C. Motion / animation KB
 
