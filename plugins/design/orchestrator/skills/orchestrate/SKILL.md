@@ -62,13 +62,14 @@ Classify the request into exactly one of the following routes. If ambiguous, re-
 | Developer handoff or spec export | `/design-ops:handoff` |
 | Design debt audit or clean-up | `/design-ops:design-debt` |
 | Design rationale, deck, case study, or UX writing | `/designer-toolkit:toolkit` |
+| Premium scroll-motion / interactive landing page | `/interactive-landing-page:landing-page` |
+| AI image/video media asset (paid, optional) | `/media-asset:generate` |
 
-**Not-yet-installed stages:** if the request needs a stage not in the table above
-(e.g., interactive landing-page build, media asset production) — say so clearly
-and stop. Do not fake the output, do not route to an approximate skill (Rule 12).
-Example response: "This request needs a skill not yet installed (Phase 4). I can
-handle build, audit, design-system, research, strategy, prototyping, motion,
-handoff, or toolkit tasks today."
+**Unroutable requests:** if the request needs a stage not in the table above — say so
+clearly and stop. Do not fake the output, do not route to an approximate skill (Rule 12).
+Example response: "This request doesn't map to an installed design stage. I can handle
+build, audit, design-system, research, strategy, prototyping, motion, handoff, toolkit,
+interactive-landing-page, or media-asset tasks."
 
 ---
 
