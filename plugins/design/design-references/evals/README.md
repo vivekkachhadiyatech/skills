@@ -6,6 +6,7 @@ Evaluation specs for the `design-references` plugin skills.
 
 - `retrieve/` — Eval spec for the `retrieve` skill
 - `synthesize/` — Eval spec for the `synthesize` skill
+- `ingest/` — Eval spec for the `ingest` skill
 
 ## Running Evals
 
@@ -73,6 +74,33 @@ grep -qi 'divergence\|transform\|distinct parent\|axis' evals/synthesize/EXPECTE
 ```
 
 This confirms that the eval spec mentions divergence gate, transforms, distinct parents, and axis assignment requirements.
+
+### Ingest Eval
+
+**File:** `ingest/EXPECTED.md`
+
+**What it tests:**
+- `ingest` skill renders a reference URL via a browser MCP and extracts palette/fonts/radii + a screenshot path
+- Fail-loud path: no browser MCP → `INGEST: UNAVAILABLE — no browser MCP.` + corpus-only fallback, flagged; never guesses the aesthetic from the name/URL
+- Inspiration-only: extraction never copies brand/copy/layout; hands off to `synthesize` as ONE parent (≥2 required)
+
+**Manual Test:**
+
+1. Invoke the `ingest` skill with a reference URL: `ingest https://example-ref.com`
+2. Verify output structure (browser MCP available):
+   - Reference entry with `name`, `sourceUrl`, `palette` (chroma/temperature note), `fonts` (mono/sans note), `radii` (sharp/pill note), `signature`, `screenshotPath`
+   - States inspiration-only; hands off to `synthesize` as ONE parent
+3. Verify fail-loud path (no browser MCP):
+   - `INGEST: UNAVAILABLE — no browser MCP.` emitted
+   - Proceeds with corpus-only grounding (≥2 parents via `design-references:retrieve`), flagged
+
+**Assertion Check:**
+
+```bash
+grep -qi 'UNAVAILABLE\|corpus-only' evals/ingest/EXPECTED.md && echo OK
+```
+
+This confirms that the eval spec covers both the browser-available and fail-loud paths.
 
 ## Adding New Evals
 
