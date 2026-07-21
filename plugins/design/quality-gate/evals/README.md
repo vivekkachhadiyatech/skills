@@ -44,8 +44,45 @@ If `@google/design.md@0.3.0` CLI is unavailable (no npx or npm), the gate report
 
 ---
 
+## behavior
+
+**What it tests:** Real-drive behavioral verification: browser MCP drives the live URL and asserts no console errors, no elements stuck at `opacity:0` after scroll, and each scroll-animated/pinned section's transform actually changes between scroll depths. Also tests the fail-loud-without-browser path.
+
+**Fixtures:**
+- `behavior/EXPECTED.md` — two scenarios: working page (PASS/FAIL conditions) and no browser MCP available (must report UNVERIFIED, never PASS)
+
+**How to run:**
+
+```bash
+# Scenario 1: browser MCP available, page served at localhost:8851
+# Invoke quality-gate:behavior http://localhost:8851/
+# → BEHAVIOR: PASS if 0 console errors, 0 stuck-hidden elements, transforms changed
+# → BEHAVIOR: FAIL if any condition violated, with evidence named
+
+# Scenario 2: no browser MCP available
+# → BEHAVIOR: UNVERIFIED — no browser MCP available. Did NOT pass.
+```
+
+**Verify:**
+
+```bash
+grep -q "UNVERIFIED" plugins/design/quality-gate/skills/behavior/SKILL.md && echo "fail-loud ok"
+```
+
+**Acceptance:**
+
+1. With a browser MCP: navigate, scroll, measure — FAIL if any console error, stuck-hidden element, or unmoving pinned section; PASS only when all three assertions hold.
+2. Without a browser MCP: report UNVERIFIED immediately; do not inspect source as a substitute, do not estimate.
+
+**SKIP condition:**
+
+If no browser MCP is configured (`chrome-devtools` or `claude-in-chrome`), the skill reports `BEHAVIOR: UNVERIFIED — no browser MCP available. Did NOT pass.` and exits. In that case, report SKIP — do not fake the test.
+
+---
+
 ## Related
 
 - `../skills/gate/SKILL.md` — the gate skill definition (input router, rules, output format)
+- `../skills/behavior/SKILL.md` — the behavior skill definition (browser MCP, scroll assertions, fail-loud)
 - `../scripts/dmd.sh` — thin npx wrapper that runs @google/design.md lint and promotes contrast findings to exit 1
 - `EXPECTED.md` (this folder) — expected output for both fixtures (assertion: defect is caught)
