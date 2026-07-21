@@ -30,3 +30,7 @@ Merge `feat/landing-creative-behavioral-spine` to main. No other open work.
 - **Eval:** `plugins/design/interactive-landing-page/evals/landing-page/EXPECTED.md` (Scenario 3)
 - **References ledger:** `REFERENCES.md` (section H)
 - **V2 Master Spec:** `docs/superpowers/specs/2026-07-19-design-suite-master-v2.md`
+
+## Landing-page gate refinements (2026-07-21)
+
+Shipped to main: `quality-gate:behavior` now samples stuck-opacity IN-VIEW (not page-bottom) + checks section-overlap (pinned-release bug); `interactive-landing-page` feeds `visual-critique` IN-VIEW act frames for scroll-scrubbed pages (a flattened full-page shot under-scores them). Proven on a QuantumOS cinematic build: behavioral gate caught a hero headline stuck at opacity:0 that Lighthouse passed at a11y 100; forced critique went 71→81→86→91 (cleared ≥90) after correct in-view input + named-defect fixes.
