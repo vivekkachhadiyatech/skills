@@ -30,7 +30,7 @@ Do not estimate, do not inspect source as a substitute.
 7. **Overlap — sections AND decorative layers over text (paint-confirmed).** For each major section (hero, each pinned act, CTA, footer) at its settled position, check that nothing paints over its text/CTAs:
    - **section-vs-section:** a pinned/sticky section that fails to release and covers the next one.
    - **decorative-vs-text:** a floating panel / glass card / glow (e.g. a hero's `.os-panel`, `[aria-hidden]`/`inert` decoration) overlapping the headline, sub, or a CTA — the exact "text overlapping the animation" defect.
-   Confirm it is REAL paint, not bounding-box math: the offending element must be on-screen, `opacity>0.05`, non-`visibility:hidden`, and at a z-index ≥ the text's (use `document.elementsFromPoint()` at the text's centre and edges — if a decorative/other-section element sits above the text there, it's a true overlap). An intersecting box that is transparent, lower-z, `visibility:hidden`, or scrolled off-screen is NOT an overlap — do not flag it. Record the overlapping pair + the width it occurred at.
+   Confirm it is REAL paint, not bounding-box math: call `document.elementsFromPoint()` at the text's centre AND edges (centre alone misses edge glyphs) — it returns the elements in paint order, top of stack first. It is a true overlap only if a decorative/other-section element appears BEFORE the text element in that stack (i.e. paints on top) and is on-screen, `opacity>0.05`, and not `visibility:hidden`. An intersecting box that is transparent, lower-z, `visibility:hidden`, or scrolled off-screen is NOT an overlap — do not flag it. Record the overlapping pair + the width it occurred at.
 
 ## Step 4 — Verdict (fail-loud, deterministic thresholds)
 
