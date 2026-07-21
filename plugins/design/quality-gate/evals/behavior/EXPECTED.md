@@ -23,13 +23,22 @@ Expected:
 - An act that is opacity:0 only because it was scrolled far past is NOT flagged (it was visible at its own scroll position).
 - An element that is opacity:0 AT its in-view position (a reveal that never fired) IS flagged → FAIL.
 
-## Scenario 4 — Section overlap (pinned section fails to release)
-Prompt: `behavior http://localhost:8852/` where a pinned/sticky act paints over the following section.
+## Scenario 4 — Overlap: sections AND decorative-over-text (paint-confirmed)
+Prompt: `behavior http://localhost:8852/`.
 Expected:
-- Reports `section overlap:` naming the overlapping pair → `BEHAVIOR: FAIL`.
-- A clean page reports `section overlap: none`.
+- **Section-vs-section:** a pinned/sticky act that paints over the next section → `overlap:` names the pair → FAIL.
+- **Decorative-vs-text:** a floating hero panel / glow that paints over the headline/sub/CTA → FAIL (the "text overlapping the animation" defect). Uses `elementsFromPoint()` at the text centre/edges to confirm a decorative/other element sits ABOVE the text.
+- **Paint-confirmed, not bounding-box:** an intersecting box that is transparent, `visibility:hidden`, lower-z, or scrolled off-screen (e.g. a section mid-exit-fade) is NOT flagged — no false positive.
+- A clean page reports `overlap: none`.
+
+## Scenario 5 — Multiple viewport widths
+Prompt: `behavior http://localhost:8852/`.
+Expected:
+- The full measure runs at ≥2 widths (e.g. 1440 and 1920). A collision or text-wrap that only appears at 1920 IS caught → FAIL naming the width.
+- A page clean at 1440 but colliding at 1920 does NOT pass (the earlier miss).
 
 ## Success criteria
-- A stuck-hidden element (at its in-view position), a console error, an unmoving pinned section, or a section overlap each force FAIL.
-- A deliberate scrubbed fade-out (opacity:0 only when scrolled past) is NOT false-flagged.
+- A stuck-hidden element (at its in-view position), a console error, an unmoving pinned section, a section-over-section OR decorative-over-text overlap (at ANY tested width) each force FAIL.
+- A deliberate scrubbed fade-out (opacity:0 only when scrolled past) and a transparent/off-screen intersecting box are NOT false-flagged.
+- The drive runs at ≥2 viewport widths.
 - No-browser → UNVERIFIED, never a fabricated PASS.
