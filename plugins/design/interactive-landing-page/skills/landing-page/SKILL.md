@@ -59,7 +59,7 @@ After serving the build, run `quality-gate:behavior <url>`. Treat FAIL (unmoving
 
 ## 10. Forced critique
 
-Call `visual-critique:critique --score`. Require overall ≥90 with no category catastrophically low, or iterate (≤2 rounds). Feedback passed to the next build pass is scores + category names ONLY — never the rubric text.
+Call `visual-critique:critique <frames> --score` (pass the frame set from the next paragraph as the input; `critique` reads each image). Require overall ≥90 with no category catastrophically low, or iterate (≤2 rounds). Feedback passed to the next build pass is scores + category names ONLY — never the rubric text.
 
 **Critique input — for a scroll-scrubbed / pinned page, pass IN-VIEW frames, not one flattened full-page screenshot.** A pinned scroll-story collapses in a full-page capture (its acts stack to near-empty), which under-scores it. Capture the hero (settled, after entrance animation) plus one screenshot of EACH pinned act / major section at its own settled scroll position, and hand that frame set to critique. A single full-page shot is only acceptable for a non-pinned, non-scrubbed page.
 
