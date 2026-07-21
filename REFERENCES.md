@@ -70,6 +70,16 @@ availability-gated asset step (e.g. the video-flight landing tier scroll-world p
 | **ui-ux-studio v2 — ui-ux-build** | reference-grounded anti-boring builder + zero-assumption gate + contrast self-check | absorbed → `ui-design` (+ combinatorial synthesis) |
 | **ui-ux-studio v2 — ui-ux-review** | multi-input audit (URL/screenshot/source/Figma) + 12-category /100 scored mode | absorbed → `visual-critique` |
 
+## H. Landing-page creative/behavioral spine (internal — no new external sources)
+
+The `interactive-landing-page` skill now enforces a 5-gate creative + behavioral spine on every build:
+- **Reference-grounded art-direction:** `design-references:ingest` + `design-references:synthesize` (≥2 parents) required before emitting tokens; corpus-only fallback must be flagged.
+- **Anti-default guard:** the quality-gate anti-default guard blocks AI-default blue/purple cluster primaries unless an explicit `anti-default-ok` justification is present in the DIRECTION.
+- **Behavioral verification:** `quality-gate:behavior` called for interactive interactions (pinned scroll, horizontal scroll); no-browser yields UNVERIFIED, never a fabricated PASS.
+- **Forced critique:** `visual-critique:critique --score` called post-build; iterate ≤2 rounds if score < 90.
+
+No external sources added. Behavior encoded in `plugins/design/interactive-landing-page/evals/landing-page/EXPECTED.md` (Scenario 3).
+
 ## G. Research-only sources (cited, not distilled)
 
 Julian Oczkowski Medium article (seed) · composio.dev/top-design-skills · superdesign.dev ·

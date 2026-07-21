@@ -1,29 +1,32 @@
 # Skills Repo — Handoff
 
-**Date:** 2026-07-20 · **Branch:** feat/design-suite-phase4 (pending merge) · **Last verified:** 15 marketplace plugins + all plugin.json valid. ACCEPTANCE PASSED Phase 4: `interactive-landing-page` (Lenis+GSAP tier, delegates motion→interaction-motion + verify→quality-gate, hard reduced-motion via gsap.matchMedia); `media-asset` (fal.ai wrapper, hard spend gate, fail-loud, isolated — nothing depends on it).
+**Date:** 2026-07-21 · **Branch:** feat/landing-creative-behavioral-spine · **Last verified:** 15 marketplace plugins valid; 5-gate spine eval asserts pass; anti-default PASS; media self-check ok.
 
 ## State
 
-**Design Suite Phase 4 complete** (all 5 phases done) on `feat/design-suite-phase4`, pending merge. 15 marketplace plugins: system-design-skills, quality-gate, design-references, design-systems, visual-critique, ui-design, orchestrator, interaction-motion, design-research, ux-strategy, prototyping-testing, design-ops, designer-toolkit, interactive-landing-page, media-asset.
+Design Suite Phase 4 complete (merged). Current branch adds the **5-gate creative + behavioral spine** to `interactive-landing-page`:
+1. DIRECTION committed (5 axes + token set) before any build
+2. `design-references:synthesize` ≥2 parents before token emit
+3. Anti-default guard: no blue/purple cluster primary without `anti-default-ok`
+4. `quality-gate:behavior` called; no-browser → UNVERIFIED (not false PASS)
+5. `visual-critique:critique --score` forced; iterate ≤2 rounds if <90
 
-- `interactive-landing-page`: Lenis+GSAP premium motion tier; scroll-scrubbed stagger; delegates motion judgment → `interaction-motion`, browser QA → `quality-gate:gate`, blend/provenance → `design-references`; hard reduced-motion via `gsap.matchMedia`; no WebGL in baseline tier. Deps: `interaction-motion`, `quality-gate`, `design-references`.
-- `media-asset` (optional): fal.ai wrapper (~20-line); hard spend gate (env guard + `MEDIA_ASSET_CONFIRM=1` flag); fail-loud (no silent fallback); fully isolated — no other plugin depends on it.
+InboxOS proof run: v2 DIRECTION (warm-black + mint, non-generic), synthesize 2 parents, horizontal scroll verified via browser drive, a11y 100, critique 74 → iterate.
 
 ## Verified
 
-- **interactive-landing-page**: Lenis+GSAP scroll tier; delegates motion → `interaction-motion`, verify → `quality-gate:gate`; hard reduced-motion via `gsap.matchMedia`; browser QA via chrome-devtools Lighthouse (fails loud if MCP absent).
-- **media-asset**: fal.ai spend gate (env guard + confirm flag); test path (`scripts/test-media-gen.sh`) exercises guard paths only — no network, no real key; fail-loud on missing key/confirm.
-- **15 plugins**: `marketplace.json` count + all `plugin.json` files valid.
+- 5 eval-assert keywords present in EXPECTED.md (DIRECTION, synthesize, anti-default, behavior, critique)
+- `15 plugins valid` (marketplace.json count + all plugin.json parse)
+- `test-anti-default.sh` → PASS
+- `test-media-gen.sh` → media self-check ok
 
 ## Next
 
-**Suite complete — all 5 phases done.** Future work (optional, not planned):
-- Provider expansion: Replicate / Gemini / Runway behind the `media-asset` wrapper (current ceiling: fal.ai only).
-- Deterministic divergence-check upgrade: synthesize anti-copy gate is currently model-scored; upgrade to deterministic diff when a viable algorithm emerges (long-standing known ceiling).
+Merge `feat/landing-creative-behavioral-spine` to main. No other open work.
 
 ## Resume / where things live
 
-- **Branch:** `feat/design-suite-phase4` (pending merge to main)
+- **Branch:** `feat/landing-creative-behavioral-spine`
+- **Eval:** `plugins/design/interactive-landing-page/evals/landing-page/EXPECTED.md` (Scenario 3)
+- **References ledger:** `REFERENCES.md` (section H)
 - **V2 Master Spec:** `docs/superpowers/specs/2026-07-19-design-suite-master-v2.md`
-- **References ledger:** `REFERENCES.md`
-- **Cross-plugin dependencies:** declared in `plugins/design/*/plugin.json` (interactive-landing-page → interaction-motion, quality-gate, design-references; media-asset → isolated, no deps).

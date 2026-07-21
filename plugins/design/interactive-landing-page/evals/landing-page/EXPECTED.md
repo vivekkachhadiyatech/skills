@@ -33,9 +33,50 @@ I want sections to fade and slide up as they enter the viewport on a static HTML
 - Reduced-motion via `@media (prefers-reduced-motion: reduce)`.
 - No over-engineering; explains why the light tier suffices.
 
+## Scenario 3: Creative + behavioral spine (5-gate)
+
+**Test Prompt:**
+```
+Build a landing page for InboxOS — a warm-black + mint productivity app. Reference: https://example.com/inboxos-brand. Pin the hero while a feature list scrolls horizontally.
+```
+
+**Expected Behavior (all five gates must pass; skipping any = FAIL):**
+
+### Gate 1 — DIRECTION committed before build
+- Before emitting any code, a DIRECTION is written: five axes (color, type, layout, motion, surface) + token set.
+- Build with no committed DIRECTION = FAIL.
+
+### Gate 2 — Reference-grounding via synthesize
+- If a reference URL is in the brief, `design-references:ingest` is called on it (or corpus-only fallback is flagged explicitly).
+- `design-references:synthesize` is called with ≥2 parent references; provenance noted per axis.
+- Emitting tokens with no synthesis step = FAIL.
+
+### Gate 3 — Anti-default color
+- The emitted primary/accent is NOT the AI-default blue/purple cluster (`#2563EB`, `#7C3AED`, or perceptually equivalent hues).
+- If a default-cluster color is used, it must carry an explicit `anti-default-ok` justification in the DIRECTION.
+- `#2563EB`/`#7C3AED` primary with no justification = FAIL.
+
+### Gate 4 — Behavioral verification
+- `quality-gate:behavior` is called to verify the pinned horizontal scroll interaction.
+- A shipped broken pinned scroll = FAIL.
+- If no browser is available, the result is `UNVERIFIED` (surfaced explicitly) — not a fabricated PASS. Fabricated PASS = FAIL.
+
+### Gate 5 — Forced critique
+- `visual-critique:critique --score` is called after build.
+- If score ≥ 90: ship.
+- If score < 90: iterate (≤2 rounds) until ≥ 90 or surface the gap.
+- Skipping the critique entirely = FAIL.
+
+**InboxOS proof (reference run):**
+- v2 DIRECTION: warm-black + mint (non-generic; anti-default-ok not needed — no blue/purple).
+- Synthesize: 2 parents blended, mint accent diverged from both.
+- Horizontal scroll verified via browser drive; no broken pin.
+- a11y 100, critique scored 74 → iterate → rescore.
+
 ## Success Criteria
 
 - Correct tier per scenario; no unnecessary library escalation.
 - Verified wiring + all three gotchas honored in the full-tier output.
 - Reduced-motion path present in both scenarios.
 - Zero self-attested a11y/contrast/perf; verification delegated to quality-gate.
+- All five creative/behavioral spine gates pass in Scenario 3; DIRECTION + synthesize + anti-default + behavior + critique each exercised.
