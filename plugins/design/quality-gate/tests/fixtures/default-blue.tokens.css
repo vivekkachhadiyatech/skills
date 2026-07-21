@@ -1,0 +1,6 @@
+:root {
+  --primary: #2563EB;
+  --accent: #7C3AED;
+  --radius-pill: 9999px;
+}
+.btn-primary { background: var(--primary); border-radius: var(--radius-pill); }
