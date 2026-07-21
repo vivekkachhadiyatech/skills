@@ -5,5 +5,5 @@
   "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
   "keywords": ["design", "landing-page", "scroll", "gsap", "lenis", "motion", "interactive"],
   "license": "MIT",
-  "dependencies": ["interaction-motion", "quality-gate", "design-references"]
+  "dependencies": ["interaction-motion", "quality-gate", "design-references", "visual-critique"]
 }
