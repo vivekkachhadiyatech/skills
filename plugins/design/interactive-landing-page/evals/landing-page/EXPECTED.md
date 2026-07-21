@@ -63,6 +63,7 @@ Build a landing page for InboxOS — a warm-black + mint productivity app. Refer
 
 ### Gate 5 — Forced critique
 - `visual-critique:critique --score` is called after build.
+- **For a pinned / scroll-scrubbed page, critique is fed IN-VIEW frames** (hero settled + one per pinned act/section at its own scroll position), NOT one flattened full-page screenshot. Passing only a full-page shot of a scrubbed page = a measurement defect that under-scores it.
 - If score ≥ 90: ship.
 - If score < 90: iterate (≤2 rounds) until ≥ 90 or surface the gap.
 - Skipping the critique entirely = FAIL.
