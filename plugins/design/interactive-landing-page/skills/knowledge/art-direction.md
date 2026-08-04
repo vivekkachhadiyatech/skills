@@ -16,6 +16,15 @@ Commit a DIRECTION before building. A DIRECTION takes a definite position on eac
 - Blue→purple gradient headings. Rounded pills as the default button shape. Centered hero with a right-side UI panel as the *only* composition.
 - Color used decoratively everywhere instead of as a restrained signal.
 
+## Section craft mandates (apply the DIRECTION down the whole page)
+
+A committed DIRECTION is necessary but not sufficient — the recurring failure is a strong hero followed by generic, monotone sections. Every section must carry the DIRECTION, not just the hero:
+
+- **Band rhythm:** assign each section a surface tier from the token set (bg / surface / accent) and alternate them so the page scans as chapters. Every section on one background value — light OR dark — reads as a single slab; the #1 full-page tell. A dark-first DIRECTION still needs a second tier (raised/inverted/tint). A value change carries section boundaries — hairlines and whitespace do not.
+- **One domain artifact per section, recurring past the hero:** render the DIRECTION's signature artifact (a diagram, gauge, spec-sheet table, annotated callout) as real inline SVG in *every* major section, not hero-only, and echo its motifs (callout numbers, leader lines, connectors) downstream so it reads as one system. Sections that fall back to text + boxes or stock icons below the fold are the templated tell. Never ship an empty/placeholder region where an artifact belongs.
+- **Reinterpret section structure, not labels/color:** the metaphor must reshape the containers (comparison → spec sheet, process → gated pipeline, form → the domain's own object), not just rename eyebrows or recolor stock cards. If a section would look identical under a different DIRECTION, it was not designed.
+- **Motion affordance in the static frame:** the static, reduced-motion render must already telegraph what animates — stroked SVG line-art (draw-in targets), connector rails, numbered/sequenced stations, counters shown mid-count, active/highlighted states. Build these into the markup *before* the motion layer; final static values and flat cards give motion nothing to grab. (Motion itself is delegated to `interaction-motion:motion`.)
+
 ## Committing a DIRECTION
 Produce a short DIRECTION artifact: the five axis positions, the resulting token set (bg/surface/text/accent hexes, radius, type pairing), a one-line signature move, and — when a reference was given — the provenance (which parent informed which axis, and how you DIVERGED). Feed the tokens through the anti-default guard before building.
 

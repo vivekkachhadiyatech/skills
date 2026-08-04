@@ -103,6 +103,8 @@ function Drawer({ open }) {
 
 **Use when:** complex timelines, staggered reveals, scroll-scrubbed sequences, clip-path animations, anything requiring precise sequencing `.from()` → `.to()` across multiple elements.
 
+**Licensing (verified 2026):** GSAP is now **100% free for all use, including commercial**, and ALL former Club GreenSock plugins — **ScrollTrigger, ScrollSmoother**, SplitText, MorphSVG, etc. — are free too (Webflow acquired GreenSock and dropped the paywall). BUT the license is **proprietary, not OSS**: use it freely, load it from npm/CDN, and **do not vendor GSAP's source into an open-source repo** as if it were MIT. Motion.dev (MIT) remains the choice when a truly open-source license is required. `ScrollSmoother` (once Club-only) is now available for smooth-scroll as a GSAP-native alternative to Lenis — still pair it with ScrollTrigger, and it carries the same reduced-motion obligation.
+
 ```bash
 npm install gsap
 ```
@@ -246,3 +248,4 @@ API snippets verified against primary docs:
 - [gsap.com/docs/v3/GSAP/gsap.from()](https://gsap.com/docs/v3/GSAP/gsap.from/)
 - [gsap.com/docs/v3/Plugins/ScrollTrigger/](https://gsap.com/docs/v3/Plugins/ScrollTrigger/)
 - [github.com/darkroomengineering/lenis](https://github.com/darkroomengineering/lenis)
+- GSAP now free (incl. all former Club plugins) under Webflow, proprietary license: [webflow.com/blog/gsap-becomes-free](https://webflow.com/blog/gsap-becomes-free), [gsap.com/pricing](https://gsap.com/pricing/)

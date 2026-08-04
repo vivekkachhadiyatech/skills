@@ -63,6 +63,7 @@ Classify the request into exactly one of the following routes. If ambiguous, re-
 | Design debt audit or clean-up | `/design-ops:design-debt` |
 | Design rationale, deck, case study, or UX writing | `/designer-toolkit:toolkit` |
 | Premium scroll-motion / interactive landing page | `/interactive-landing-page:landing-page` |
+| Real-time 3D / WebGL scroll landing page (Three.js) | `/interactive-landing-page:landing-3d` |
 | AI image/video media asset (paid, optional) | `/media-asset:generate` |
 
 **Unroutable requests:** if the request needs a stage not in the table above — say so
@@ -121,9 +122,17 @@ partial, unverified decisions should not enter the ground truth.
 
 ## Deliver
 
+**Pre-review gate (blocking for any built UI).** Do NOT present a build to the user "for review"
+until it has passed **real visual QA** (`quality-gate/knowledge/visual-qa.md`): rendered + captured
+on a real browser — static composition at ≥3 widths, every animated beat as a still (via a state
+hook, not a frozen rAF-throttled frame), an FPS trace, and the fallback frame. If that could not be
+done, deliver an explicit **UNVERIFIED** verdict naming what's unchecked and the user capture needed
+— never a silent "looks good." For a premium or 3D/motion build, UNVERIFIED is a blocker: say so.
+
 Return to the user:
 
 1. **UI output** — code, tokens, or design-system file, as appropriate to the route.
+   Include the **visual-QA verdict** (PASS with what was captured/measured, or UNVERIFIED + reason).
 2. **Provenance** — which skills were called, in order; how many refinement rounds.
 3. **Scorecard** — the `/visual-critique:critique` output (categories + total). Include
    even on pass so the user can see the margin.

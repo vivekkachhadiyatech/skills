@@ -38,16 +38,35 @@ State the classified genre and the ruleset applied before proceeding.
 
 ---
 
-## Retrieve
+## Ground the skeleton (structural anti-slop)
 
-INVOKE `design-references:retrieve` with the build's genre and tone as tags.
+Read `../knowledge/design-system-grounding.md`. Ground **structure** — spacing scale, type scale,
+component anatomy + full state matrix, grid, a11y patterns — in an established design system chosen
+by genre + domain (Linear/Radix+shadcn, Carbon/Ant, Material/HIG, Polaris, or a neutral 8px + modular
+scale). Borrow the *bones*, not the paint. Then diverge aesthetically (color/type/motion/signature)
+via the references below — never ship the system's default skin (default-shadcn = the most
+recognizable AI-slop look). State: `grounded in <system>; diverged on <axes> via <references>`.
+
+---
+
+## Retrieve (live, requirement-first)
+
+Ground in **current best-in-class exemplars chosen for THIS brief**, pulled live — not the corpus
+alone (it is thin and skews generic; corpus-only grounding is why output reads as AI). Follow
+`design-references/knowledge/live-reference-retrieval.md`:
+1. Infer the brief dimensions — `{genre, industry, mood, motion-depth, era, layout-family}`.
+2. **Live first**: derive 2–3 targeted queries → `WebSearch` current galleries (Awwwards / Godly /
+   Land-book / Mobbin / Lapa / named studios) → `WebFetch` the top 2–3 real exemplars → extract per-axis.
+   (Named URL in the brief → `design-references:ingest` or `WebFetch` it.)
+3. **Then** `design-references:retrieve` (corpus) to supplement with on-file parents.
 
 Requirements:
-- Retrieve **at least 2** references across distinct sources.
+- End with **at least 2** references across distinct sources (live preferred; corpus supplements).
 - A single reference is a copy; synthesis requires ≥2 sources of tension (per `../knowledge/synthesis.md`).
-- Record each reference: name, source, and the specific axis it will contribute.
+- Record each reference: name, source, whether it was live-fetched or corpus, and the axis it contributes.
 
-If fewer than 2 references are returned, re-invoke `design-references:retrieve` with broadened tags until the ≥2 threshold is met or the tool signals exhaustion — in which case note single-ref mode and apply the fallback procedure in `../knowledge/synthesis.md § When synthesis is blocked`.
+**Fail loud** if you reached zero real references (WebSearch + WebFetch + ingest + corpus all unavailable) —
+say so and apply `../knowledge/synthesis.md § When synthesis is blocked`; never silently build from memory.
 
 ---
 
@@ -58,6 +77,8 @@ Read `../knowledge/taste-rules.md` and `../knowledge/design-intelligence.md` bef
 **Step 1 — Invoke `design-references:synthesize`** with the retrieved references (≥2) and the build request. This skill performs the blending: assigns each design axis to a distinct parent reference, applies the anti-copy divergence gate, and returns a per-axis blended spec + provenance manifest. If the synthesize engine returns `divergence_gate: failed`, identify and revise the failing axis, then re-invoke. (Provenance now comes from synthesize's manifest; no inline blend.)
 
 **Step 2 — Apply genre ruleset + craft rules**: density, type scale, spacing, states, and motion per the classified genre and `../knowledge/taste-rules.md`. Apply the blended spec from synthesize as the design direction foundation.
+
+**Step 2b — Apply the premium finish layer** (`../knowledge/premium-finish.md`): micro-typography (`optimizeLegibility`, `font-feature-settings`, `text-wrap: balance`/`pretty`, tracked caps, no widows), filmic texture (grain over flat dark surfaces, depth-from-light), motion choreography (staggered/split/mask reveals + momentum scroll — never a uniform fade-up), and detail density (all states, tactile hover, considered focus/selection, custom cursor where it fits). This is the "clean vs expensive" layer — `visual-critique` scores it as **Craft & Finish**, and a premium/luxury brief must clear its finish test. Structurally-clean is not enough.
 
 **Step 3 — Apply anti-boring guardrail**: the synthesized direction must violate at least one pattern from the anti-boring table in `taste-rules.md` (verify this is encoded in synthesize's manifest).
 

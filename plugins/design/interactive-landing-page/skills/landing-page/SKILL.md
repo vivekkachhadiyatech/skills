@@ -25,19 +25,31 @@ Read `../knowledge/art-direction.md`. Commit a DIRECTION — five axis positions
 
 A DIRECTION that lands on all default axis values (chromatic-cool-round-floating-sans) must be justified against the brief or rejected and re-picked.
 
+**For a flagship / cinematic / film-like brief, also commit an art-direction MAP** per `../knowledge/cinematic-art-direction.md`: for each section its **tone**, its **composition shape**, and which single section is the **signature moment**. This is the layer above structure + finish — it prevents the "clean but not premium" ceiling: a uniform section-stack (same eyebrow→rule→headline→lede→image, one tone, 11×) reads as a polished template. Require (a) **tonal rhythm** — ≥2 clear luminance shifts across a long page, not 11 near-black sections; (b) **one signature moment** — a pinned scrub / scrubbed image-sequence / dramatic reveal the visitor remembers (spend the motion budget there); (c) **image as integrated, spotlit hero** — separated from the ground and composed WITH the type, not a photo behind a scrim; (d) **composition variety** — a different shape per beat. If every section is the same tone + shape and none is the signature, re-map before building.
+
 ## 3. Reference grounding (mandatory)
 
-If the brief names a reference, ground with `design-references:ingest <url>` (inspiration-only, never clone). Then `design-references:synthesize` is REQUIRED — blend ≥2 parents (ingested + ≥1 corpus parent via `design-references:retrieve`), diverge, never clone. The DIRECTION provenance must name which parent informed which axis and how you DIVERGED.
+Ground every build in ≥2 REAL, current, best-in-class exemplars chosen for THIS brief, extracted per-axis. Follow `../../../design-references/skills/knowledge/live-reference-retrieval.md`. Priority order; do NOT stop at the first miss:
+1. Infer brief dimensions (`{genre, industry, mood, motion-depth, era, layout-family}`).
+2. **Named reference** → `design-references:ingest <url>` (browser MCP), OR `WebFetch <url>` to pull palette / type / layout / imagery / motion.
+3. **No name → live first (primary, not fallback):** derive 2–3 queries from the brief (industry + mood + genre + "awwwards/godly/land-book/inspiration"), `WebSearch`, then `WebFetch` the top 2–3 real exemplars and extract their axes.
+4. **Corpus** → `design-references:retrieve` to supplement with on-file parents (it's a cache, not the source).
 
-If no browser is available, `design-references:ingest` degrades to corpus-only — flag it explicitly — but `design-references:synthesize` is still required.
+Then `design-references:synthesize` is REQUIRED — assign each axis (color, type, layout, motion, **imagery**, surface) to a DIFFERENT parent, diverge, never clone. Provenance names which parent informed which axis and how you DIVERGED.
+
+**FAIL LOUD if you reached zero real references** — say so; never silently build from memory (the documented cause of generic output). Placeholder/random stock imagery reads as unfinished — source domain-true imagery, not random fillers. Follow `../knowledge/asset-pipeline.md`: for a flagship brief the hero visual should be bespoke/generated (`media-asset:generate`, spend-gated) or real — stock is the last resort (reads generic, risks visible faces/brands); if you must ship stock, flag it as the ceiling rather than call it premium.
 
 ## 4. Stack router
 
-Read `../knowledge/stack-router.md`. Pick the lightest tier that meets the brief. Default CSS-only; escalate to Lenis+GSAP only when a named recipe requires scroll-linked scrubbing or pinning.
+Read `../knowledge/stack-router.md`. Pick the lightest tier that meets the brief. Default CSS-only; escalate to Lenis+GSAP only when a named recipe requires scroll-linked scrubbing or pinning. When the brief wants a **premium / cinematic / "expensive" / agency** feel, read `../knowledge/cinematic-recipes.md` and reach for the **cinematic tier** — a slow loop (AI `<video>` via `media-asset:generate`, or a self-contained canvas loop) behind a `.liquid-glass` hero + display serif on black. That formula (loop / serif / palette / restraint) is the highest-leverage anti-slop move; a generic hero set in the body sans is the #1 tell of AI output.
 
 ## 5. Animation judgment (delegate)
 
 For each proposed animation, run it through `interaction-motion:motion` (should-this-animate gate, easing/duration discipline). Do not hand-wave motion quality — that skill owns it.
+
+## 5b. Premium finish layer (required for premium/luxury/flagship briefs)
+
+Apply `../../../ui-design/skills/knowledge/premium-finish.md`: **micro-typography** (`text-rendering: optimizeLegibility`, `font-feature-settings`, `text-wrap: balance` on headings / `pretty` on body, tracked caps, no widows), **filmic texture** (grain/noise over flat dark surfaces — a flat noir reads "digital"; depth-from-light not borders), **motion choreography** (staggered / split-text / mask reveals — NOT a single uniform fade-up for every section, which is an anti-slop tell — plus **momentum scroll** via Lenis; CSS `scroll-behavior: smooth` only handles anchor jumps, not the luxurious wheel feel), and **detail density** (all states, magnetic/tactile hover, considered focus/`::selection`, custom cursor where it fits). `visual-critique` scores this as **Craft & Finish**; structurally-clean is not enough to read as premium.
 
 ## 6. Emit SSR-safe recipes
 
@@ -55,7 +67,7 @@ Run the quality-gate anti-default guard on the emitted token file. If it flags t
 
 Verify the built page with `quality-gate:gate` (contrast + lint) and, for a live URL, its Lighthouse path. If `quality-gate:gate` or chrome-devtools is unavailable, say so plainly — do NOT claim a11y/contrast/perf numbers yourself. A self-reported WCAG/perf score is a defect.
 
-After serving the build, run `quality-gate:behavior <url>`. Treat FAIL (unmoving pinned section, stuck-hidden element, console error) as a blocker. If no browser is available, `quality-gate:behavior` returns UNVERIFIED — surface that explicitly; do not claim the interactions work.
+After serving the build, run `quality-gate:behavior <url>` — which now runs the **real visual QA gate** (`quality-gate/knowledge/visual-qa.md`): static composition + **motion captured per beat via a state hook** (not a frozen rAF-throttled still) + **FPS trace** + ≥3 widths + the fallback frame. Treat FAIL (unmoving pinned section, stuck-hidden element, console error, sustained jank) as a blocker. **Do not present the build for review until visual QA PASSES or you explicitly flag it UNVERIFIED with the reason + the user capture needed** — a silent "looks good" on frames you never saw render is a defect. If no browser is available, it returns UNVERIFIED — surface that as a blocker for a premium/motion build; do not claim the interactions work.
 
 ## 10. Forced critique
 

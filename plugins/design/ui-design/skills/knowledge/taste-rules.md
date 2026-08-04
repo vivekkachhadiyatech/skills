@@ -13,6 +13,8 @@ Craft and anti-boring rules for the `ui-design` skill. Apply these every time UI
 - **Tight heading tracking:** `letter-spacing: -0.02em` to `-0.04em` on display sizes (≥ 31px). Body tracking: 0.
 - **Line height:** 1.15–1.25 for headings, 1.5–1.6 for body, 1.35–1.45 for UI labels.
 - **Weight contrast:** pair one heavy cut (700–900) with one regular cut (400). Never use 500 as the only weight — it reads as indecision.
+- **Scale-jump floor:** the hero/display headline must be ≥ 2 modular steps larger than a section heading (e.g. 48.8 vs 31.25), and a section heading ≥ 1 step above body. A hero only marginally bigger than section heads flattens the page into a uniform gray column — the most common hierarchy tell.
+- **Multiple type registers, not one family in bold:** carry a second (and where the direction warrants, third) register — a mono "stamp/eyebrow" or an italic/serif accent word inside a display headline. Two voices buy hierarchy and reinforce the direction at once; scaling a single family only in weight reads as safe/generic.
 
 ### Depth & shadow
 
@@ -42,6 +44,14 @@ Craft and anti-boring rules for the `ui-design` skill. Apply these every time UI
 ### Responsive layout
 
 - **Responsive is a redesign, not a shrink** — recompose nav, grid, type scale, spacing, and CTA placement per breakpoint (desktop/tablet/mobile), not just fluid scaling.
+
+### Section composition — full pages
+
+The single biggest gap between clean-but-templated output and crafted output is *between* sections, not inside them. Clean spacing alone reads as safe, not designed. A multi-section page must satisfy all three:
+
+- **Band rhythm, not one background:** assign each section a surface tier (light / dark / accent) from the palette and alternate them, so the page scans as distinct chapters. Every section on one background value — light OR dark — reads as a single slab regardless of content quality; this is the #1 full-page failure mode. A dark-first direction still needs a second surface tier (raised panel, inverted band, tint) — monotone-dark fails the same way monotone-light does. Hairlines and whitespace are not a substitute for a value change.
+- **One domain artifact per section, recurring past the hero:** the hero is not the gap — the gap is that sections below the fold degrade to text + boxes or generic stock icons. Every major section carries a real, direction-specific visual object rendered as inline SVG/HTML (a diagram, gauge, spec-sheet-styled table, annotated callout), and echoes the hero artifact's motifs (callout numbers, leader lines, connectors) so it reads as one system. Never ship an empty/placeholder region where an artifact belongs.
+- **Reinterpret section structure, not just labels/palette:** renaming an eyebrow or recoloring a stock card is the cheap 80% and still leaves a generic grid/table/accordion. The direction's metaphor must reshape the *containers*: comparison → spec sheet, process → gated pipeline, form → the domain's own object, FAQ → the domain's own framing. Test: if a section would look identical under a different direction, it was not designed.
 
 ### Motion & easing
 
@@ -85,6 +95,9 @@ These patterns signal templated, low-craft output. Zero of them may appear in ge
 | 10 | No empty, loading, or error states — happy path only | Signals the UI was never actually thought through |
 | 11 | `letter-spacing: normal` (i.e., 0) on large display headings | Loose tracking on big type looks unrefined; tight tracking is the craft signal |
 | 12 | Icon + label + description in perfectly equal-weight card triplets with no visual hierarchy within each card | Internal card hierarchy of zero reads as a list, not a designed component |
+| 13 | Every section on one background value (monotone light or monotone dark, top to bottom) | No band rhythm — the page reads as one slab; the #1 full-page tell |
+| 14 | A domain artifact/diagram only in the hero, sections below fall back to text + boxes or stock icons | Hero-only decoration reads as a template with a costume |
+| 15 | Direction/theme applied only to copy and accent color while section containers stay stock (default grid/table/accordion) | A skinned template — the metaphor is not load-bearing |
 
 ---
 
@@ -96,8 +109,9 @@ Every response from `ui-design` MUST include a brief craft attestation block. Pl
 <!-- craft attestation
   vibe: <chosen reference vibe, e.g. "editorial dark / Fraunces + Geist Mono">
   craft rules applied: typography scale, layered shadows, oklch accent + neutral ramp, 4/8px spacing, ease-out entrance motion, skeleton loading state
+  section composition (multi-section pages): band rhythm (>=2 surface tiers alternated), >=1 domain artifact per section past the hero, section structure reinterpreted (not label/color only)
   contrast check: every text-bearing token >=4.5:1 body / >=3:1 large on its surface, in every theme
-  guardrail check: none of the 12 anti-boring items present
+  guardrail check: none of the 15 anti-boring items present
 -->
 ```
 
@@ -117,3 +131,4 @@ No attestation block = the build output is incomplete.
 
 - **emilkowalski/skills** (MIT) — motion easing curves, micro-interaction timing, and the `prefers-reduced-motion` pattern.
 - **VoltAgent/awesome-design-md** (MIT) — curated design principles and heuristics that informed the anti-boring guardrail list.
+- **Taste Skill** (tasteskill.dev, MIT) — an external Claude-Code taste rubric (v2 centers on a few tunable taste dimensions). Cross-check reference for these craft rules; not vendored. If our anti-boring list and its rubric ever disagree, prefer whichever is more specific to the case and note the conflict (Rule 7).

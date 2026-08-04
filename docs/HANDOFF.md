@@ -1,8 +1,20 @@
 # Skills Repo — Handoff
 
-**Date:** 2026-07-21 · **Branch:** feat/landing-creative-behavioral-spine · **Last verified:** 15 marketplace plugins valid; 5-gate spine eval asserts pass; anti-default PASS; media self-check ok.
+**Date:** 2026-08-03 · **Branch:** `feat/craft-generation-upgrades` (open, uncommitted) · **Last verified:** Steps 1–8 skill upgrades live after `/reload-plugins`; 3 flagship demos built + QA'd on real GPU (Altura/NOCTURNE/LUMEN); deep-research (104 agents) diagnosed the remaining craft gap.
 
-## State
+## Active work → see `docs/handoffs/feat-craft-generation-upgrades.md`
+
+Current branch hardens the design suite toward genuinely premium motion/3D output. **Steps 1–8 DONE**
+(live references · cinematic recipes · design-system grounding · anti-slop · technique corpus ·
+real-visual-QA gate + ego-browser tooling · premium-finish layer · cinematic art-direction) — see
+`docs/premium-design-upgrade-plan.md`. **Steps 9–12 NEXT** (from deep-research): reverse the anti-shader
+stance → a safe GLSL craft library; an asset pipeline (GLB/Draco/KTX + Sketchfab/Quixel + media-asset
+as default premium visual); GPGPU + post-processing recipes; ingest real award sites into the corpus.
+**Root finding:** the suite is strong on process/gates but codes *away* from the craft (hand-written GLSL,
+bespoke assets) that actually makes sites stunning — `three-3d-craft.md` even tells builds to avoid shaders.
+Resume from the continuation handoff above; nothing on this branch is committed yet.
+
+## Prior state (merged)
 
 Design Suite Phase 4 complete (merged). Current branch adds the **5-gate creative + behavioral spine** to `interactive-landing-page`:
 1. DIRECTION committed (5 axes + token set) before any build

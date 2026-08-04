@@ -67,6 +67,7 @@ Emit the animation using the chosen library. Apply easing and timing from `../kn
 - **Never `ease-in` on UI.** Hard block.
 - Animate `transform` and `opacity` only. `height`, `width`, `margin`, `padding`, `top`, `left` = layout thrash = block.
 - Never start from `scale(0)`. Use `scale(0.93–0.97) + opacity: 0`.
+- **Animate a real affordance, not an empty box.** Draw-in / scroll-reveal motion needs a target the static frame already telegraphs — stroked SVG line-art (`stroke-dashoffset` draw-on), connector rails, sequenced numbering, a counter shown mid-count. If the reduced-motion render is a flat card or a final static value, there is nothing worth animating; the affordance is a build responsibility that precedes the motion layer (see `ui-design` taste-rules → Section composition, `interactive-landing-page` art-direction → Section craft mandates).
 
 **MANDATORY: every emission must ship a `prefers-reduced-motion: reduce` fallback.**
 

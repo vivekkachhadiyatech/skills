@@ -6,6 +6,7 @@ Choose the lightest tier that meets the brief. Adding Lenis+GSAP to a page that 
 |--------|------|
 | Reveal-on-enter, hover, simple parallax, no scroll-linked timeline | **CSS-only** — `@media (prefers-reduced-motion)`, `animation-timeline: view()` where supported, IntersectionObserver for reveals. No JS animation library. |
 | Scroll-scrubbed timelines, pinning, horizontal-scroll, coordinated multi-layer parallax | **Lenis + GSAP** — the full tier from `motion-recipes.md`. |
+| **Brief wants "premium / cinematic / expensive / agency / editorial / launch-film"** | **Cinematic tier** — `cinematic-recipes.md`: a slow loop (AI `<video>` or self-contained canvas) behind a `.liquid-glass` hero + display serif on black. Recipe A (video-hero) for a still-with-motion hero; Recipe B (scroll image-sequence, the "$5k scroll") for a scroll-scrubbed product reveal (this rides the Lenis+GSAP tier). The look is 4 levers — loop / serif / palette / restraint — not complexity. |
 | Page-to-page transitions on a multi-page marketing site | Add **Barba** on top of the GSAP tier. |
 | Touch carousel with pagination/autoplay | Add **Swiper**; otherwise CSS scroll-snap. |
 

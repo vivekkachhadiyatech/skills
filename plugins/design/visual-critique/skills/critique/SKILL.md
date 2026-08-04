@@ -1,6 +1,6 @@
 ---
 name: critique
-description: "Use to review, audit, or critique a given UI/UX — live URL/localhost, screenshot, source, or Figma — for a prioritized findings table and/or a 12-category /100 score. Contrast and accessibility come from quality-gate (deterministic), only judgment dimensions are model-scored. Not for building UI (use ui-design)."
+description: "Use to review, audit, or critique a given UI/UX — live URL/localhost, screenshot, source, or Figma — for a prioritized findings table and/or a 13-category /100 score. Contrast and accessibility come from quality-gate (deterministic), only judgment dimensions are model-scored. Not for building UI (use ui-design)."
 ---
 
 # Visual Critique
@@ -48,14 +48,14 @@ Triggered when the user passes `--score` OR when this skill is invoked as an adv
 
 **Behavior:**
 
-1. Read `../knowledge/ux-rubric.md` `## Scorecard` — the single source of truth for the 12 categories, weights, band guide, and pass threshold. Do not restate them here.
+1. Read `../knowledge/ux-rubric.md` `## Scorecard` — the single source of truth for the 13 categories, weights, band guide, and pass threshold. Do not restate them here.
 
 2. **Quality-gate protocol (mandatory before scoring):**
    - **For Accessibility (category 4) and Color/contrast (part of category 4, and all contrast findings):** invoke the `quality-gate:gate` skill on the input's design tokens / DESIGN.md, or for a URL its Lighthouse accessibility pass. The model NEVER estimates contrast ratios when `quality-gate:gate` is available.
    - If `quality-gate:gate` is unavailable or returns no result: mark those dimensions **UNSCORED — quality-gate unavailable** and say so explicitly in the scorecard row. Do not substitute a model estimate. (Fail-loud per Rule 12.)
-   - Judgment dimensions (Visual Hierarchy, UX Flow, CTA Clarity, Spacing, Typography, Component Consistency, Motion, Responsiveness, Trust, Conversion, Performance) are scored by the model from the input evidence.
+   - Judgment dimensions (Visual Hierarchy, UX Flow, CTA Clarity, Spacing, Typography, Component Consistency, Motion, Responsiveness, Trust, Conversion, Performance, **Craft & Finish**) are scored by the model from the input evidence. Score **Craft & Finish** against `ui-design/knowledge/premium-finish.md` and run its finish test (micro-typography, filmic texture, motion choreography + momentum, detail density) — a structurally-clean-but-flat build is capped here, and for a premium/luxury brief this category must be ≥80 to pass.
 
-3. Score each of the 12 categories 0–100 with a one-line justification. Label any gate-sourced row `[gate]` and any model-scored row `[model]`.
+3. Score each of the 13 categories 0–100 with a one-line justification. Label any gate-sourced row `[gate]` and any model-scored row `[model]`.
 
 4. Compute the weighted total per the weights defined in the Scorecard.
 
@@ -67,7 +67,7 @@ Triggered when the user passes `--score` OR when this skill is invoked as an adv
 | Category | Score | Source | Note |
 |----------|-------|--------|------|
 | …        | NN    | [gate] / [model] | one-line justification |
-… (12 rows) …
+… (13 rows) …
 
 **Total: NN/100**  (pass = >=90 and no category <70)
 ```
@@ -105,3 +105,19 @@ Run after the first scored pass (or after the initial findings table when invoke
 ```
 
 The adversarial pass is non-negotiable — do not skip it even if all findings seem solid.
+
+## Anti-slop pass
+
+Run after the adversarial pass. Where the adversarial pass REFUTES overstated findings, this one
+HUNTS for distinctiveness failures the scorecard misses — work that is technically clean but reads
+as AI-generated/templated. Consult `../knowledge/anti-slop.md` and check every tell.
+
+- Each tell present → add a finding (Major if it defines the first viewport; Minor otherwise).
+- **3+ tells → the design cannot score above the low-80s** regardless of clean contrast/spacing; note
+  this cap in the scorecard justification (it lands in the distinctiveness/visual-hierarchy rows).
+- Apply the one-line test: "what's the ONE thing here a template can't reproduce?" If there's no
+  answer and the brief is premium, raise a **Blocker** distinctiveness finding and point at the fix
+  (signature move + display face + domain-true palette/imagery; see
+  `interactive-landing-page/knowledge/cinematic-recipes.md`).
+
+Output an `### Anti-slop pass` block: the tells checked, which fired, and the resulting findings/cap.

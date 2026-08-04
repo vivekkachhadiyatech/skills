@@ -1,9 +1,9 @@
 {
   "name": "interactive-landing-page",
   "version": "0.1.0",
-  "description": "Premium scroll-motion landing pages: intake gate → CSS-only vs Lenis+GSAP stack router → SSR-safe blendable scroll recipes (pin-scrub, staggered reveal, parallax, horizontal-scroll) → hard prefers-reduced-motion gate via gsap.matchMedia → browser-QA. Animation judgment delegated to interaction-motion; a11y/perf verified by quality-gate, never self-attested.",
+  "description": "Premium scroll-motion landing pages (landing-page) AND real-time 3D/WebGL scroll pages (landing-3d, single-file vanilla Three.js): intake gate → art-direction → CSS-only vs Lenis+GSAP stack router → SSR-safe blendable scroll recipes → hard prefers-reduced-motion gate → for 3D, a hard no-WebGL/mobile poster fallback + lazy canvas mount under an LCP budget → browser-QA. Animation judgment delegated to interaction-motion; a11y/perf verified by quality-gate, never self-attested.",
   "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
-  "keywords": ["design", "landing-page", "scroll", "gsap", "lenis", "motion", "interactive"],
+  "keywords": ["design", "landing-page", "scroll", "gsap", "lenis", "motion", "interactive", "3d", "webgl", "three.js", "r3f", "spline"],
   "license": "MIT",
   "dependencies": ["interaction-motion", "quality-gate", "design-references", "visual-critique"]
 }

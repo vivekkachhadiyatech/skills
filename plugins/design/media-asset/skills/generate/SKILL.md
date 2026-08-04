@@ -7,6 +7,10 @@ description: "OPTIONAL, paid. Generate an AI image or video via one self-serve p
 
 Generate AI image/video. Knowledge lives in `../knowledge/`. **This is paid and optional — nothing depends on it.**
 
+**The default premium HERO visual, not just an add-on.** Per `interactive-landing-page/skills/knowledge/asset-pipeline.md`, a generated render is the tier-1 default hero visual for a flagship brief with no real assets — stock reads generic (~12 stock motifs) and shows recognizable faces/watermarks. When a `landing-page`/`landing-3d` build needs a hero image, key-art, texture, or matcap and the spend gate is approved, this is the first choice, ahead of stock. (Spend declined → the build falls back down the asset hierarchy and flags stock as the ceiling.)
+
+**Feeds the cinematic tier.** `interactive-landing-page`'s `cinematic-recipes.md` consumes assets from here: a **5s seamless loop** (slow, subtle, identical first/last frame → invisible seam) for the video-hero, or a **start/end frame pair** (word-for-word identical prompts except the one changing element) to interpolate into the scroll image-sequence. When a landing build asks for a cinematic loop or scroll-sequence and the spend gate is approved, shape the prompt for those constraints. (A self-contained canvas loop is the free fallback when spend is declined.)
+
 ---
 
 ## 1. Intake

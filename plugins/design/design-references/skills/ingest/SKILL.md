@@ -1,6 +1,6 @@
 ---
 name: ingest
-description: "Render a reference URL via a browser MCP and extract its aesthetic — computed palette, font-families, border-radii, plus a screenshot — as a corpus-shaped reference entry to feed design-references:synthesize. Inspiration only: extract the aesthetic axes, never copy assets/copy/layout. Fails loud (degrades to corpus-only) when no browser MCP is available."
+description: "Render a reference URL via a browser MCP and extract its aesthetic — computed palette, font-families, border-radii, plus a screenshot — as a corpus-shaped reference entry to feed design-references:synthesize. Inspiration only: extract the aesthetic axes, never copy assets/copy/layout. When no browser MCP is available, degrades to WebFetch (rendered HTML/CSS, approximate axes) rather than corpus-only — 'no browser' never means 'no references'."
 ---
 
 # Ingest
@@ -9,9 +9,9 @@ Turn a named reference URL into a structured aesthetic entry `synthesize` can bl
 
 ## Step 1 — Require a URL + pick a browser MCP
 
-Require a `http(s)://` reference URL. Use `chrome-devtools` (`navigate_page`, `evaluate_script`, `take_screenshot`) or `claude-in-chrome` (`navigate`, `read_page`, `computer`). If NEITHER is available, STOP:
-`INGEST: UNAVAILABLE — no browser MCP. Cannot render the reference; proceed with corpus-only grounding (still ≥2 parents) and flag that the named reference was not ingested.`
-Do NOT guess the reference's aesthetic from its name or URL.
+Require a `http(s)://` reference URL. Use `chrome-devtools` (`navigate_page`, `evaluate_script`, `take_screenshot`) or `claude-in-chrome` (`navigate`, `read_page`, `computer`). If NEITHER browser MCP is available, DEGRADE to `WebFetch` (do not stop):
+`INGEST: DEGRADED — no browser MCP. Extracting axes from the page's rendered HTML/CSS via WebFetch (no computed styles or screenshot; palette/type approximate). Flag that the reference was WebFetch-read, not fully rendered.`
+`WebFetch <url>` with a prompt asking for palette (bg/surface/text/accent + warm/cool + chroma), typography (families/weights/scale), layout/composition, imagery treatment, and motion cues. This yields real per-axis reference data — far better than corpus-only. Only if WebFetch also fails, fall back to corpus-only (still ≥2 parents) and flag it. Do NOT guess the reference's aesthetic from its name or URL.
 
 ## Step 2 — Render + extract (computed, not guessed)
 

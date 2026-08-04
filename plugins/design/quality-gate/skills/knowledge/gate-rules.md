@@ -35,6 +35,16 @@ These patterns indicate AI-generated content that bypasses the design system and
 | No vendor-prefixed animations without standard | `-webkit-animation` without matching `animation:` on next line | Any match |
 | No `calc()` with magic literals | `calc\([^)]*\b\d{2,}px\b` (values not on scale) | Any match |
 
+### Repeated-unit type uniformity (rendered DOM)
+
+Siblings in one repeated set must share a typeface — a single item in a different `font-family` is an instantly visible craft tell (e.g. one stat in mono among display-face stats).
+
+| Rule | Check | Fail signal |
+|------|-------|-------------|
+| Sibling repeated units share `font-family` | For each repeated set (a stat row, nav, card grid — an element with ≥3 structurally-similar direct-child siblings), sample `getComputedStyle(child).fontFamily` on the primary text node of each. | ≥2 distinct resolved font-families across siblings that are not a deliberate display/label pairing |
+
+Needs computed-style sampling of the rendered DOM (not grep). If neither a browser MCP nor computed styles are available, report this check UNVERIFIED — do not pass it silently.
+
 ### Token-file lint (design.md CLI)
 
 Run `../../scripts/dmd.sh lint <file>`. Exit codes:
@@ -55,7 +65,9 @@ Contrast is always deterministic. Model attestation is forbidden.
 | Body text (< 18pt / < 14pt bold) | **4.5 : 1** | design.md lint (tokens) or Lighthouse (DOM) |
 | Large text (≥ 18pt or ≥ 14pt bold) | **3 : 1** | design.md lint (tokens) or Lighthouse (DOM) |
 | UI components and graphical objects | **3 : 1** | Lighthouse a11y audit |
-| Decorative elements | exempt | — |
+| Decorative elements (non-text graphics only) | exempt | — |
+
+**Text is never decorative for contrast.** Eyebrows, mono micro-labels, stat sublabels, captions, and "kicker" text carry the ≥4.5:1 (or ≥3:1 large) requirement even when they read as ornamental — dim mono labels and gray-on-near-black body are the first thing to fail on dark directions. The `exempt` row covers only non-text graphics (rules, ticks, glows). Check every text-bearing token, not just the body ramp.
 
 ### Checking method by input type
 

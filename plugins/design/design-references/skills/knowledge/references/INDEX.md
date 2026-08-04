@@ -296,6 +296,84 @@ tags: industry=media, product-type=player, style=bold, mood=energetic, era=2020s
 
 ---
 
+## 3D / WebGL studios (distilled AXES for `landing-3d` — ingest live for exact palette)
+
+These four capture the aesthetic AXES that matter for real-time 3D (motion character, material language, composition, mood) — the corpus's exact-hex palettes matter less for 3D than these. Character-distilled from public work; `design-references:ingest` the live site for exact palette when a browser MCP is available. Feed ≥2 through `synthesize` (assign motion to one, material to another, etc.), diverge, never clone.
+
+## Lusion
+
+tags: industry=studio, product-type=landing, style=cinematic, mood=elite, era=2020s, motion-intensity=heavy, density=sparse
+
+**Palette-character.** Desaturated near-black/graphite base · ONE restrained accent · soft neutral studio light. Color comes from the *reflections/light*, not fills.
+
+**Material.** Soft-lit chrome / frosted glass / subsurface; DISCIPLINED bloom (glow on speculars only, never blown-white); fresnel edges. Premium, never plastic.
+
+**Motion.** Fluid, weightless, physics-adjacent; long organic easings; tactile damped cursor interaction; slow cinematic camera drift.
+
+**Composition.** ONE hero object, deep negative space, rule-of-thirds framing, restraint. Calm reads premium.
+
+**Use when.** Premium product/tech hero, single sculptural 3D object, "quiet luxury" WebGL. THE motion+material reference.
+
+---
+
+## Active Theory
+
+tags: industry=studio, product-type=landing, style=bold, mood=energetic, era=2020s, motion-intensity=heavy, density=comfortable
+
+**Palette-character.** Dark base + saturated ELECTRIC accents (emissive) used as signal; high contrast.
+
+**Material.** Neon-on-dark, emissive geometry, glass, particle fields; more saturated glow than Lusion (still tone-mapped).
+
+**Motion.** Energetic, gestural, snappy scroll-scrubbed narrative transitions; layered depth/parallax; immersive.
+
+**Composition.** Full-bleed, layered z-depth, occasional HUD/overlay framing.
+
+**Use when.** Bold immersive tech/entertainment, scroll-story with energy, launch/experience sites.
+
+---
+
+## Bruno Simon
+
+tags: industry=portfolio, product-type=landing, style=playful, mood=warm, era=2020s, motion-intensity=heavy, density=comfortable
+
+**Palette-character.** Warm pastels + soft neutrals; friendly, low-saturation.
+
+**Material.** Flat-shaded "toy" 3D, soft ambient shadows, matte — approachable, crafted, not photoreal.
+
+**Motion.** Physics playground (drivable/interactive), bouncy, delightful, discovery-driven.
+
+**Composition.** Isometric-ish little world; whimsical props; playful spatial layout.
+
+**Use when.** Playful/approachable brand, interactive portfolio, delight-forward 3D (the anti-corporate route).
+
+---
+
+## Codrops / Tympanus (technique vocabulary)
+
+tags: industry=reference, product-type=demo, style=experimental, mood=editorial, era=2020s, motion-intensity=heavy, density=comfortable
+
+**Not a brand aesthetic — a MOTION/technique vocabulary.** GPGPU particle flows, grid displacement + RGB-shift on scroll/hover, liquid/raymarch distortion, image-reveal transitions. Re-implement the *technique*, never clone the demo. Pair its motion with another studio's material/palette in `synthesize`.
+
+**Use when.** You need a specific effect (particle shed, displacement, liquid) — source the technique here, the look elsewhere.
+
+---
+
+## Trionn
+
+tags: industry=studio, product-type=landing, style=cinematic, mood=elite, era=2020s, motion-intensity=heavy, density=comfortable
+
+**Palette-character.** Editorial dark base + warm restrained accent; type-forward, art-directed like a magazine, not a dashboard.
+
+**Material.** Raw hand-written Three/GLSL (not R3F) — dispersion glass, custom-shader surfaces; craft over convenience. Reflections carry the color.
+
+**Motion.** Coordinated GSAP + Three + Lenis (+ Web-Audio) — scroll-scrubbed narrative with tight choreography and momentum; sound reinforces the beat. Continuous, no cuts.
+
+**Composition.** Strong editorial typography as a first-class layer over the WebGL; DOM copy layered on canvas; one signature moment per section.
+
+**Use when.** Type-forward cinematic 3D where the *choreography + editorial layout* is the craft, not just the object. The architecture exemplar for coordinating scroll + shader + audio (`docs/research/2026-08-03-award-motion-3d-web-craft.md`).
+
+---
+
 ## Fetch on demand
 
 When a requested vibe is not in the index above, fetch the upstream design doc directly:
@@ -315,6 +393,45 @@ https://api.github.com/repos/VoltAgent/awesome-design-md/git/trees/main?recursiv
 Filter the response for entries with `type: "tree"` at depth 1 to get the directory list.
 
 Degrade to `WebSearch` with query `"<Brand> design system tokens palette typography"` if the raw fetch fails (e.g., brand not yet in the upstream repo).
+
+---
+
+## Motion / animated-site inspiration (galleries — inspiration ONLY)
+
+For scroll-motion and 3D landing work (`interactive-landing-page`, `landing-3d`), these galleries are aesthetic-inspiration sources, NOT a corpus to copy. Extract the *axes* (motion feel, palette, composition) and route through `design-references:synthesize`'s anti-copy divergence gate — never clone a template's layout/assets/copy.
+
+- **MotionSites** (motionsites.ai) — gallery of motion-heavy / animated landing sites; has FREE templates alongside paid prompts. Use the free ones + the gallery as motion/aesthetic inspiration only. Paid prompts are out of scope (no free API to wrap). Ingest a specific page via `design-references:ingest <url>` to extract its computed palette/type/motion axes.
+- **Awwwards / Godly / Landbook** — general award galleries; same inspiration-only rule.
+
+### 3D / WebGL references (for `landing-3d` — the corpus above is all 2D product sites)
+The distilled corpus (`full.md`) has NO 3D entries, so `retrieve` returns nothing useful for cinematic WebGL. For 3D work, `design-references:ingest` these real award studios/galleries to extract their palette/motion/material/composition axes, then `synthesize` ≥2 with the anti-copy divergence gate — never clone. See also `interactive-landing-page/knowledge/three-3d-craft.md` § Resources.
+- **Lusion** (lusion.co), **Active Theory** (activetheory.net), **Bruno Simon** (bruno-simon.com) — the canonical premium real-time-WebGL studios; reference for motion character, material quality, composition.
+- **Codrops / Tympanus** (tympanus.net/codrops) — working *technique* demos (GPGPU particles, grid displacement + RGB shift, liquid raymarching). Re-implement the technique, not the demo.
+- **Awwwards** filtered to 3D/WebGL winners — the bar for the genre.
+
+**Verified OSS building blocks** (adopt, don't just admire — licenses confirmed 2026-07-24):
+- **LYGIA** (patriciogonzalezvivo/lygia) — reusable multi-language shader library (noise/SDF/curl/lighting includes). Use instead of hand-writing GLSL; prevents the recurring curl/simplex compile bugs. **First choice for shader building blocks.**
+- **glNoise** (FarazzShaikh, MIT) — lighter GLSL-noise-only alternative.
+- **R3F ecosystem** (pmndrs) MIT: react-three-fiber, drei (`PerformanceMonitor`+`AdaptiveDpr`), react-postprocessing, react-three-a11y (⚠️ v3.0.0/2022, stale — test first), react-three-next (starter). **r3f-scroll-rig** (14islands) = ISC. Spline scene files are proprietary.
+- **gltf-transform** (donmccurdy, MIT) — glb Draco/meshopt compression for prop models.
+
+---
+
+## Cinematic / premium *techniques* (tag: technique — retrieve these as a MOVE, not a palette)
+Most of this corpus is *sites* (palette/type). These entries are reusable **techniques** — the moves
+that make a build read as a five-figure agency job, not AI slop. Full recipes in
+`interactive-landing-page/knowledge/cinematic-recipes.md`. Tag with `technique` + the mood.
+
+- **Video-hero (cinematic loop)** — tags: `technique, cinematic, premium, editorial`. Slow seamless
+  loop (AI `<video>` or self-contained canvas) behind a `.liquid-glass` hero + display serif on black.
+  The highest-leverage "expensive" move. Swap-vibe levers: loop / serif / palette / restraint.
+- **Scroll image-sequence ("$5k scroll")** — tags: `technique, scroll, product-reveal`. Canvas painted
+  with pre-rendered stills mapped to scroll (NOT video). AI start/end frames → interpolate → frame-scrub.
+- **Liquid-glass** — tags: `technique, surface, glass`. `backdrop-blur` + masked gradient-border
+  `::before` — reads as real glass, not a flat blur. For nav pills, capture fields, cards.
+- **Cinematic serif display** — tags: `technique, type, premium`. A display serif (Instrument Serif /
+  Fraunces / PP Editorial) as the headline face on a neutral sans body — the fastest premium signal.
+  Setting the headline in the body sans is the #1 AI-slop tell.
 
 ---
 
