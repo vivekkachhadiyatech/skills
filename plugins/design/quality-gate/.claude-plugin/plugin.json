@@ -1,0 +1,8 @@
+{
+  "name": "quality-gate",
+  "version": "0.1.0",
+  "description": "Deterministic design quality gate for the design suite: WCAG contrast + design.md lint on tokens, rendered-DOM a11y via chrome-devtools Lighthouse, plus grep-checkable anti-pattern rules. The single home of deterministic checking — other plugins call it; nothing self-attests.",
+  "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
+  "keywords": ["design", "accessibility", "wcag", "contrast", "lint", "design.md"],
+  "license": "MIT"
+}

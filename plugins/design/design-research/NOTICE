@@ -1,0 +1,30 @@
+design-research knowledge base — sourcing notices
+
+## First-party content (MIT)
+
+research-methods.md — original content produced for this plugin. All procedures,
+templates, and protocol steps are first-party.
+
+## Distilled sources (upstream files NOT vendored)
+
+### Owl-Listener/awesome-design-md (MIT)
+Structural taxonomy (element classification, labeling conventions) distilled into
+research-methods.md as organizational scaffolding. License: MIT. Notices retained;
+no files copied.
+
+### wonjyou/design-audit (UNLICENSED)
+No content copied. The 10 Nielsen heuristics in research-methods.md are RE-DERIVED
+independently from the primary source (Nielsen 1994) — they are NOT copied or adapted
+from the wonjyou/design-audit repository. The wonjyou repository carries no open-source
+license; nothing from it appears in this plugin.
+
+## Primary academic / reference sources (cited in ## Sources)
+
+Nielsen, J. (1994). "10 Usability Heuristics for User Interface Design."
+Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+Fitts, P. M. (1954). "The information capacity of the human motor system in controlling
+the amplitude of movement." Journal of Experimental Psychology, 47(6), 381–391.
+
+Hick, W. E. (1952). "On the rate of gain of information." Quarterly Journal of
+Experimental Psychology, 4(1), 11–26.

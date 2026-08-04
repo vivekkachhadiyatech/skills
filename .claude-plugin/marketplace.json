@@ -1,14 +1,87 @@
 {
-  "name": "system-design-marketplace",
+  "name": "skills-marketplace",
   "owner": {
     "name": "Pranav Dalal",
     "email": "Pdalal@officebeacon.com"
   },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
   "plugins": [
     {
       "name": "system-design-skills",
-      "source": ".",
+      "source": "./plugins/system-design/system-design-skills",
       "description": "24 architecture skills (9 decision-making task skills + 15 domain reference skills) grounded in a bundled system-design knowledge base. Task skills fire on design intent and force implementation-level concreteness; reference skills answer concept lookups from audited docs."
+    },
+    {
+      "name": "quality-gate",
+      "source": "./plugins/design/quality-gate",
+      "description": "Deterministic WCAG/contrast + design.md lint + Lighthouse a11y gate. Callable by other design plugins; nothing self-attests."
+    },
+    {
+      "name": "interaction-motion",
+      "source": "./plugins/design/interaction-motion",
+      "description": "Motion judgment gate + library router (CSS/Motion/GSAP/Lenis); motion lint via quality-gate."
+    },
+    {
+      "name": "design-references",
+      "source": "./plugins/design/design-references",
+      "description": "Growing DESIGN.md reference corpus + retrieve skill; the single owner of the corpus other design plugins blend from."
+    },
+    {
+      "name": "design-systems",
+      "source": "./plugins/design/design-systems",
+      "description": "Emit a project DESIGN.md (3-tier tokens, theming, a11y-as-tokens); contrast validated by quality-gate."
+    },
+    {
+      "name": "visual-critique",
+      "source": "./plugins/design/visual-critique",
+      "description": "Multi-input UI audit → prioritized findings + 12-category /100; contrast via quality-gate."
+    },
+    {
+      "name": "ui-design",
+      "source": "./plugins/design/ui-design",
+      "description": "Reference-blended UI build; calls design-references + visual-critique + quality-gate; never self-grades."
+    },
+    {
+      "name": "orchestrator",
+      "source": "./plugins/design/orchestrator",
+      "description": "Design-suite entry: zero-assumption gate → route → adversarial score → system.md persist."
+    },
+    {
+      "name": "ux-strategy",
+      "source": "./plugins/design/ux-strategy",
+      "description": "Product direction: competitive analysis, design principles, experience/service maps, IA."
+    },
+    {
+      "name": "design-research",
+      "source": "./plugins/design/design-research",
+      "description": "First-party user research methods: personas, journey maps, JTBD, semi-structured interviews, surveys, usability testing, and heuristic evaluation (Nielsen 10 heuristics re-derived from primary source; Fitts 1954; Hick 1952)."
+    },
+    {
+      "name": "prototyping-testing",
+      "source": "./plugins/design/prototyping-testing",
+      "description": "Fidelity ladder (paper→wireframe→hi-fi→coded) + Nielsen-10 heuristic evaluation (0–4 severity) + browser QA via Lighthouse. Contrast/a11y delegated to quality-gate; nothing self-attests."
+    },
+    {
+      "name": "design-ops",
+      "source": "./plugins/design/design-ops",
+      "description": "Design ops layer: dev-ready handoff specs (tokens, states, breakpoints, a11y) with scored audit delegated to visual-critique; design-debt ledger with drift detection against project DESIGN.md."
+    },
+    {
+      "name": "designer-toolkit",
+      "source": "./plugins/design/designer-toolkit",
+      "description": "Practitioner tools for design rationale (problem→option→tradeoff→choice), design-review decks, STAR case studies, and UX writing (microcopy, error messages, empty states)."
+    },
+    {
+      "name": "interactive-landing-page",
+      "source": "./plugins/design/interactive-landing-page",
+      "description": "Premium Lenis+GSAP scroll-motion landing pages; motion judgment via interaction-motion, a11y/perf via quality-gate."
+    },
+    {
+      "name": "media-asset",
+      "source": "./plugins/design/media-asset",
+      "description": "OPTIONAL, paid. AI image/video via one self-serve provider wrapper (fal.ai); hard spend gate; fail-loud without a key; nothing depends on it."
     }
   ]
 }

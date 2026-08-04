@@ -159,6 +159,33 @@ description: "Use when a user is <creating X> and needs a decision — not just 
 
 ---
 
+## Design Suite Phase 0 — Foundation Plugins
+
+**Design Suite** is a modular system for design quality gates, reference corpora, and design-system synthesis — built on three foundation plugins that ship deterministic WCAG validation, multi-source retrieval, and token-driven design artifacts.
+
+| Plugin | What it does | Verify with |
+|--------|-------------|-------------|
+| **quality-gate** | Deterministic WCAG contrast validation + lint + Lighthouse audits, callable and exit-code-driven. No self-attestation; always delegates to upstream CLI. | `plugins/design/quality-gate/scripts/dmd.sh` (pins `@google/design.md@0.3.0`) |
+| **design-references** | Grows a tagged corpus of design references (7-axis metadata: domain, tool, tier, motion, FX, scale, taste) and retrieves multi-source shortlists for context. | `plugins/design/design-references/evals/` — seed corpus of 15 entries |
+| **design-systems** | Emits synthesized DESIGN.md artifacts with OKLCH tokens (4-layer: brand base → theme override → component tuning → instance deploy) and validates via quality-gate call. | `plugins/design/design-systems/evals/` — fintech DESIGN.md that clears quality-gate exit 0 |
+
+All three include **skills** (user-facing tasks + reference docs) and **evals** (fidelity guards verifying cross-plugin determinism contracts). See the **v2 master spec** ([`docs/superpowers/specs/2026-07-19-design-suite-master-v2.md`](docs/superpowers/specs/2026-07-19-design-suite-master-v2.md)) for the full design and Phase 1 roadmap (visual-critique → ui-design → orchestrator, absorbing v2's ui-ux-build/ui-ux-review).
+
+---
+
+## Second plugin: UI/UX Studio
+
+**`ui-ux-studio/`** is a second plugin in this repo — two skills for UI/UX work, grounded in a curated taste + rubric knowledge base:
+
+| Skill | What it does |
+|-------|-------------|
+| **ui-ux-build** | Reference-grounded UI builder. Turns a vibe or spec into a polished UI: maps intent → picks a visual reference → applies craft rules → emits markup. Anti-boring guardrail prevents generic output. |
+| **ui-ux-review** | Multi-input UI/UX auditor. Accepts a URL, screenshot, code, or description → runs it against a rubric → returns a prioritized fix table with severity, location, and fix for each finding. Supports `--fix` to apply fixes. |
+
+See [`ui-ux-studio/README.md`](ui-ux-studio/README.md) for install, knowledge base, and eval evidence.
+
+---
+
 ## License
 
 Skill code: your choice. Bundled knowledge-base content is derived from ByteByteGo/system-design-101 under **CC BY-NC-ND 4.0** — non-commercial, no derivatives of that source content.

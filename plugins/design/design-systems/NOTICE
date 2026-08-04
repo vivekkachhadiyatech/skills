@@ -1,0 +1,3 @@
+design-systems adopts the google-labs-code/design.md format + CLI (Apache-2.0) and distills
+token/theming rules from Hallmark (MIT, OKLCH 4-layer) and julianoczkowski (Apache-2.0).
+VoltAgent framing is format-reference only. Notices retained; upstream files not vendored.

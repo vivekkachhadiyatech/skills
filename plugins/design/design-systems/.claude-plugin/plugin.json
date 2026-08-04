@@ -1,0 +1,9 @@
+{
+  "name": "design-systems",
+  "version": "0.1.0",
+  "description": "Emit and maintain a project design system as a DESIGN.md artifact: 3-tier token schema, theming, accessibility-as-tokens, and a decision log. Contrast is validated by the quality-gate plugin, never self-attested.",
+  "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
+  "keywords": ["design-system", "design.md", "tokens", "theming", "oklch"],
+  "license": "MIT",
+  "dependencies": ["quality-gate"]
+}

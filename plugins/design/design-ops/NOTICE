@@ -1,0 +1,10 @@
+design-ops contains and depends on:
+
+- Pranav Dalal / ui-ux-review v2 — MIT (fail-loud and cross-plugin handoff delegation patterns)
+- Owl-Listener / design-handoff-checklist — MIT (handoff spec categories: tokens, states, breakpoints, a11y; re-expressed from primary source, not vendored)
+- google-labs / design.md — Apache 2.0 (drift-detection `diff` convention; file at https://github.com/google-labs-code/design.md)
+- interface-design / deslop — re-expressed design-smell tells from first principles (not vendored)
+
+No vendored files. Handoff categories and debt-ledger convention are re-derived from the above sources and first-party patterns.
+
+Scored audit of designs is delegated to visual-critique; design-ops never self-scores.

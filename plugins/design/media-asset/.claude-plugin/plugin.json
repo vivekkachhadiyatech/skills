@@ -1,0 +1,9 @@
+{
+  "name": "media-asset",
+  "version": "0.1.0",
+  "description": "OPTIONAL, paid. AI image/video generation behind one self-serve provider wrapper (fal.ai). Hard spend gate: states estimated cost and refuses to spend without explicit confirmation. Fails loud with a placeholder when no API key is present. Fully isolated — nothing in the suite depends on it.",
+  "author": { "name": "Pranav Dalal", "email": "Pdalal@officebeacon.com" },
+  "keywords": ["design", "media", "image-generation", "video-generation", "fal", "optional"],
+  "license": "MIT",
+  "dependencies": []
+}

@@ -1,0 +1,8 @@
+ui-design incorporates design patterns and principles from:
+
+- ui-ux-build v2 & taste-rules (MIT, author: Pranav Dalal)
+- design-intelligence (MIT, author: Pranav Dalal)
+- Hallmark design rules distillation (MIT, reference implementation)
+- frontend-design anti-default patterns (Apache 2.0, distilled)
+
+No vendored files. All sources cited in plugin.json dependencies and skill definitions.

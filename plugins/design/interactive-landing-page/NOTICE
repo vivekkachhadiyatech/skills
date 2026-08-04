@@ -1,0 +1,9 @@
+interactive-landing-page contains and depends on:
+
+- Pranav Dalal / ui-ux-pro-max v2 — MIT (landing-page presets and intake gate patterns)
+- oso95 / scroll-world — MIT (scroll-driven page structure and decoupled scrub-engine pattern; re-expressed, not vendored)
+- darkroomengineering / Lenis — MIT (smooth-scroll + GSAP ticker wiring; depended on directly at runtime, not vendored)
+- GreenSock / GSAP (incl. ScrollTrigger) — free as of 3.13 (scroll-scrub / pin / matchMedia APIs; depended on directly at runtime)
+- higgsfield — attribution (scroll-scrub "wow" landing techniques; re-expressed from public technique docs, not vendored)
+
+No vendored files. Motion recipes and landing patterns are distilled from the above and first-party v2 presets. Animation judgment is delegated to interaction-motion; accessibility and performance are verified by quality-gate — this plugin never self-attests them.

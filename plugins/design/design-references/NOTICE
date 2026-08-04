@@ -1,0 +1,3 @@
+design-references reuses our own v2 corpus + sync tooling (MIT) and adopts the
+google-labs-code/design.md entry schema (Apache-2.0). VoltAgent brand DESIGN.md are
+referenced by link only (not vendored). Notices retained per their licenses.

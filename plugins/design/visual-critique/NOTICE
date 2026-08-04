@@ -1,0 +1,8 @@
+visual-critique contains and depends on:
+
+- Pranav Dalal / ui-ux-review v2 — MIT (review rubric, criteria, scoring logic)
+- wonjyou/design-audit — UNLICENSED (methodology re-expressed from primary sources, not vendored)
+
+The design-audit methodology has been re-expressed here from first principles (Nielsen heuristics, WCAG guidelines, design systems research) and is not a copy. No vendored files or derivative works.
+
+Contrast and accessibility scoring delegated to quality-gate; visual-critique calls it and never self-attests deterministic checks.

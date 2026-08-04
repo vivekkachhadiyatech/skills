@@ -1,0 +1,14 @@
+This plugin distills reference material from MIT-licensed projects.
+
+skills (design engineering) — Copyright (c) 2026 Emil Kowalski — MIT License
+  https://github.com/emilkowalski/skills
+  Ingested files:
+    - animation-vocabulary
+    - find-animation-opportunities
+    - improve-animations
+    - review-animations
+
+Distilled/derived content in knowledge/*.md is used under the MIT License;
+the above copyright notices are retained per its terms.
+
+Motion quality linting is delegated to quality-gate; no vendored code.

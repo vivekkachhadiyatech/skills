@@ -1,0 +1,6 @@
+:root {
+  --primary: #6EE7B7;
+  --accent: #E4B563;
+  --radius: 2px;
+}
+.btn-primary { background: var(--primary); border-radius: var(--radius); }

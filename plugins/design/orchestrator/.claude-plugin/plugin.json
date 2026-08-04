@@ -1,0 +1,28 @@
+{
+  "name": "orchestrator",
+  "version": "0.1.0",
+  "description": "Main entry for the design suite. Runs a zero-assumption gate, routes a design request to the right skill (build \u2192 ui-design, audit/score \u2192 visual-critique, design system \u2192 design-systems), enforces build-calls-critique (nothing self-grades), runs the adversarial build\u2192score\u2192refine loop, and persists tokens to a project system.md. Start here.",
+  "author": {
+    "name": "Pranav Dalal",
+    "email": "Pdalal@officebeacon.com"
+  },
+  "keywords": [
+    "design",
+    "orchestrator",
+    "routing"
+  ],
+  "license": "MIT",
+  "dependencies": [
+    "ui-design",
+    "visual-critique",
+    "design-systems",
+    "interaction-motion",
+    "design-research",
+    "ux-strategy",
+    "prototyping-testing",
+    "design-ops",
+    "designer-toolkit",
+    "interactive-landing-page",
+    "media-asset"
+  ]
+}
